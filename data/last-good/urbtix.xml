@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <BATCH>
-  <SEND_DATE>20261227</SEND_DATE>
+  <SEND_DATE>20261228</SEND_DATE>
   <SYSTEM>URBTIX</SYSTEM>
-  <TOTAL>222</TOTAL>
+  <TOTAL>213</TOTAL>
   <EVENTS>
     <EVENT>
       <ST_DATE>20241231</ST_DATE>
@@ -1627,233 +1627,6 @@
       </PERFORMANCES>
     </EVENT>
     <EVENT>
-      <ST_DATE>20261211</ST_DATE>
-      <ED_DATE>20261227</ED_DATE>
-      <EVENT_CODE>HU26NUT</EVENT_CODE>
-      <EVENT_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</EVENT_EG>
-      <EVENT_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15636</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Dance</EG>
-          <TC>舞蹈</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Ballet</EG>
-          <TC>芭蕾舞</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>HKCC</VENUE_CODE>
-        <VENUE_EG>HONG KONG CULTURAL CENTRE</VENUE_EG>
-        <VENUE_TC>香港文化中心</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>Kowloon</REGION_EG>
-        <REGION_TC>九龍</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>69626</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 14:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69626</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69675</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-24 14:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69675</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69719</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-12 14:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69719</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69720</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-19 14:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69720</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69721</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-20 14:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69721</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69722</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-25 14:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69722</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69723</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-26 14:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69723</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69724</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-11 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69724</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69725</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-12 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69725</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69726</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-13 15:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69726</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69727</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-18 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69727</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69728</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-19 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69728</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69729</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-24 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69729</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69730</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-25 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69730</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69731</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-26 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69731</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69732</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-13 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69732</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69733</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-15 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69733</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69734</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-16 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69734</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69735</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-17 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69735</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69736</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-20 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69736</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69737</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-22 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69737</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69738</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-23 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Ballet: Henderson Land Proudly Presents The Nutcracker: A Hong Kong Adventure</TITLE_EG>
-          <TITLE_TC>香港芭蕾舞團 : 恒基兆業地產榮譽呈獻《胡桃夾子》：香港聖誕之旅</TITLE_TC>
-          <REMARK_EG>THE NUTCRACKER</REMARK_EG>
-          <REMARK_TC>恒基兆業地產榮譽呈獻《胡桃夾子》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15636&amp;performanceId=69738</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
       <ST_DATE>20270219</ST_DATE>
       <ED_DATE>20270220</ED_DATE>
       <EVENT_CODE>HU27AF07</EVENT_CODE>
@@ -3172,62 +2945,6 @@
       </PERFORMANCES>
     </EVENT>
     <EVENT>
-      <ST_DATE>20261226</ST_DATE>
-      <ED_DATE>20261227</ED_DATE>
-      <EVENT_CODE>LK26MEN</EVENT_CODE>
-      <EVENT_EG>&quot;Men of the Dragon&quot; by Spring-Time Experimental Theatre - Tuen Mun Town Hall Venue Partnership Scheme</EVENT_EG>
-      <EVENT_TC>春天實驗劇團 音樂劇《唐山小兄》－屯門大會堂場地伙伴計劃</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15695</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Theatre</EG>
-          <TC>戲劇</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Musical</EG>
-          <TC>音樂劇</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>TMTH</VENUE_CODE>
-        <VENUE_EG>TUEN MUN TOWN HALL</VENUE_EG>
-        <VENUE_TC>屯門大會堂</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>New Territories</REGION_EG>
-        <REGION_TC>新界</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>69750</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 17:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>&quot;Men of the Dragon&quot; by Spring-Time Experimental Theatre - Tuen Mun Town Hall Venue Partnership Scheme</TITLE_EG>
-          <TITLE_TC>春天實驗劇團 音樂劇《唐山小兄》－屯門大會堂場地伙伴計劃</TITLE_TC>
-          <REMARK_EG>MEN OF THE DRAGON</REMARK_EG>
-          <REMARK_TC>音樂劇《唐山小兄》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15695&amp;performanceId=69750</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69751</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-26 20:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>&quot;Men of the Dragon&quot; by Spring-Time Experimental Theatre - Tuen Mun Town Hall Venue Partnership Scheme</TITLE_EG>
-          <TITLE_TC>春天實驗劇團 音樂劇《唐山小兄》－屯門大會堂場地伙伴計劃</TITLE_TC>
-          <REMARK_EG>MEN OF THE DRAGON</REMARK_EG>
-          <REMARK_TC>音樂劇《唐山小兄》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15695&amp;performanceId=69751</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69752</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 14:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>&quot;Men of the Dragon&quot; by Spring-Time Experimental Theatre - Tuen Mun Town Hall Venue Partnership Scheme</TITLE_EG>
-          <TITLE_TC>春天實驗劇團 音樂劇《唐山小兄》－屯門大會堂場地伙伴計劃</TITLE_TC>
-          <REMARK_EG>MEN OF THE DRAGON</REMARK_EG>
-          <REMARK_TC>音樂劇《唐山小兄》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15695&amp;performanceId=69752</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
       <ST_DATE>20270102</ST_DATE>
       <ED_DATE>20270103</ED_DATE>
       <EVENT_CODE>LK27SPR</EVENT_CODE>
@@ -3580,116 +3297,6 @@
           <REMARK_EG>ESTHER YOO X HAOCHEN ZHANG DUO RECITAL</REMARK_EG>
           <REMARK_TC>柳愛莎小提琴與張昊辰鋼琴演奏會</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15703&amp;performanceId=69770</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
-      <ST_DATE>20261219</ST_DATE>
-      <ED_DATE>20261227</ED_DATE>
-      <EVENT_CODE>LK26CIN</EVENT_CODE>
-      <EVENT_EG>&quot;Cinderella&apos;s Enchanted Christmas&quot; by Pop Theatre - Tuen Mun Town Hall Venue Partnership Scheme</EVENT_EG>
-      <EVENT_TC>普 劇場 《Cinderella 聖誕奇緣》音樂劇－屯門大會堂場地伙伴計劃</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15708</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Theatre</EG>
-          <TC>戲劇</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Musical</EG>
-          <TC>音樂劇</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>TMTH</VENUE_CODE>
-        <VENUE_EG>TUEN MUN TOWN HALL</VENUE_EG>
-        <VENUE_TC>屯門大會堂</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>New Territories</REGION_EG>
-        <REGION_TC>新界</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>69777</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 15:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>&quot;Cinderella&apos;s Enchanted Christmas&quot; by Pop Theatre - Tuen Mun Town Hall Venue Partnership Scheme</TITLE_EG>
-          <TITLE_TC>普 劇場 《Cinderella 聖誕奇緣》音樂劇－屯門大會堂場地伙伴計劃</TITLE_TC>
-          <REMARK_EG>CINDERELLA&apos;S ENCHANTED CHRISTMAS</REMARK_EG>
-          <REMARK_TC>《Cinderella 聖誕奇緣》音樂劇</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15708&amp;performanceId=69777</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69778</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-24 15:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>&quot;Cinderella&apos;s Enchanted Christmas&quot; by Pop Theatre - Tuen Mun Town Hall Venue Partnership Scheme</TITLE_EG>
-          <TITLE_TC>普 劇場 《Cinderella 聖誕奇緣》音樂劇－屯門大會堂場地伙伴計劃</TITLE_TC>
-          <REMARK_EG>CINDERELLA&apos;S ENCHANTED CHRISTMAS</REMARK_EG>
-          <REMARK_TC>《Cinderella 聖誕奇緣》音樂劇</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15708&amp;performanceId=69778</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69779</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-25 11:45</PERFORMANCE_DATETIME>
-          <TITLE_EG>&quot;Cinderella&apos;s Enchanted Christmas&quot; by Pop Theatre - Tuen Mun Town Hall Venue Partnership Scheme</TITLE_EG>
-          <TITLE_TC>普 劇場 《Cinderella 聖誕奇緣》音樂劇－屯門大會堂場地伙伴計劃</TITLE_TC>
-          <REMARK_EG>CINDERELLA&apos;S ENCHANTED CHRISTMAS</REMARK_EG>
-          <REMARK_TC>《Cinderella 聖誕奇緣》音樂劇</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15708&amp;performanceId=69779</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69780</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-26 15:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>&quot;Cinderella&apos;s Enchanted Christmas&quot; by Pop Theatre - Tuen Mun Town Hall Venue Partnership Scheme</TITLE_EG>
-          <TITLE_TC>普 劇場 《Cinderella 聖誕奇緣》音樂劇－屯門大會堂場地伙伴計劃</TITLE_TC>
-          <REMARK_EG>CINDERELLA&apos;S ENCHANTED CHRISTMAS</REMARK_EG>
-          <REMARK_TC>《Cinderella 聖誕奇緣》音樂劇</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15708&amp;performanceId=69780</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69781</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 11:45</PERFORMANCE_DATETIME>
-          <TITLE_EG>&quot;Cinderella&apos;s Enchanted Christmas&quot; by Pop Theatre - Tuen Mun Town Hall Venue Partnership Scheme</TITLE_EG>
-          <TITLE_TC>普 劇場 《Cinderella 聖誕奇緣》音樂劇－屯門大會堂場地伙伴計劃</TITLE_TC>
-          <REMARK_EG>CINDERELLA&apos;S ENCHANTED CHRISTMAS</REMARK_EG>
-          <REMARK_TC>《Cinderella 聖誕奇緣》音樂劇</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15708&amp;performanceId=69781</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69782</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-25 15:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>&quot;Cinderella&apos;s Enchanted Christmas&quot; by Pop Theatre - Tuen Mun Town Hall Venue Partnership Scheme</TITLE_EG>
-          <TITLE_TC>普 劇場 《Cinderella 聖誕奇緣》音樂劇－屯門大會堂場地伙伴計劃</TITLE_TC>
-          <REMARK_EG>CINDERELLA&apos;S ENCHANTED CHRISTMAS</REMARK_EG>
-          <REMARK_TC>《Cinderella 聖誕奇緣》音樂劇</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15708&amp;performanceId=69782</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69783</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-20 15:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>&quot;Cinderella&apos;s Enchanted Christmas&quot; by Pop Theatre - Tuen Mun Town Hall Venue Partnership Scheme</TITLE_EG>
-          <TITLE_TC>普 劇場 《Cinderella 聖誕奇緣》音樂劇－屯門大會堂場地伙伴計劃</TITLE_TC>
-          <REMARK_EG>CINDERELLA&apos;S ENCHANTED CHRISTMAS</REMARK_EG>
-          <REMARK_TC>《Cinderella 聖誕奇緣》音樂劇</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15708&amp;performanceId=69783</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69784</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-19 15:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>&quot;Cinderella&apos;s Enchanted Christmas&quot; by Pop Theatre - Tuen Mun Town Hall Venue Partnership Scheme</TITLE_EG>
-          <TITLE_TC>普 劇場 《Cinderella 聖誕奇緣》音樂劇－屯門大會堂場地伙伴計劃</TITLE_TC>
-          <REMARK_EG>CINDERELLA&apos;S ENCHANTED CHRISTMAS</REMARK_EG>
-          <REMARK_TC>《Cinderella 聖誕奇緣》音樂劇</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15708&amp;performanceId=69784</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>69785</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-20 11:45</PERFORMANCE_DATETIME>
-          <TITLE_EG>&quot;Cinderella&apos;s Enchanted Christmas&quot; by Pop Theatre - Tuen Mun Town Hall Venue Partnership Scheme</TITLE_EG>
-          <TITLE_TC>普 劇場 《Cinderella 聖誕奇緣》音樂劇－屯門大會堂場地伙伴計劃</TITLE_TC>
-          <REMARK_EG>CINDERELLA&apos;S ENCHANTED CHRISTMAS</REMARK_EG>
-          <REMARK_TC>《Cinderella 聖誕奇緣》音樂劇</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15708&amp;performanceId=69785</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
@@ -4706,269 +4313,6 @@
       </PERFORMANCES>
     </EVENT>
     <EVENT>
-      <ST_DATE>20261121</ST_DATE>
-      <ED_DATE>20261227</ED_DATE>
-      <EVENT_CODE>HU26CINE11A</EVENT_CODE>
-      <EVENT_EG>(AC) HKIFF Cine Fan Programme (Nov-Dec)</EVENT_EG>
-      <EVENT_TC>(AC) 電影節發燒友Cine Fan節目(11-12月)</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15764</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Film</EG>
-          <TC>電影</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Film</EG>
-          <TC>電影</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>AC</VENUE_CODE>
-        <VENUE_EG>HONG KONG ARTS CENTRE</VENUE_EG>
-        <VENUE_TC>香港藝術中心</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>Hong Kong Island</REGION_EG>
-        <REGION_TC>香港</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>70221</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 14:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Funny Games (2007)</TITLE_EG>
-          <TITLE_TC>瘋殺遊戲</TITLE_TC>
-          <REMARK_EG>FUNNY GAMES (2007)</REMARK_EG>
-          <REMARK_TC>瘋殺遊戲</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70221</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70383</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-20 19:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>The Autobiography of Nicolae Ceaușescu</TITLE_EG>
-          <TITLE_TC>壽西斯古自傳</TITLE_TC>
-          <REMARK_EG>AUTOBIOGRAPHY OF NICOLAE CEAUSESCU</REMARK_EG>
-          <REMARK_TC>壽西斯古自傳</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70383</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70596</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 19:45</PERFORMANCE_DATETIME>
-          <TITLE_EG>Amour</TITLE_EG>
-          <TITLE_TC>愛</TITLE_TC>
-          <REMARK_EG>AMOUR</REMARK_EG>
-          <REMARK_TC>愛</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70596</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70597</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-26 14:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Lemmings</TITLE_EG>
-          <TITLE_TC>毀滅之路</TITLE_TC>
-          <REMARK_EG>LEMMINGS</REMARK_EG>
-          <REMARK_TC>毀滅之路</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70597</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70599</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-19 14:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Amour (Film Course)</TITLE_EG>
-          <TITLE_TC>愛（電影課程）</TITLE_TC>
-          <REMARK_EG>AMOUR</REMARK_EG>
-          <REMARK_TC>愛</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70599</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70600</REF_NO>
-          <PERFORMANCE_DATETIME>2026-11-22 13:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Benny&apos;s Video + Funny Games (1997) (Film Course)</TITLE_EG>
-          <TITLE_TC>熒光血影＋你玩得起，你玩唔起（電影課程）</TITLE_TC>
-          <REMARK_EG>BENNY&apos;S VIDEO + FUNNY GAMES (1997)</REMARK_EG>
-          <REMARK_TC>熒光血影＋你玩得起，你玩唔起</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70600</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70602</REF_NO>
-          <PERFORMANCE_DATETIME>2026-11-21 14:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>The Seventh Continent + 71 Fragments of a Chronology of Chance (Film Course)</TITLE_EG>
-          <TITLE_TC>第七洲＋機緣七十一面觀（電影課程）</TITLE_TC>
-          <REMARK_EG>SEVENTH CONTINENT + 71 FRAGMENTS…</REMARK_EG>
-          <REMARK_TC>第七洲＋機緣七十一面觀</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70602</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70603</REF_NO>
-          <PERFORMANCE_DATETIME>2026-11-21 20:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Child&apos;s Pose</TITLE_EG>
-          <TITLE_TC>怪獸慈母心</TITLE_TC>
-          <REMARK_EG>CHILD&apos;S POSE</REMARK_EG>
-          <REMARK_TC>怪獸慈母心</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70603</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70604</REF_NO>
-          <PERFORMANCE_DATETIME>2026-11-22 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Aferim!</TITLE_EG>
-          <TITLE_TC>押奴記</TITLE_TC>
-          <REMARK_EG>AFERIM!</REMARK_EG>
-          <REMARK_TC>押奴記</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70604</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70605</REF_NO>
-          <PERFORMANCE_DATETIME>2026-11-28 17:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Funny Games (2007)</TITLE_EG>
-          <TITLE_TC>瘋殺遊戲</TITLE_TC>
-          <REMARK_EG>FUNNY GAMES (2007)</REMARK_EG>
-          <REMARK_TC>瘋殺遊戲</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70605</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70606</REF_NO>
-          <PERFORMANCE_DATETIME>2026-11-28 20:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>12:08 East of Bucharest</TITLE_EG>
-          <TITLE_TC>布加勒斯特以東午後8分</TITLE_TC>
-          <REMARK_EG>12:08 EAST OF BUCHAREST</REMARK_EG>
-          <REMARK_TC>布加勒斯特以東午後8分</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70606</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70607</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-06 20:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Thesis</TITLE_EG>
-          <TITLE_TC>死亡論文</TITLE_TC>
-          <REMARK_EG>THESIS</REMARK_EG>
-          <REMARK_TC>死亡論文</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70607</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70608</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-06 17:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>California Dreamin&apos;</TITLE_EG>
-          <TITLE_TC>加州夢</TITLE_TC>
-          <REMARK_EG>CALIFORNIA DREAMIN&apos;</REMARK_EG>
-          <REMARK_TC>加州夢</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70608</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70609</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-12 17:45</PERFORMANCE_DATETIME>
-          <TITLE_EG>Occident</TITLE_EG>
-          <TITLE_TC>幸福在西方</TITLE_TC>
-          <REMARK_EG>OCCIDENT</REMARK_EG>
-          <REMARK_TC>幸福在西方</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70609</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70610</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-12 20:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>4 Months, 3 Weeks and 2 Days</TITLE_EG>
-          <TITLE_TC>4月3周2日──墮胎日記</TITLE_TC>
-          <REMARK_EG>4 MONTHS, 3 WEEKS AND 2 DAYS</REMARK_EG>
-          <REMARK_TC>4月3周2日──墮胎日記</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70610</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70611</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-19 17:45</PERFORMANCE_DATETIME>
-          <TITLE_EG>Aferim!</TITLE_EG>
-          <TITLE_TC>押奴記</TITLE_TC>
-          <REMARK_EG>AFERIM!</REMARK_EG>
-          <REMARK_TC>押奴記</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70611</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70612</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-19 20:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>If I Want to Whistle, I Whistle</TITLE_EG>
-          <TITLE_TC>逆風少年越獄記</TITLE_TC>
-          <REMARK_EG>IF I WANT TO WHISTLE, I WHISTLE</REMARK_EG>
-          <REMARK_TC>逆風少年越獄記</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70612</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70613</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-20 13:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>The Vanishing</TITLE_EG>
-          <TITLE_TC>神秘失蹤</TITLE_TC>
-          <REMARK_EG>THE VANISHING</REMARK_EG>
-          <REMARK_TC>神秘失蹤</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70613</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70614</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-20 16:15</PERFORMANCE_DATETIME>
-          <TITLE_EG>Thesis</TITLE_EG>
-          <TITLE_TC>死亡論文</TITLE_TC>
-          <REMARK_EG>THESIS</REMARK_EG>
-          <REMARK_TC>死亡論文</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70614</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70615</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-05 17:45</PERFORMANCE_DATETIME>
-          <TITLE_EG>Lemmings</TITLE_EG>
-          <TITLE_TC>毀滅之路</TITLE_TC>
-          <REMARK_EG>LEMMINGS</REMARK_EG>
-          <REMARK_TC>毀滅之路</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70615</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70616</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 16:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>The White Ribbon</TITLE_EG>
-          <TITLE_TC>白色恐懼</TITLE_TC>
-          <REMARK_EG>THE WHITE RIBBON</REMARK_EG>
-          <REMARK_TC>白色恐懼</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70616</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70617</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-26 19:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hidden</TITLE_EG>
-          <TITLE_TC>偷拍</TITLE_TC>
-          <REMARK_EG>HIDDEN</REMARK_EG>
-          <REMARK_TC>偷拍</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70617</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70618</REF_NO>
-          <PERFORMANCE_DATETIME>2026-11-28 14:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Code Unknown (Film Course)</TITLE_EG>
-          <TITLE_TC>巴黎怨曲（電影課程）</TITLE_TC>
-          <REMARK_EG>CODE UNKNOWN</REMARK_EG>
-          <REMARK_TC>巴黎怨曲</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70618</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70619</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-05 14:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>The Piano Teacher (Film Course)</TITLE_EG>
-          <TITLE_TC>鋼琴教師（電影課程）</TITLE_TC>
-          <REMARK_EG>THE PIANO TEACHER</REMARK_EG>
-          <REMARK_TC>鋼琴教師</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70619</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70620</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-06 13:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hidden (Film Course)</TITLE_EG>
-          <TITLE_TC>偷拍（電影課程）</TITLE_TC>
-          <REMARK_EG>HIDDEN</REMARK_EG>
-          <REMARK_TC>偷拍</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70620</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70621</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-12 14:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>The White Ribbon (Film Course)</TITLE_EG>
-          <TITLE_TC>白色恐懼（電影課程）</TITLE_TC>
-          <REMARK_EG>THE WHITE RIBBON</REMARK_EG>
-          <REMARK_TC>白色恐懼</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15764&amp;performanceId=70621</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
       <ST_DATE>20270114</ST_DATE>
       <ED_DATE>20270114</ED_DATE>
       <EVENT_CODE>HU27JOE</EVENT_CODE>
@@ -5186,48 +4530,6 @@
       </PERFORMANCES>
     </EVENT>
     <EVENT>
-      <ST_DATE>20261227</ST_DATE>
-      <ED_DATE>20261227</ED_DATE>
-      <EVENT_CODE>HU26PACC</EVENT_CODE>
-      <EVENT_EG>Pro Arte Christmas Concert – Christmas &amp; Pictures</EVENT_EG>
-      <EVENT_TC>Pro Arte 聖誕音樂會 - 聖誕樂繪</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15825</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Music</EG>
-          <TC>音樂</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Western Orchestral Music</EG>
-          <TC>西樂團音樂</TC>
-        </SUB_CAT>
-        <SUB_CAT>
-          <EG>Western Instrumental Music</EG>
-          <TC>西方器樂</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>HKCC</VENUE_CODE>
-        <VENUE_EG>HONG KONG CULTURAL CENTRE</VENUE_EG>
-        <VENUE_TC>香港文化中心</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>Kowloon</REGION_EG>
-        <REGION_TC>九龍</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>70387</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 20:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Pro Arte Christmas Concert – Christmas &amp; Pictures</TITLE_EG>
-          <TITLE_TC>Pro Arte 聖誕音樂會 - 聖誕樂繪</TITLE_TC>
-          <REMARK_EG>PRO ARTE CHRISTMAS CONCERT</REMARK_EG>
-          <REMARK_TC>PRO ARTE 聖誕音樂會</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15825&amp;performanceId=70387</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
       <ST_DATE>20270113</ST_DATE>
       <ED_DATE>20270113</ED_DATE>
       <EVENT_CODE>HK27PA23</EVENT_CODE>
@@ -5383,53 +4685,6 @@
           <REMARK_EG>UNTIL THE DAWN</REMARK_EG>
           <REMARK_TC>末日廿四</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15846&amp;performanceId=70425</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
-      <ST_DATE>20261227</ST_DATE>
-      <ED_DATE>20261227</ED_DATE>
-      <EVENT_CODE>HR26CCDC6</EVENT_CODE>
-      <EVENT_EG>GOOD SHOW 2026</EVENT_EG>
-      <EVENT_TC>GOOD SHOW 2026</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15848</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Dance</EG>
-          <TC>舞蹈</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Modern Dance</EG>
-          <TC>現代舞</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>TPCC</VENUE_CODE>
-        <VENUE_EG>TAI PO CIVIC CENTRE</VENUE_EG>
-        <VENUE_TC>大埔文娛中心</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>New Territories</REGION_EG>
-        <REGION_TC>新界</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>70386</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>GOOD SHOW 2026</TITLE_EG>
-          <TITLE_TC>GOOD SHOW 2026</TITLE_TC>
-          <REMARK_EG>GOOD SHOW 2026</REMARK_EG>
-          <REMARK_TC></REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15848&amp;performanceId=70386</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70388</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 14:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>GOOD SHOW 2026</TITLE_EG>
-          <TITLE_TC>GOOD SHOW 2026</TITLE_TC>
-          <REMARK_EG>GOOD SHOW 2026</REMARK_EG>
-          <REMARK_TC></REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15848&amp;performanceId=70388</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
@@ -5909,48 +5164,6 @@
       </PERFORMANCES>
     </EVENT>
     <EVENT>
-      <ST_DATE>20261227</ST_DATE>
-      <ED_DATE>20261227</ED_DATE>
-      <EVENT_CODE>HR26YWCA2</EVENT_CODE>
-      <EVENT_EG>The Burning Phoenix: Loo Sze-wang and HKYWCACO</EVENT_EG>
-      <EVENT_TC>浴火鳳凰 - 盧思泓與香港女青中樂團</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15871</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Music</EG>
-          <TC>音樂</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Chinese Orchestral Music</EG>
-          <TC>中樂團音樂</TC>
-        </SUB_CAT>
-        <SUB_CAT>
-          <EG>Chinese Instrumental Music</EG>
-          <TC>中樂器樂</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>TWTH</VENUE_CODE>
-        <VENUE_EG>TSUEN WAN TOWN HALL</VENUE_EG>
-        <VENUE_TC>荃灣大會堂</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>New Territories</REGION_EG>
-        <REGION_TC>新界</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>70644</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 20:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>The Burning Phoenix: Loo Sze-wang and HKYWCACO</TITLE_EG>
-          <TITLE_TC>浴火鳳凰 - 盧思泓與香港女青中樂團</TITLE_TC>
-          <REMARK_EG>LOO SZE-WANG AND HKYWCACO</REMARK_EG>
-          <REMARK_TC>浴火鳳凰 - 盧思泓與香港女青中樂團</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15871&amp;performanceId=70644</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
       <ST_DATE>20261230</ST_DATE>
       <ED_DATE>20261230</ED_DATE>
       <EVENT_CODE>HU26HON</EVENT_CODE>
@@ -6032,15 +5245,6 @@
           <REMARK_EG>HONG KONG SCIENCE MUSEUM PERMANENT EXHIBITIONS</REMARK_EG>
           <REMARK_TC>香港科學館常設展覽</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15878&amp;performanceId=70654</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70661</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-26 10:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Science Museum Permanent Exhibitions: Admission Tickets of December</TITLE_EG>
-          <TITLE_TC>香港科學館常設展覽：十二月份展覽入場券</TITLE_TC>
-          <REMARK_EG>HONG KONG SCIENCE MUSEUM PERMANENT EXHIBITIONS</REMARK_EG>
-          <REMARK_TC>香港科學館常設展覽</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15878&amp;performanceId=70661</REFERENCE_LINK>
         </PERFORMANCE>
         <PERFORMANCE>
           <REF_NO>70673</REF_NO>
@@ -6712,44 +5916,6 @@
       </PERFORMANCES>
     </EVENT>
     <EVENT>
-      <ST_DATE>20261227</ST_DATE>
-      <ED_DATE>20261227</ED_DATE>
-      <EVENT_CODE>HU26FPC</EVENT_CODE>
-      <EVENT_EG>2026 Fantasy Piano Concert</EVENT_EG>
-      <EVENT_TC>2026 鋼琴奇妙音樂會</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15885</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Music</EG>
-          <TC>音樂</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Western Instrumental Music</EG>
-          <TC>西方器樂</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>HKCH</VENUE_CODE>
-        <VENUE_EG>HONG KONG CITY HALL</VENUE_EG>
-        <VENUE_TC>香港大會堂</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>Hong Kong Island</REGION_EG>
-        <REGION_TC>香港</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>70695</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 13:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>2026 Fantasy Piano Concert</TITLE_EG>
-          <TITLE_TC>2026 鋼琴奇妙音樂會</TITLE_TC>
-          <REMARK_EG>2026 FANTASY PIANO CONCERT</REMARK_EG>
-          <REMARK_TC>2026 鋼琴奇妙音樂會</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15885&amp;performanceId=70695</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
       <ST_DATE>20270111</ST_DATE>
       <ED_DATE>20270111</ED_DATE>
       <EVENT_CODE>HU27RAY</EVENT_CODE>
@@ -7306,48 +6472,6 @@
       </PERFORMANCES>
     </EVENT>
     <EVENT>
-      <ST_DATE>20261227</ST_DATE>
-      <ED_DATE>20261227</ED_DATE>
-      <EVENT_CODE>HR26DA</EVENT_CODE>
-      <EVENT_EG>Welcome to Dance in Attitude</EVENT_EG>
-      <EVENT_TC>Welcome to Dance in Attitude</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15900</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Dance</EG>
-          <TC>舞蹈</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Ballet</EG>
-          <TC>芭蕾舞</TC>
-        </SUB_CAT>
-        <SUB_CAT>
-          <EG>Hip-hop / Street Dance / Pop / Jazz</EG>
-          <TC>嘻哈／街頭／流行／爵士舞</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>YLT</VENUE_CODE>
-        <VENUE_EG>YUEN LONG THEATRE</VENUE_EG>
-        <VENUE_TC>元朗劇院</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>New Territories</REGION_EG>
-        <REGION_TC>新界</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>70715</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>WELCOME TO DANCE IN ATTITUDE</TITLE_EG>
-          <TITLE_TC>WELCOME TO DANCE IN ATTITUDE</TITLE_TC>
-          <REMARK_EG>WELCOME TO DANCE IN ATTITUDE</REMARK_EG>
-          <REMARK_TC></REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15900&amp;performanceId=70715</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
       <ST_DATE>20261224</ST_DATE>
       <ED_DATE>20270103</ED_DATE>
       <EVENT_CODE>HU26KBOOTS</EVENT_CODE>
@@ -7653,48 +6777,6 @@
       </PERFORMANCES>
     </EVENT>
     <EVENT>
-      <ST_DATE>20261227</ST_DATE>
-      <ED_DATE>20261227</ED_DATE>
-      <EVENT_CODE>HR26GNG</EVENT_CODE>
-      <EVENT_EG>Strings in the Winter Night</EVENT_EG>
-      <EVENT_TC>輕彈淺唱夜結他音樂會</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15911</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Music</EG>
-          <TC>音樂</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Western Orchestral Music</EG>
-          <TC>西樂團音樂</TC>
-        </SUB_CAT>
-        <SUB_CAT>
-          <EG>Western Instrumental Music</EG>
-          <TC>西方器樂</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>STTH</VENUE_CODE>
-        <VENUE_EG>SHA TIN TOWN HALL</VENUE_EG>
-        <VENUE_TC>沙田大會堂</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>New Territories</REGION_EG>
-        <REGION_TC>新界</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>70739</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 19:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Strings in the Winter Night</TITLE_EG>
-          <TITLE_TC>輕彈淺唱夜結他音樂會</TITLE_TC>
-          <REMARK_EG>STRINGS IN THE WINTER NIGHT</REMARK_EG>
-          <REMARK_TC>輕彈淺唱夜結他音樂會</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15911&amp;performanceId=70739</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
       <ST_DATE>20270225</ST_DATE>
       <ED_DATE>20270225</ED_DATE>
       <EVENT_CODE>HR27YUM</EVENT_CODE>
@@ -7729,44 +6811,6 @@
           <REMARK_EG></REMARK_EG>
           <REMARK_TC>悅鳴花放喜羊羊折子戲</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15913&amp;performanceId=70727</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
-      <ST_DATE>20261227</ST_DATE>
-      <ED_DATE>20261227</ED_DATE>
-      <EVENT_CODE>HU26SUAW2</EVENT_CODE>
-      <EVENT_EG>Children &amp; Youngsters Cantonese Opera Performance</EVENT_EG>
-      <EVENT_TC>梓銣藝敍天-兒童及青少年粵劇折子戲匯演</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15919</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Chinese Opera</EG>
-          <TC>中國戲曲</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Other Chinese Opera / Operatic Songs</EG>
-          <TC>其他中國戲曲</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>KST</VENUE_CODE>
-        <VENUE_EG>KO SHAN THEATRE</VENUE_EG>
-        <VENUE_TC>高山劇場</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>Kowloon</REGION_EG>
-        <REGION_TC>九龍</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>70740</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 14:15</PERFORMANCE_DATETIME>
-          <TITLE_EG>Children &amp; Youngsters Cantonese Opera Performance</TITLE_EG>
-          <TITLE_TC>兒童及青少年粵劇折子戲匯演</TITLE_TC>
-          <REMARK_EG>CHILDREN &amp; YOUNGSTERS CANTONESE OPERA</REMARK_EG>
-          <REMARK_TC>兒童及青少年粵劇折子戲匯演</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15919&amp;performanceId=70740</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
@@ -7954,14 +6998,43 @@
           <REMARK_TC>香港科學館專題展覽及常設展覽</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15927&amp;performanceId=70788</REFERENCE_LINK>
         </PERFORMANCE>
+      </PERFORMANCES>
+    </EVENT>
+    <EVENT>
+      <ST_DATE>20270322</ST_DATE>
+      <ED_DATE>20270322</ED_DATE>
+      <EVENT_CODE>HU27JOE2</EVENT_CODE>
+      <EVENT_EG>Pop Legend Joe Junior The Diamond Jubilee Concert (Hong Kong Cultural Centre)</EVENT_EG>
+      <EVENT_TC>Joe Junior 樂壇六十載鑽禧演唱會 (香港文化中心)</EVENT_TC>
+      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15930</REFERENCE_LINK>
+      <CATEGORY>
+        <MAIN_CAT>
+          <EG>Pop Concerts</EG>
+          <TC>流行音樂會</TC>
+        </MAIN_CAT>
+        <SUB_CAT>
+          <EG>Pop Concerts</EG>
+          <TC>流行音樂會</TC>
+        </SUB_CAT>
+      </CATEGORY>
+      <LOCATION>
+        <VENUE_CODE>HKCC</VENUE_CODE>
+        <VENUE_EG>HONG KONG CULTURAL CENTRE</VENUE_EG>
+        <VENUE_TC>香港文化中心</VENUE_TC>
+        <CITY_EG>Hong Kong, China</CITY_EG>
+        <CITY_TC>中國香港</CITY_TC>
+        <REGION_EG>Kowloon</REGION_EG>
+        <REGION_TC>九龍</REGION_TC>
+      </LOCATION>
+      <PERFORMANCES>
         <PERFORMANCE>
-          <REF_NO>70791</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-26 10:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Science Museum Special Exhibition &quot;Meet the Ocean&quot; &amp; Permanent Exhibitions (December)</TITLE_EG>
-          <TITLE_TC>香港科學館專題展覽「遇見海洋」及常設展覽（十二月）</TITLE_TC>
-          <REMARK_EG>HONG KONG SCIENCE MUSEUM SPECIAL &amp; PERMANENT EXHIBITIONS</REMARK_EG>
-          <REMARK_TC>香港科學館專題展覽及常設展覽</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15927&amp;performanceId=70791</REFERENCE_LINK>
+          <REF_NO>70742</REF_NO>
+          <PERFORMANCE_DATETIME>2027-03-22 19:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>Pop Legend Joe Junior The Diamond Jubilee Concert (Hong Kong Cultural Centre)</TITLE_EG>
+          <TITLE_TC>Joe Junior 樂壇六十載鑽禧演唱會 (香港文化中心)</TITLE_TC>
+          <REMARK_EG>POP LEGEND JOE JUNIOR THE DIAMOND JUBILEE CONCERT</REMARK_EG>
+          <REMARK_TC>JOE JUNIOR 樂壇六十載鑽禧演唱會</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15930&amp;performanceId=70742</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
@@ -11511,15 +10584,6 @@
           <REMARK_TC>太空館展覽廳</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15991&amp;performanceId=71170</REFERENCE_LINK>
         </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>71177</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-26 10:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Space Museum Exhibition Halls: Admission Tickets of December</TITLE_EG>
-          <TITLE_TC>香港太空館展覽廳：十二月份展覽入場券</TITLE_TC>
-          <REMARK_EG>SPACE MUSEUM EXHIBITION HALLS</REMARK_EG>
-          <REMARK_TC>太空館展覽廳</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15991&amp;performanceId=71177</REFERENCE_LINK>
-        </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
     <EVENT>
@@ -11550,15 +10614,6 @@
       </LOCATION>
       <PERFORMANCES>
         <PERFORMANCE>
-          <REF_NO>71185</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-26 14:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Shenzhou 13 - Space Travel (2-31 December)</TITLE_EG>
-          <TITLE_TC>窗外是藍星之太空旅行 (12月2-31日)</TITLE_TC>
-          <REMARK_EG>SHENZHOU 13 - SPACE TRAVEL</REMARK_EG>
-          <REMARK_TC>窗外是藍星之太空旅行</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15992&amp;performanceId=71185</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
           <REF_NO>71186</REF_NO>
           <PERFORMANCE_DATETIME>2026-12-27 14:00</PERFORMANCE_DATETIME>
           <TITLE_EG>Shenzhou 13 - Space Travel (2-31 December)</TITLE_EG>
@@ -11566,15 +10621,6 @@
           <REMARK_EG>SHENZHOU 13 - SPACE TRAVEL</REMARK_EG>
           <REMARK_TC>窗外是藍星之太空旅行</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15992&amp;performanceId=71186</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>71193</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-26 18:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Shenzhou 13 - Space Travel (2-31 December)</TITLE_EG>
-          <TITLE_TC>窗外是藍星之太空旅行 (12月2-31日)</TITLE_TC>
-          <REMARK_EG>SHENZHOU 13 - SPACE TRAVEL</REMARK_EG>
-          <REMARK_TC>窗外是藍星之太空旅行</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15992&amp;performanceId=71193</REFERENCE_LINK>
         </PERFORMANCE>
         <PERFORMANCE>
           <REF_NO>71194</REF_NO>
@@ -11660,15 +10706,6 @@
       </LOCATION>
       <PERFORMANCES>
         <PERFORMANCE>
-          <REF_NO>71237</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-26 11:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Wild Asia: Life at Extremes (2-31 December)</TITLE_EG>
-          <TITLE_TC>極境亞洲之生命奇跡 (12月2-31日)</TITLE_TC>
-          <REMARK_EG>WILD ASIA: LIFE AT EXTREMES</REMARK_EG>
-          <REMARK_TC>極境亞洲之生命奇跡</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15993&amp;performanceId=71237</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
           <REF_NO>71238</REF_NO>
           <PERFORMANCE_DATETIME>2026-12-27 11:00</PERFORMANCE_DATETIME>
           <TITLE_EG>Wild Asia: Life at Extremes (2-31 December)</TITLE_EG>
@@ -11678,15 +10715,6 @@
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15993&amp;performanceId=71238</REFERENCE_LINK>
         </PERFORMANCE>
         <PERFORMANCE>
-          <REF_NO>71245</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-26 15:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Wild Asia: Life at Extremes (2-31 December)</TITLE_EG>
-          <TITLE_TC>極境亞洲之生命奇跡 (12月2-31日)</TITLE_TC>
-          <REMARK_EG>WILD ASIA: LIFE AT EXTREMES</REMARK_EG>
-          <REMARK_TC>極境亞洲之生命奇跡</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15993&amp;performanceId=71245</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
           <REF_NO>71246</REF_NO>
           <PERFORMANCE_DATETIME>2026-12-27 15:30</PERFORMANCE_DATETIME>
           <TITLE_EG>Wild Asia: Life at Extremes (2-31 December)</TITLE_EG>
@@ -11694,15 +10722,6 @@
           <REMARK_EG>WILD ASIA: LIFE AT EXTREMES</REMARK_EG>
           <REMARK_TC>極境亞洲之生命奇跡</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15993&amp;performanceId=71246</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>71253</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-26 20:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Wild Asia: Life at Extremes (2-31 December)</TITLE_EG>
-          <TITLE_TC>極境亞洲之生命奇跡 (12月2-31日)</TITLE_TC>
-          <REMARK_EG>WILD ASIA: LIFE AT EXTREMES</REMARK_EG>
-          <REMARK_TC>極境亞洲之生命奇跡</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15993&amp;performanceId=71253</REFERENCE_LINK>
         </PERFORMANCE>
         <PERFORMANCE>
           <REF_NO>71254</REF_NO>
@@ -11761,15 +10780,6 @@
       </LOCATION>
       <PERFORMANCES>
         <PERFORMANCE>
-          <REF_NO>71279</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-26 12:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Explore 3D (2-31 December)</TITLE_EG>
-          <TITLE_TC>尋星探宇 3D (12月2-31日)</TITLE_TC>
-          <REMARK_EG>EXPLORE 3D</REMARK_EG>
-          <REMARK_TC>尋星探宇 3D</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15994&amp;performanceId=71279</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
           <REF_NO>71280</REF_NO>
           <PERFORMANCE_DATETIME>2026-12-27 12:30</PERFORMANCE_DATETIME>
           <TITLE_EG>Explore 3D (2-31 December)</TITLE_EG>
@@ -11777,15 +10787,6 @@
           <REMARK_EG>EXPLORE 3D</REMARK_EG>
           <REMARK_TC>尋星探宇 3D</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15994&amp;performanceId=71280</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>71287</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-26 17:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Explore 3D (2-31 December)</TITLE_EG>
-          <TITLE_TC>尋星探宇 3D (12月2-31日)</TITLE_TC>
-          <REMARK_EG>EXPLORE 3D</REMARK_EG>
-          <REMARK_TC>尋星探宇 3D</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15994&amp;performanceId=71287</REFERENCE_LINK>
         </PERFORMANCE>
         <PERFORMANCE>
           <REF_NO>71288</REF_NO>
@@ -14324,6 +13325,48 @@
       </PERFORMANCES>
     </EVENT>
     <EVENT>
+      <ST_DATE>20270212</ST_DATE>
+      <ED_DATE>20270212</ED_DATE>
+      <EVENT_CODE>HU27IMC1</EVENT_CODE>
+      <EVENT_EG>Hong Kong Metropolis Youth Chamber Orchestra - Young Musicians Concert</EVENT_EG>
+      <EVENT_TC>香港都會青少年室樂團 - 青少年音樂會</EVENT_TC>
+      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/16067</REFERENCE_LINK>
+      <CATEGORY>
+        <MAIN_CAT>
+          <EG>Music</EG>
+          <TC>音樂</TC>
+        </MAIN_CAT>
+        <SUB_CAT>
+          <EG>Western Orchestral Music</EG>
+          <TC>西樂團音樂</TC>
+        </SUB_CAT>
+        <SUB_CAT>
+          <EG>Western Instrumental Music</EG>
+          <TC>西方器樂</TC>
+        </SUB_CAT>
+      </CATEGORY>
+      <LOCATION>
+        <VENUE_CODE>HKCC</VENUE_CODE>
+        <VENUE_EG>HONG KONG CULTURAL CENTRE</VENUE_EG>
+        <VENUE_TC>香港文化中心</VENUE_TC>
+        <CITY_EG>Hong Kong, China</CITY_EG>
+        <CITY_TC>中國香港</CITY_TC>
+        <REGION_EG>Kowloon</REGION_EG>
+        <REGION_TC>九龍</REGION_TC>
+      </LOCATION>
+      <PERFORMANCES>
+        <PERFORMANCE>
+          <REF_NO>71531</REF_NO>
+          <PERFORMANCE_DATETIME>2027-02-12 19:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>Hong Kong Metropolis Youth Chamber Orchestra - Young Musicians Concert</TITLE_EG>
+          <TITLE_TC>香港都會青少年室樂團 - 青少年音樂會</TITLE_TC>
+          <REMARK_EG>HKMYCO-YOUNG MUSICIANS CONCERT</REMARK_EG>
+          <REMARK_TC>香港都會青少年室樂團 - 青少年音樂會</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16067&amp;performanceId=71531</REFERENCE_LINK>
+        </PERFORMANCE>
+      </PERFORMANCES>
+    </EVENT>
+    <EVENT>
       <ST_DATE>20270227</ST_DATE>
       <ED_DATE>20270228</ED_DATE>
       <EVENT_CODE>HU27KFOT2</EVENT_CODE>
@@ -14500,6 +13543,15 @@
           <REMARK_TC>香港科學館常設展覽</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16079&amp;performanceId=71556</REFERENCE_LINK>
         </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71557</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-02 10:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>Hong Kong Science Museum Permanent Exhibitions: Admission Tickets of January</TITLE_EG>
+          <TITLE_TC>香港科學館常設展覽：一月份展覽入場券</TITLE_TC>
+          <REMARK_EG>HONG KONG SCIENCE MUSEUM PERMANENT EXHIBITIONS</REMARK_EG>
+          <REMARK_TC>香港科學館常設展覽</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16079&amp;performanceId=71557</REFERENCE_LINK>
+        </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
     <EVENT>
@@ -14585,6 +13637,15 @@
           <REMARK_TC>太空館展覽廳</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16082&amp;performanceId=71590</REFERENCE_LINK>
         </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71591</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-02 10:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>Hong Kong Space Museum Exhibition Halls: Admission Tickets of January</TITLE_EG>
+          <TITLE_TC>香港太空館展覽廳：一月份展覽入場券</TITLE_TC>
+          <REMARK_EG>SPACE MUSEUM EXHIBITION HALLS</REMARK_EG>
+          <REMARK_TC>太空館展覽廳</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16082&amp;performanceId=71591</REFERENCE_LINK>
+        </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
     <EVENT>
@@ -14622,6 +13683,15 @@
           <REMARK_EG>HONG KONG SCIENCE MUSEUM SPECIAL &amp; PERMANENT EXHIBITIONS</REMARK_EG>
           <REMARK_TC>香港科學館專題展覽及常設展覽</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16083&amp;performanceId=71602</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71603</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-02 10:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>Hong Kong Science Museum Special Exhibition &quot;Meet the Ocean&quot; &amp; Permanent Exhibitions (January)</TITLE_EG>
+          <TITLE_TC>香港科學館專題展覽「遇見海洋」及常設展覽（一月）</TITLE_TC>
+          <REMARK_EG>HONG KONG SCIENCE MUSEUM SPECIAL &amp; PERMANENT EXHIBITIONS</REMARK_EG>
+          <REMARK_TC>香港科學館專題展覽及常設展覽</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16083&amp;performanceId=71603</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
@@ -14669,6 +13739,24 @@
           <REMARK_EG>SHENZHOU 13 - SPACE TRAVEL</REMARK_EG>
           <REMARK_TC>窗外是藍星之太空旅行</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16087&amp;performanceId=71679</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71681</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-02 18:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>Shenzhou 13 - Space Travel (1-31 January)</TITLE_EG>
+          <TITLE_TC>窗外是藍星之太空旅行 (1月1-31日)</TITLE_TC>
+          <REMARK_EG>SHENZHOU 13 - SPACE TRAVEL</REMARK_EG>
+          <REMARK_TC>窗外是藍星之太空旅行</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16087&amp;performanceId=71681</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71691</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-02 14:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>Shenzhou 13 - Space Travel (1-31 January)</TITLE_EG>
+          <TITLE_TC>窗外是藍星之太空旅行 (1月1-31日)</TITLE_TC>
+          <REMARK_EG>SHENZHOU 13 - SPACE TRAVEL</REMARK_EG>
+          <REMARK_TC>窗外是藍星之太空旅行</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16087&amp;performanceId=71691</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
@@ -14726,6 +13814,33 @@
           <REMARK_TC>極境亞洲之生命奇跡</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16088&amp;performanceId=71719</REFERENCE_LINK>
         </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71720</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-02 15:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>Wild Asia: Life at Extremes (1-31 January)</TITLE_EG>
+          <TITLE_TC>極境亞洲之生命奇跡 (1月1-31日)</TITLE_TC>
+          <REMARK_EG>WILD ASIA: LIFE AT EXTREMES</REMARK_EG>
+          <REMARK_TC>極境亞洲之生命奇跡</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16088&amp;performanceId=71720</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71730</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-02 11:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>Wild Asia: Life at Extremes (1-31 January)</TITLE_EG>
+          <TITLE_TC>極境亞洲之生命奇跡 (1月1-31日)</TITLE_TC>
+          <REMARK_EG>WILD ASIA: LIFE AT EXTREMES</REMARK_EG>
+          <REMARK_TC>極境亞洲之生命奇跡</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16088&amp;performanceId=71730</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71738</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-02 20:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>Wild Asia: Life at Extremes (1-31 January)</TITLE_EG>
+          <TITLE_TC>極境亞洲之生命奇跡 (1月1-31日)</TITLE_TC>
+          <REMARK_EG>WILD ASIA: LIFE AT EXTREMES</REMARK_EG>
+          <REMARK_TC>極境亞洲之生命奇跡</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16088&amp;performanceId=71738</REFERENCE_LINK>
+        </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
     <EVENT>
@@ -14772,6 +13887,24 @@
           <REMARK_EG>EXPLORE 3D</REMARK_EG>
           <REMARK_TC>尋星探宇 3D</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16089&amp;performanceId=71783</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71784</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-02 17:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>Explore 3D (1-31 January)</TITLE_EG>
+          <TITLE_TC>尋星探宇 3D (1月1-31日)</TITLE_TC>
+          <REMARK_EG>EXPLORE 3D</REMARK_EG>
+          <REMARK_TC>尋星探宇 3D</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16089&amp;performanceId=71784</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71794</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-02 12:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>Explore 3D (1-31 January)</TITLE_EG>
+          <TITLE_TC>尋星探宇 3D (1月1-31日)</TITLE_TC>
+          <REMARK_EG>EXPLORE 3D</REMARK_EG>
+          <REMARK_TC>尋星探宇 3D</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16089&amp;performanceId=71794</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
