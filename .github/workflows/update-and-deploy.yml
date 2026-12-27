@@ -1,0 +1,115 @@
+# Update and deploy 香港藝文節目資訊庫 to GitHub Pages.
+#
+# This file does nothing while it only exists on a local computer.
+# It runs only after it is in the GitHub repository curatorcentral and
+# GitHub Pages is enabled there with "GitHub Actions" as the source.
+#
+# Each run:
+#   1. runs scripts/daily_update.sh (downloads the DATA.GOV.HK open data,
+#      keeps the last good data if a download or update fails, rebuilds dist-site/)
+#   2. checks the visitor package in dist-site/
+#   3. commits the updated data back to the repository when it changed
+#   4. deploys only dist-site/ (the visitor files) to GitHub Pages
+
+name: Update and deploy GitHub Pages
+
+on:
+  # Manual run from the Actions tab.
+  workflow_dispatch:
+  # Daily at 06:15 Hong Kong time.
+  schedule:
+    - cron: "15 6 * * *"
+      timezone: "Asia/Hong_Kong"
+
+permissions:
+  contents: read
+
+# One run at a time, so two runs do not commit or deploy over each other.
+concurrency:
+  group: curatorcentral-pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      deploy_ok: ${{ steps.ready.outputs.deploy_ok }}
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Daily update
+        id: update
+        continue-on-error: true
+        env:
+          TZ: Asia/Hong_Kong
+        run: bash scripts/daily_update.sh
+
+      - name: Check the visitor package
+        id: ready
+        run: |
+          set -euo pipefail
+          for f in dist-site/index.html dist-site/data/dashboard-data.js dist-site/robots.txt dist-site/.nojekyll; do
+            test -f "$f" || { echo "::error::missing $f"; exit 1; }
+          done
+          extra="$(find dist-site -type f | sed 's#^dist-site/##' | grep -vxF -e index.html -e data/dashboard-data.js -e robots.txt -e .nojekyll || true)"
+          if [ -n "$extra" ]; then
+            echo "::error::unexpected files in dist-site: $extra"
+            exit 1
+          fi
+          grep -qF '博物志略 ．curatorcentral' dist-site/index.html || { echo "::error::kicker missing"; exit 1; }
+          grep -qF '<h1>香港藝文節目資訊庫</h1>' dist-site/index.html || grep -qF '香港藝文節目資訊庫' dist-site/index.html || { echo "::error::title missing"; exit 1; }
+          if grep -qi 'noindex' dist-site/index.html; then
+            echo "::error::visitor page still contains noindex"
+            exit 1
+          fi
+          if [ "${{ steps.update.outcome }}" != "success" ]; then
+            echo "::warning::Daily update exited with an error. The last good data was kept; deploying that package."
+          fi
+          echo "deploy_ok=true" >> "$GITHUB_OUTPUT"
+
+      - name: Commit updated site data
+        id: commit
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- index.html data/dashboard-data.js data/last-good data/last-good-page dist-site
+          if git diff --cached --quiet; then
+            echo "No site data changes to commit."
+            exit 0
+          fi
+          git commit -m "Update programme data $(TZ=Asia/Hong_Kong date '+%Y-%m-%d %H:%M') HKT"
+          branch="${GITHUB_REF_NAME}"
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:refs/heads/${branch}"; then
+              exit 0
+            fi
+            git pull --rebase origin "${branch}"
+          done
+          echo "::warning::Could not push the updated data back to the repository."
+          exit 1
+
+      - name: Upload visitor site files
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist-site
+          include-hidden-files: true
+
+  deploy:
+    needs: update
+    if: needs.update.outputs.deploy_ok == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

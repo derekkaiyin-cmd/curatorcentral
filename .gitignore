@@ -1,0 +1,9 @@
+# Local run leftovers from scripts/daily_update.sh and the build. Not part of the site.
+logs/
+.daily-update.lock
+.daily-update-work/
+.dist-site-build-*/
+dist-site.zip
+data/last-update-report.json
+__pycache__/
+*.pyc

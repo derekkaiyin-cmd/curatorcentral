@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>香港藝文節目資訊庫</title>
+<style>
+  :root {
+    --paper: #f4f0e8;
+    --panel: #faf7f1;
+    --ink: #1a1714;
+    --muted: #5c554c;
+    --line: #d9d0c2;
+    --rule: #1a1714;
+    --black: #12110f;
+    --ivory: #f7f3eb;
+    --ivory-dim: #d8cfc0;
+    --bronze: #a4895c;
+    --accent: #6e2c28;
+    --open: #efeae0;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "PingFang HK", "Noto Sans CJK TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.55;
+    overflow-x: clip;
+  }
+  .serif, h1, h2, h3, button.cat .name, a.inst .name, .list-head {
+    font-family: "Noto Serif CJK TC", "Noto Serif CJK HK", "Songti TC", "Songti SC", "PMingLiU", serif;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 56px; }
+  header.hero {
+    background: var(--black);
+    color: var(--ivory);
+    border-radius: 0;
+    margin: 0 -20px 8px;
+    padding: 34px 20px 28px;
+    box-shadow: none;
+    border-bottom: 3px solid var(--bronze);
+  }
+  .kicker {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    color: var(--bronze);
+    opacity: 1;
+  }
+  h1 {
+    font-family: "Noto Serif CJK TC", "Noto Serif CJK HK", "Songti TC", "Songti SC", "PMingLiU", serif;
+    font-size: 32px;
+    line-height: 1.28;
+    margin: 12px 0 0;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+  }
+  h1::after {
+    content: "";
+    display: block;
+    width: 42px;
+    height: 1px;
+    background: var(--bronze);
+    margin-top: 16px;
+  }
+  .sub {
+    font-size: 13px;
+    color: var(--ivory-dim);
+    opacity: 1;
+    margin-top: 14px;
+    letter-spacing: 0.02em;
+  }
+  .meta { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 8px; }
+  .pill {
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+    font-size: 12px;
+    color: #cfc6b8;
+    letter-spacing: 0.02em;
+  }
+  .warn {
+    margin-top: 12px;
+    background: #f7f1e4;
+    color: #5c4516;
+    border-radius: 0;
+    border-left: 2px solid var(--bronze);
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+  h2 {
+    font-family: "Noto Serif CJK TC", "Noto Serif CJK HK", "Songti TC", "Songti SC", "PMingLiU", serif;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    margin: 38px 0 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .hint { color: var(--muted); font-size: 13px; line-height: 1.65; margin: 0 0 16px; }
+  .inst-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  a.inst {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 112px;
+    text-decoration: none;
+    color: var(--ink);
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-top: 1px solid var(--rule);
+    border-radius: 0;
+    padding: 16px 14px 14px;
+    box-shadow: none;
+  }
+  a.inst .name, button.cat .name { text-wrap: balance; }
+  a.inst .name {
+    font-family: "Noto Serif CJK TC", "Noto Serif CJK HK", "Songti TC", "Songti SC", "PMingLiU", serif;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+  a.inst .go {
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    margin-top: 14px;
+  }
+  a.inst:hover { background: #fffdf8; }
+  a.inst:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible, a.detail-link:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  .switch {
+    display: flex;
+    gap: 28px;
+    background: transparent;
+    border-radius: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 0;
+    margin: 2px 0 8px;
+  }
+  .switch button {
+    flex: 0 0 auto;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    background: transparent;
+    color: var(--muted);
+    border-radius: 0;
+    padding: 8px 1px 10px;
+    margin-bottom: -1px;
+    font-size: 15px;
+    letter-spacing: 0.14em;
+    font-family: inherit;
+    cursor: pointer;
+  }
+  .switch button[aria-pressed="true"] {
+    background: transparent;
+    color: var(--ink);
+    font-weight: 600;
+    box-shadow: none;
+    border-bottom-color: var(--ink);
+  }
+  .tools { margin: 8px 0 14px; }
+  .tools input {
+    width: 100%;
+    border: 0;
+    border-bottom: 1px solid var(--rule);
+    background: transparent;
+    border-radius: 0;
+    padding: 11px 2px;
+    font-size: 16px;
+    font-family: inherit;
+    color: var(--ink);
+  }
+  .tools input::placeholder { color: #6b635a; }
+  .subject { margin-top: 18px; }
+  .subject h3 {
+    font-size: 18px;
+    margin: 0 0 8px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+  }
+  .subject h3 span { color: var(--muted); font-weight: 500; font-size: 13px; letter-spacing: 0; font-family: "PingFang HK", "Noto Sans CJK TC", "Noto Sans TC", sans-serif; }
+  ul.rows {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border: 0;
+    border-top: 0;
+    border-bottom: 1px solid var(--rule);
+    border-radius: 0;
+    overflow: hidden;
+  }
+  ul.rows li + li { border-top: 1px solid var(--line); }
+  details.item summary {
+    list-style: none;
+    cursor: pointer;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+    align-items: baseline;
+    padding: 14px 2px;
+  }
+  details.item summary::-webkit-details-marker { display: none; }
+  .name { font-size: 16px; overflow-wrap: anywhere; }
+  details.item .name {
+    font-family: "Noto Serif CJK TC", "Noto Serif CJK HK", "Songti TC", "Songti SC", "PMingLiU", serif;
+    font-weight: 500;
+    line-height: 1.45;
+  }
+  .date {
+    color: var(--muted);
+    font-size: 12.5px;
+    white-space: nowrap;
+    text-align: right;
+    letter-spacing: 0.02em;
+    font-variant-numeric: tabular-nums;
+  }
+  details.item[open] summary { background: var(--open); padding-left: 10px; padding-right: 10px; }
+  details.item[open] .name { color: var(--accent); }
+  .details {
+    padding: 2px 10px 14px;
+    font-size: 14px;
+    color: #3a342e;
+    background: var(--open);
+  }
+  .details dl { margin: 0; display: grid; grid-template-columns: 4.2em minmax(0, 1fr); gap: 5px 10px; }
+  .details dt { color: var(--muted); }
+  .details dd { margin: 0; overflow-wrap: anywhere; }
+  a.detail-link { color: var(--accent); text-underline-offset: 3px; }
+  .empty { color: var(--muted); padding: 18px 2px; }
+  footer {
+    margin-top: 40px;
+    padding-top: 16px;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+  }
+  footer p { margin: 0 0 8px; }
+
+  .cat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 6px;
+  }
+  button.cat {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: stretch;
+    min-height: 112px;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+    color: var(--ink);
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-top: 1px solid var(--rule);
+    border-radius: 0;
+    padding: 16px 14px 14px;
+    box-shadow: none;
+    font-family: inherit;
+  }
+  button.cat:hover { background: #fffdf8; }
+  button.cat .name {
+    font-family: "Noto Serif CJK TC", "Noto Serif CJK HK", "Songti TC", "Songti SC", "PMingLiU", serif;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    line-height: 1.35;
+  }
+  button.cat .go {
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    margin-top: 16px;
+  }
+  button.back {
+    display: inline-flex;
+    align-items: center;
+    border: 0;
+    border-bottom: 1px solid var(--ink);
+    background: transparent;
+    color: var(--ink);
+    border-radius: 0;
+    padding: 4px 0 3px;
+    font-size: 14px;
+    letter-spacing: 0.06em;
+    font-family: inherit;
+    cursor: pointer;
+    margin: 4px 0 14px;
+  }
+  .list-head {
+    font-family: "Noto Serif CJK TC", "Noto Serif CJK HK", "Songti TC", "Songti SC", "PMingLiU", serif;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    margin: 0 0 8px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+  .list-head span {
+    color: var(--muted);
+    font-weight: 500;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    font-family: "PingFang HK", "Noto Sans CJK TC", "Noto Sans TC", sans-serif;
+  }
+  .search-note { color: var(--muted); font-size: 13px; margin: 8px 0; }
+  @media (min-width: 680px) {
+    .wrap { padding: 0 28px 72px; }
+    header.hero { margin: 0 -28px 12px; padding: 48px 28px 36px; }
+    .cat-grid { grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .inst-grid { grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    h1 { font-size: 42px; }
+    h2 { font-size: 28px; }
+  }
+  @media (max-width: 360px) {
+    .wrap { padding-left: 14px; padding-right: 14px; }
+    header.hero { margin-left: -14px; margin-right: -14px; padding: 28px 14px 24px; }
+    h1 { font-size: 28px; letter-spacing: 0.04em; }
+    h2 { letter-spacing: 0.08em; }
+    a.inst, button.cat { padding-left: 10px; padding-right: 10px; }
+    a.inst .name, button.cat .name { font-size: 16px; letter-spacing: 0; }
+    details.item summary { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+    .date { text-align: left; white-space: normal; }
+    .switch { gap: 22px; }
+  }
+
+  .hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+  }
+  .lang {
+    display: flex;
+    gap: 14px;
+    flex: 0 0 auto;
+  }
+  .lang button {
+    border: 0;
+    border-bottom: 1px solid transparent;
+    background: transparent;
+    color: var(--ivory-dim);
+    border-radius: 0;
+    padding: 0 0 3px;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    font-family: inherit;
+    cursor: pointer;
+  }
+  .lang button[aria-pressed="true"] {
+    color: var(--ivory);
+    border-bottom-color: var(--bronze);
+  }
+  html[lang="en"] body {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Noto Serif", Georgia, "Times New Roman", serif;
+  }
+  html[lang="en"] h1,
+  html[lang="en"] h2,
+  html[lang="en"] h3,
+  html[lang="en"] button.cat .name,
+  html[lang="en"] a.inst .name,
+  html[lang="en"] .list-head,
+  html[lang="en"] details.item .name {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Noto Serif", Georgia, "Times New Roman", serif;
+    letter-spacing: 0.01em;
+  }
+  html[lang="en"] h1 { letter-spacing: 0.04em; }
+  html[lang="en"] h2 { letter-spacing: 0.04em; }
+  html[lang="en"] .details dl { grid-template-columns: 5.8em minmax(0, 1fr); }
+  html[lang="en"] button.cat .name,
+  html[lang="en"] a.inst .name { letter-spacing: 0.01em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-top">
+      <div class="kicker">博物志略 ．curatorcentral</div>
+      <div class="lang" role="group" aria-label="語言 / Language">
+        <button type="button" id="lang-zh" aria-pressed="true" lang="zh-Hant">中文</button>
+        <button type="button" id="lang-en" aria-pressed="false" lang="en">English</button>
+      </div>
+    </div>
+    <h1>香港藝文節目資訊庫</h1>
+    <div class="sub" id="forDate">載入中…</div>
+    <div class="meta" id="meta"></div>
+    <div class="warn" id="warn" hidden></div>
+  </header>
+
+  <h2 id="h-public">公開節目</h2>
+  <p class="hint" id="hint-public">「當天」包括今天舉行，以及較早開始、今天仍在舉行的節目。「未來」是今天之後才開始的節目。先點選範疇，才會列出節目名稱和日子；再點擊節目可查看詳細資料。</p>
+  <div class="switch" id="day-switch" role="group" aria-label="當天或未來">
+    <button type="button" id="btn-today" aria-pressed="true">當天</button>
+    <button type="button" id="btn-future" aria-pressed="false">未來</button>
+  </div>
+  <div class="tools">
+    <input id="q" type="search" placeholder="搜尋節目名稱" aria-label="搜尋節目名稱">
+  </div>
+  <div id="groups"></div>
+
+  <h2 id="h-inst">文化機構</h2>
+  <p class="hint" id="hint-inst">以下只列出機構名稱。點擊名稱會開啟該機構的官方網站或官方節目頁面。</p>
+  <div class="inst-grid" id="institutions"></div>
+
+  <footer>
+    <p id="foot-source">資料來源：DATA.GOV.HK、康樂及文化事務署文化節目開放數據、城市售票網開放數據。上述開放數據原屬香港特別行政區政府及有關機構和 DATA.GOV.HK 所有；香港特別行政區政府及有關機構為該等資料的知識產權擁有人。資料每日更新，並非即時，按「現況」提供，內容以來源為準。</p>
+    <p id="foot-inst">「文化機構」只提供機構名稱及官方網站或官方節目頁面連結，本頁不轉載其節目資料。</p>
+  </footer>
+</div>
+<script src="data/dashboard-data.js"></script>
+<script>
+(function () {
+  var LANG_KEY = "hk-culture-public-lang";
+  var lang = "zh";
+  try {
+    var saved = localStorage.getItem(LANG_KEY);
+    if (saved === "en" || saved === "zh") lang = saved;
+  } catch (e) {}
+
+  var I18N = {
+    zh: {
+      loading: "載入中…",
+      loadFail: "未能載入資料檔 data/dashboard-data.js",
+      forDate: function (d) { return "顯示日期：" + d + "（香港時間）"; },
+      lcsdData: "康文署資料：",
+      urbtixData: "城市售票網資料：",
+      unknown: "未知",
+      publicHead: "公開節目",
+      publicHint: "「當天」包括今天舉行，以及較早開始、今天仍在舉行的節目。「未來」是今天之後才開始的節目。先點選範疇，才會列出節目名稱和日子；再點擊節目可查看詳細資料。",
+      today: "當天",
+      future: "未來",
+      daySwitch: "當天或未來",
+      search: "搜尋節目名稱",
+      instHead: "文化機構",
+      instHint: "以下只列出機構名稱。點擊名稱會開啟該機構的官方網站或官方節目頁面。",
+      footSource: "資料來源：DATA.GOV.HK、康樂及文化事務署文化節目開放數據、城市售票網開放數據。上述開放數據原屬香港特別行政區政府及有關機構和 DATA.GOV.HK 所有；香港特別行政區政府及有關機構為該等資料的知識產權擁有人。資料每日更新，並非即時，按「現況」提供，內容以來源為準。",
+      footInst: "「文化機構」只提供機構名稱及官方網站或官方節目頁面連結，本頁不轉載其節目資料。",
+      back: "‹ 返回範疇",
+      searchResults: "搜尋結果",
+      noMatch: "沒有符合的節目。",
+      noProgrammes: "沒有節目。",
+      emptyCategory: "這個範疇在所選日子沒有節目。",
+      date: "日期",
+      venue: "場地",
+      category: "類別",
+      source: "來源",
+      link: "連結",
+      notProvided: "來源未提供",
+      noLink: "來源未提供連結",
+      openPage: "開啟節目頁面 ›",
+      officialPage: "官方節目頁面",
+      officialSite: "官方網站",
+      count: function (n) { return n + " 項"; },
+      subjects: {
+        "表演藝術": "表演藝術",
+        "展覽": "展覽",
+        "電影": "電影",
+        "工作坊": "工作坊",
+        "文化": "文化",
+        "其他": "其他"
+      },
+      sources: {
+        "康文署": "康文署",
+        "城市售票網": "城市售票網"
+      }
+    },
+    en: {
+      loading: "Loading…",
+      loadFail: "Could not load the data file data/dashboard-data.js",
+      forDate: function (d) { return "Display date: " + d + " (Hong Kong time)"; },
+      lcsdData: "LCSD data: ",
+      urbtixData: "URBTIX data: ",
+      unknown: "Unknown",
+      publicHead: "Public programmes",
+      publicHint: "“Today” includes programmes taking place today, including those that started earlier and are still running. “Upcoming” lists programmes that start after today. Choose a category to see programme names and dates, then select a programme for details.",
+      today: "Today",
+      future: "Upcoming",
+      daySwitch: "Today or upcoming",
+      search: "Search programme titles",
+      instHead: "Cultural institutions",
+      instHint: "Only institution names are listed. Select a name to open that institution’s official website or official programme page.",
+      footSource: "Sources: DATA.GOV.HK, LCSD cultural programmes open data, and URBTIX open data. The open data above belongs to the Government of the Hong Kong Special Administrative Region, the relevant organisations and DATA.GOV.HK. The Government of the Hong Kong Special Administrative Region and the relevant organisations are the intellectual property owners of that data. The data are updated daily, are not real-time, are provided on an “as is” basis, and the source prevails.",
+      footInst: "“Cultural institutions” gives only the institution name and a link to its official website or official programme page. This page does not reproduce their programme information.",
+      back: "‹ Back to categories",
+      searchResults: "Search results",
+      noMatch: "No matching programmes.",
+      noProgrammes: "No programmes.",
+      emptyCategory: "No programmes in this category for the selected dates.",
+      date: "Date",
+      venue: "Venue",
+      category: "Category",
+      source: "Source",
+      link: "Link",
+      notProvided: "Not provided by the source",
+      noLink: "No link provided by the source",
+      openPage: "Open programme page ›",
+      officialPage: "Official programme page",
+      officialSite: "Official website",
+      count: function (n) { return n + (n === 1 ? " programme" : " programmes"); },
+      subjects: {
+        "表演藝術": "Performing arts",
+        "展覽": "Exhibitions",
+        "電影": "Film",
+        "工作坊": "Workshops",
+        "文化": "Culture",
+        "其他": "Others"
+      },
+      sources: {
+        "康文署": "Leisure and Cultural Services Department",
+        "城市售票網": "URBTIX"
+      }
+    }
+  };
+
+  function t(key) { return I18N[lang][key]; }
+  function subjectLabel(name) {
+    var map = I18N[lang].subjects;
+    return map[name] || name;
+  }
+  function sourceLabel(name) {
+    var map = I18N[lang].sources;
+    return map[name] || name;
+  }
+  function warnText(msg) {
+    if (lang !== "en") return msg;
+    var m = String(msg || "");
+    var a = m.match(/^康文署開放數據下載失敗（([\s\S]*)），改用上次成功下載的副本。$/);
+    if (a) return "LCSD open data could not be downloaded (" + a[1] + "). The last successful copy is shown.";
+    var b = m.match(/^城市售票網 (\S+) 檔案未能下載（([\s\S]*)）。$/);
+    if (b) return "The URBTIX file for " + b[1] + " could not be downloaded (" + b[2] + ").";
+    if (m === "城市售票網改用上次成功下載的副本。") return "URBTIX is showing the last successful copy.";
+    return m;
+  }
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];
+    });
+  }
+  function fmt(iso) {
+    if (!iso) return "";
+    var p = iso.split("-");
+    return Number(p[2]) + "/" + Number(p[1]) + "/" + p[0];
+  }
+  function shortDate(s) {
+    if (!s || s.length !== 8) return "";
+    return Number(s.slice(6, 8)) + "/" + Number(s.slice(4, 6));
+  }
+  function listDate(it) {
+    if (it.start === it.end) return shortDate(it.start) + "/" + it.start.slice(0, 4);
+    var sameYear = it.start.slice(0, 4) === it.end.slice(0, 4);
+    var a = shortDate(it.start) + (sameYear ? "" : "/" + it.start.slice(0, 4));
+    var b = shortDate(it.end) + "/" + it.end.slice(0, 4);
+    return a + "–" + b;
+  }
+  function rangeDate(it) {
+    var a = shortDate(it.start) + "/" + it.start.slice(0, 4);
+    var b = shortDate(it.end) + "/" + it.end.slice(0, 4);
+    return it.start === it.end ? a : a + " – " + b;
+  }
+  function titleOf(it) {
+    if (lang === "en") {
+      var en = String(it.title_en || "").trim();
+      if (en) return en;
+    }
+    return it.title || "";
+  }
+  function venueOf(it) {
+    if (!it.venue) return t("notProvided");
+    if (lang === "en" && String(it.venue_en || "").trim()) return it.venue_en;
+    return it.venue;
+  }
+  function categoryOf(it) {
+    var cat = it.category || "";
+    var group = it.category_group || "";
+    if (lang === "en") {
+      if (String(it.category_en || "").trim()) cat = it.category_en;
+      if (String(it.category_group_en || "").trim()) group = it.category_group_en;
+    }
+    if (group && group !== cat && cat.indexOf(group) !== 0) {
+      cat = group + " · " + cat;
+    }
+    return cat || t("notProvided");
+  }
+  function dateNote(it) {
+    if (lang === "en" && String(it.date_text_en || "").trim()) return it.date_text_en;
+    return it.date_text || "";
+  }
+
+  var data = window.DASHBOARD_DATA;
+  var current = "today";
+  var openSubject = null;
+  var q = document.getElementById("q");
+  var groups = document.getElementById("groups");
+
+  function applyStatic() {
+    document.documentElement.lang = lang === "en" ? "en" : "zh-Hant";
+    document.title = "香港藝文節目資訊庫";
+    document.getElementById("lang-zh").setAttribute("aria-pressed", lang === "zh" ? "true" : "false");
+    document.getElementById("lang-en").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+    document.getElementById("h-public").textContent = t("publicHead");
+    document.getElementById("hint-public").textContent = t("publicHint");
+    document.getElementById("btn-today").textContent = t("today");
+    document.getElementById("btn-future").textContent = t("future");
+    document.getElementById("day-switch").setAttribute("aria-label", t("daySwitch"));
+    q.placeholder = t("search");
+    q.setAttribute("aria-label", t("search"));
+    document.getElementById("h-inst").textContent = t("instHead");
+    document.getElementById("hint-inst").textContent = t("instHint");
+    document.getElementById("foot-source").textContent = t("footSource");
+    document.getElementById("foot-inst").textContent = t("footInst");
+  }
+
+  function renderHeader() {
+    if (!data) {
+      document.getElementById("forDate").textContent = t("loadFail");
+      return;
+    }
+    document.getElementById("forDate").textContent = t("forDate")(fmt(data.for_date));
+    var meta = document.getElementById("meta");
+    var bits = [
+      t("lcsdData") + (data.data_dates.lcsd || t("unknown")),
+      t("urbtixData") + (data.data_dates.urbtix || t("unknown"))
+    ];
+    meta.innerHTML = bits.map(function (b) { return '<span class="pill">' + esc(b) + "</span>"; }).join("");
+    var w = document.getElementById("warn");
+    if (data.warnings && data.warnings.length) {
+      w.hidden = false;
+      w.textContent = data.warnings.map(warnText).join(" ");
+    } else {
+      w.hidden = true;
+      w.textContent = "";
+    }
+  }
+
+  function renderInstitutions() {
+    if (!data) return;
+    var inst = document.getElementById("institutions");
+    inst.innerHTML = (data.institutions || []).map(function (x) {
+      var name = (lang === "en" && String(x.name_en || "").trim()) ? x.name_en : x.name;
+      var label = x.label || "官方節目頁面";
+      if (lang === "en") label = label === "官方網站" ? t("officialSite") : t("officialPage");
+      return '<a class="inst" href="' + esc(x.url) + '" target="_blank" rel="noopener noreferrer">' +
+        '<span class="name">' + esc(name) + '</span>' +
+        '<span class="go">' + esc(label) + ' ›</span></a>';
+    }).join("");
+  }
+
+  function row(it) {
+    var src = (it.sources || [it.source]).map(sourceLabel).join(lang === "en" ? ", " : "、");
+    var note = dateNote(it);
+    var detail =
+      '<div class="details"><dl>' +
+      "<dt>" + esc(t("date")) + "</dt><dd>" + esc(rangeDate(it)) + (note ? "<br>" + esc(note) : "") + "</dd>" +
+      "<dt>" + esc(t("venue")) + "</dt><dd>" + esc(venueOf(it)) + "</dd>" +
+      "<dt>" + esc(t("category")) + "</dt><dd>" + esc(categoryOf(it)) + "</dd>" +
+      "<dt>" + esc(t("source")) + "</dt><dd>" + esc(src) + "</dd>" +
+      "<dt>" + esc(t("link")) + "</dt><dd>" + (it.url ? '<a class="detail-link" href="' + esc(it.url) + '" target="_blank" rel="noopener noreferrer">' + esc(t("openPage")) + "</a>" : esc(t("noLink"))) + "</dd>" +
+      "</dl></div>";
+    return "<li><details class=\"item\" data-id=\"" + esc(it.id) + "\"><summary><span class=\"name\">" + esc(titleOf(it)) + "</span><span class=\"date\">" + esc(listDate(it)) + "</span></summary>" + detail + "</details></li>";
+  }
+
+  var subjects = (data && data.subjects) || ["表演藝術", "展覽", "電影", "工作坊", "文化", "其他"];
+
+  function subjectsPresent(items) {
+    var names = subjects.slice();
+    items.forEach(function (it) {
+      if (names.indexOf(it.subject) === -1) names.push(it.subject || "其他");
+    });
+    return names;
+  }
+
+  function card(name, count) {
+    return '<button type="button" class="cat" data-subject="' + esc(name) + '">' +
+      '<span class="name">' + esc(subjectLabel(name)) + '</span>' +
+      '<span class="go">' + esc(t("count")(count)) + ' ›</span></button>';
+  }
+
+  function listBlock(name, list) {
+    return '<h3 class="list-head">' + esc(subjectLabel(name)) + ' <span>' + esc(t("count")(list.length)) + '</span></h3>' +
+      '<ul class="rows">' + list.map(row).join("") + "</ul>";
+  }
+
+  function openIds() {
+    return Array.prototype.map.call(groups.querySelectorAll("details.item[open]"), function (el) {
+      return el.getAttribute("data-id");
+    });
+  }
+
+  function restoreOpen(ids) {
+    if (!ids || !ids.length) return;
+    Array.prototype.forEach.call(groups.querySelectorAll("details.item"), function (el) {
+      if (ids.indexOf(el.getAttribute("data-id")) !== -1) el.open = true;
+    });
+  }
+
+  function matches(it, term) {
+    var zh = String(it.title || "").toLowerCase();
+    var en = String(it.title_en || "").toLowerCase();
+    return zh.indexOf(term) !== -1 || en.indexOf(term) !== -1;
+  }
+
+  function render() {
+    if (!data) return;
+    var keep = openIds();
+    var items = data[current] || [];
+    var term = (q.value || "").trim().toLowerCase();
+    var html = "";
+
+    if (term) {
+      var pool = items;
+      if (openSubject) pool = items.filter(function (it) { return it.subject === openSubject; });
+      var matched = pool.filter(function (it) { return matches(it, term); });
+      if (openSubject) {
+        html += '<button type="button" class="back" data-back="1">' + esc(t("back")) + "</button>";
+      }
+      html += '<p class="search-note">' + esc(t("searchResults")) + (openSubject ? " · " + esc(subjectLabel(openSubject)) : "") + "：" + esc(t("count")(matched.length)) + "</p>";
+      var any = false;
+      subjectsPresent(matched).forEach(function (name) {
+        var list = matched.filter(function (it) { return (it.subject || "其他") === name; });
+        if (!list.length) return;
+        any = true;
+        html += '<section class="subject">' + listBlock(name, list) + "</section>";
+      });
+      groups.innerHTML = any ? html : html + '<div class="empty">' + esc(t("noMatch")) + "</div>";
+      restoreOpen(keep);
+      return;
+    }
+
+    if (openSubject) {
+      var list = items.filter(function (it) { return it.subject === openSubject; });
+      html += '<button type="button" class="back" data-back="1">' + esc(t("back")) + "</button>";
+      html += list.length ? listBlock(openSubject, list) : '<div class="empty">' + esc(t("emptyCategory")) + "</div>";
+      groups.innerHTML = html;
+      restoreOpen(keep);
+      return;
+    }
+
+    var cards = "";
+    var shown = 0;
+    subjectsPresent(items).forEach(function (name) {
+      var count = items.filter(function (it) { return (it.subject || "其他") === name; }).length;
+      if (!count) return;
+      shown += 1;
+      cards += card(name, count);
+    });
+    groups.innerHTML = shown ? '<div class="cat-grid">' + cards + "</div>" : '<div class="empty">' + esc(t("noProgrammes")) + "</div>";
+  }
+
+  function paint() {
+    applyStatic();
+    renderHeader();
+    renderInstitutions();
+    render();
+  }
+
+  function setLang(next) {
+    if (next !== "en" && next !== "zh") return;
+    lang = next;
+    try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+    paint();
+  }
+
+  document.getElementById("lang-zh").addEventListener("click", function () { setLang("zh"); });
+  document.getElementById("lang-en").addEventListener("click", function () { setLang("en"); });
+
+  groups.addEventListener("click", function (ev) {
+    var back = ev.target.closest("[data-back]");
+    if (back) {
+      openSubject = null;
+      q.value = "";
+      render();
+      return;
+    }
+    var cat = ev.target.closest("button.cat");
+    if (cat) {
+      openSubject = cat.getAttribute("data-subject");
+      render();
+      var backBtn = groups.querySelector("[data-back]");
+      if (backBtn) backBtn.focus();
+    }
+  });
+
+  function select(which) {
+    current = which;
+    document.getElementById("btn-today").setAttribute("aria-pressed", which === "today" ? "true" : "false");
+    document.getElementById("btn-future").setAttribute("aria-pressed", which === "future" ? "true" : "false");
+    render();
+  }
+  document.getElementById("btn-today").addEventListener("click", function () { select("today"); });
+  document.getElementById("btn-future").addEventListener("click", function () { select("future"); });
+  q.addEventListener("input", render);
+  paint();
+})();
+</script>
+</body>
+</html>
