@@ -9,15 +9,15 @@ window.DASHBOARD_DATA = {
  ],
  "subject_counts": {
   "today": {
-   "表演藝術": 18,
+   "表演藝術": 19,
    "展覽": 56,
    "電影": 4,
-   "工作坊": 131,
+   "工作坊": 107,
    "文化": 158,
    "其他": 0
   },
   "future": {
-   "表演藝術": 360,
+   "表演藝術": 370,
    "展覽": 21,
    "電影": 26,
    "工作坊": 83,
@@ -25,11 +25,11 @@ window.DASHBOARD_DATA = {
    "其他": 0
   }
  },
- "generated_at": "2026-12-28T06:45+08:00",
- "for_date": "2026-12-28",
+ "generated_at": "2026-12-29T06:52+08:00",
+ "for_date": "2026-12-29",
  "data_dates": {
-  "lcsd": "2026-12-28",
-  "urbtix": "2026-12-28"
+  "lcsd": "2026-12-29",
+  "urbtix": "2026-12-29"
  },
  "fresh": {
   "lcsd": true,
@@ -583,7 +583,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": true,
+   "session_today": false,
    "section": "today",
    "subject": "工作坊"
   },
@@ -708,7 +708,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -733,7 +733,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": true,
+   "session_today": false,
    "section": "today",
    "subject": "工作坊"
   },
@@ -763,281 +763,6 @@ window.DASHBOARD_DATA = {
    "subject": "工作坊"
   },
   {
-   "id": "lcsd-185453",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "粵劇訓練班",
-   "title_en": "Cantonese Opera Training Classes",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "7月-12月 2026 (逢星期一) 1430-1630",
-   "venue": "元朗劇院 (排演室)",
-   "venue_en": "Yuen Long Theatre (Rehearsal Room)",
-   "category": "中國戲曲",
-   "category_group": "表演藝術及電影",
-   "category_en": "Chinese Opera",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "Jul-Dec 2026 (Every Mon) 1430-1630",
-   "exhibition": false,
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=185453",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-185448",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "肚皮舞演出課",
-   "title_en": "Belly Dance Performance Class",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "7月-12月 2026 (逢星期一) 1930-2130",
-   "venue": "元朗劇院 (排演室)",
-   "venue_en": "Yuen Long Theatre (Rehearsal Room)",
-   "category": "舞蹈",
-   "category_group": "表演藝術及電影",
-   "category_en": "Dance",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "Jul-Dec 2026 (Every Mon) 1930-2130",
-   "exhibition": false,
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=185448",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-185522",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "舞蹈訓練班",
-   "title_en": "Dance Training Classes",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "7月-12月 2026 (逢星期一) 1700-1900",
-   "venue": "元朗劇院 (排演室)",
-   "venue_en": "Yuen Long Theatre (Rehearsal Room)",
-   "category": "舞蹈",
-   "category_group": "表演藝術及電影",
-   "category_en": "Dance",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "Jul-Dec 2026 (Every Mon) 1700-1900",
-   "exhibition": false,
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=185522",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-185497",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "教授粵曲唱法",
-   "title_en": "Teaching of Cantonese Opera Singing Technique",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "7月-12月 2026 (逢星期一) 0930-1130",
-   "venue": "元朗劇院 (演講室)",
-   "venue_en": "Yuen Long Theatre (Lecture Room)",
-   "category": "中國戲曲",
-   "category_group": "表演藝術及電影",
-   "category_en": "Chinese Opera",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "Jul-Dec 2026 (Every Mon) 0930-1130",
-   "exhibition": false,
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=185497",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-185498",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "教授粵曲唱法",
-   "title_en": "Teaching of Cantonese Opera Singing Technique",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "7月-12月 2026 (逢星期一) 1430-1630",
-   "venue": "元朗劇院 (演講室)",
-   "venue_en": "Yuen Long Theatre (Lecture Room)",
-   "category": "中國戲曲",
-   "category_group": "表演藝術及電影",
-   "category_en": "Chinese Opera",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "Jul-Dec 2026 (Every Mon) 1430-1630",
-   "exhibition": false,
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=185498",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-185455",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "伸展舞蹈",
-   "title_en": "Various Dance Classes",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "7月-12月 2026 (逢星期一) 0930-1130",
-   "venue": "元朗劇院 (舞蹈室)",
-   "venue_en": "Yuen Long Theatre (Dance Studio)",
-   "category": "舞蹈",
-   "category_group": "表演藝術及電影",
-   "category_en": "Dance",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "Jul-Dec 2026 (Every Mon) 0930-1130",
-   "exhibition": false,
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=185455",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "表演藝術"
-  },
-  {
-   "id": "lcsd-185450",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "粵劇培訓班",
-   "title_en": "Cantonese Opera Classes",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "7月-12月 2026 (逢星期一) 1930-2130",
-   "venue": "元朗劇院 (舞蹈室)",
-   "venue_en": "Yuen Long Theatre (Dance Studio)",
-   "category": "中國戲曲",
-   "category_group": "表演藝術及電影",
-   "category_en": "Chinese Opera",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "Jul-Dec 2026 (Every Mon) 1930-2130",
-   "exhibition": false,
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=185450",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-185501",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "舞蹈訓練班",
-   "title_en": "Dance Training Classes",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "7月-12月 2026 (逢星期一) 1200-1400",
-   "venue": "元朗劇院 (舞蹈室)",
-   "venue_en": "Yuen Long Theatre (Dance Studio)",
-   "category": "舞蹈",
-   "category_group": "表演藝術及電影",
-   "category_en": "Dance",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "Jul-Dec 2026 (Every Mon) 1200-1400",
-   "exhibition": false,
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=185501",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-184198",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "合唱、歌唱技巧班",
-   "title_en": "Singing Skill Course",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "06/07/2026-28/12/2026 (逢星期一) 12:00-19:00 (12/10, 19/10除外) (共24 日)",
-   "venue": "北區大會堂 (活動室(1))",
-   "venue_en": "North District Town Hall (Function Room (1))",
-   "category": "工作坊/課程",
-   "category_group": "表演藝術及電影",
-   "category_en": "Workshop / Course",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "06/07/2026-28/12/2026 (Every Mon) 12:00-19:00 (Except 12/10, 19/10) (24 days)",
-   "exhibition": false,
-   "url": "",
-   "url_kind": "",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-183014",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "合唱、歌唱技巧班",
-   "title_en": "Singing Skill Course",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "06/07/2026-28/12/2026 (逢星期一) 19:30-22:00 (12/10, 19/10除外)",
-   "venue": "北區大會堂 (活動室(1))",
-   "venue_en": "North District Town Hall (Function Room (1))",
-   "category": "工作坊/課程",
-   "category_group": "表演藝術及電影",
-   "category_en": "Workshop / Course",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "06/07/2026-28/12/2026 (Every Mon) 19:30-22:00 (Except 12/10, 19/10)",
-   "exhibition": false,
-   "url": "",
-   "url_kind": "",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-184202",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "流行爵士集體舞班",
-   "title_en": "Dance Class",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "06/07/2026-28/12/2026 (逢星期一) 09:00-11:30 (19/10除外) (共25日)",
-   "venue": "北區大會堂 (活動室(2))",
-   "venue_en": "North District Town Hall (Function Room (2))",
-   "category": "工作坊/課程",
-   "category_group": "表演藝術及電影",
-   "category_en": "Workshop / Course",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "06/07/2026-28/12/2026 (Every Mon) 09:00-11:30 (Except 19/10) (25 days)",
-   "exhibition": false,
-   "url": "",
-   "url_kind": "",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
    "id": "lcsd-182957",
    "source": "康文署",
    "sources": [
@@ -1063,131 +788,6 @@ window.DASHBOARD_DATA = {
    "subject": "工作坊"
   },
   {
-   "id": "lcsd-184423",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "書法研習班",
-   "title_en": "Chinese Calligraphy Class",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "2026年7月6日至12月28日 (逢星期一) 0930-1130, 2026年10月19日, 10月26日, 11月2日除外",
-   "venue": "屯門大會堂 (會議室)",
-   "venue_en": "Tuen Mun Town Hall (Conference Room)",
-   "category": "工作坊/課程",
-   "category_group": "表演藝術及電影",
-   "category_en": "Workshop / Course",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "6 Jul - 28 Dec 2026 (Every Mon) 0930-1130; Except 19 Oct, 26 Oct, 2 Nov 2026",
-   "exhibition": false,
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=184423",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-184458",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "集體舞班",
-   "title_en": "Dance Class",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "2026年7月6日至12月28日 (逢星期一) 0930-1130, 2026年7月20日, 7月27日, 8月3日, 10月19日, 10月26日, 11月2日除外",
-   "venue": "屯門大會堂 (舞蹈室)",
-   "venue_en": "Tuen Mun Town Hall (Dance Studio)",
-   "category": "工作坊/課程",
-   "category_group": "表演藝術及電影",
-   "category_en": "Workshop / Course",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "6 Jul - 28 Dec 2026 (Every Mon) 0930-1130; Except 20 Jul, 27 Jul, 3 Aug, 19 Oct, 26 Oct, 2 Nov 2026",
-   "exhibition": false,
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=184458",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-184459",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "集體舞班",
-   "title_en": "Dance Class",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "2026年7月6日至12月28日 (逢星期一) 1200-1400, 2026年7月20日, 7月27日, 8月3日, 10月19日, 10月26日, 11月2日除外",
-   "venue": "屯門大會堂 (舞蹈室)",
-   "venue_en": "Tuen Mun Town Hall (Dance Studio)",
-   "category": "工作坊/課程",
-   "category_group": "表演藝術及電影",
-   "category_en": "Workshop / Course",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "6 Jul - 28 Dec 2026 (Every Mon) 1200-1400; Except 20 Jul, 27 Jul, 3 Aug, 19 Oct, 26 Oct, 2 Nov 2026",
-   "exhibition": false,
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=184459",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-184487",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "標準舞班",
-   "title_en": "Dance Class",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "2026年7月6日至12月28日 (逢星期一) 1430-1630, 2026年10月19日, 10月26日, 11月2日除外",
-   "venue": "屯門大會堂 (音樂室)",
-   "venue_en": "Tuen Mun Town Hall (Music Studio)",
-   "category": "工作坊/課程",
-   "category_group": "表演藝術及電影",
-   "category_en": "Workshop / Course",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "6 Jul - 28 Dec 2026 (Every Mon) 1430-1630; Except 19 Oct, 26 Oct, 2 Nov 2026",
-   "exhibition": false,
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=184487",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-184488",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "集體舞、社交舞",
-   "title_en": "Line Dancing/Social Dancing",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "2026年7月6日至12月28日 (逢星期一) 1930-2130, 2026年10月19日, 10月26日, 11月2日除外",
-   "venue": "屯門大會堂 (音樂室)",
-   "venue_en": "Tuen Mun Town Hall (Music Studio)",
-   "category": "工作坊/課程",
-   "category_group": "表演藝術及電影",
-   "category_en": "Workshop / Course",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "6 Jul - 28 Dec 2026 (Every Mon) 1930-2130; Except 19 Oct, 26 Oct, 2 Nov 2026",
-   "exhibition": false,
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=184488",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
    "id": "lcsd-184404",
    "source": "康文署",
    "sources": [
@@ -1208,132 +808,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-185580",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "沙田文藝協會中國書法藝術證書課程 / 中國彩墨畫藝術證書課程",
-   "title_en": "Sha Tin Arts Association - Calligraphy & Chinese Painting Training Classes",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "7/2026-12/2026(逢星期一) 19:30-21:30 (19/10除外)",
-   "venue": "沙田大會堂 (會議室)",
-   "venue_en": "Sha Tin Town Hall (Conference Room)",
-   "category": "工作坊/課程",
-   "category_group": "表演藝術及電影",
-   "category_en": "Workshop / Course",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "7/2026-12/2026 (Every Mon) 19:30-21:30 (Except 19/10)",
-   "exhibition": false,
-   "url": "",
-   "url_kind": "",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-184367",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "粤曲研習班",
-   "title_en": "Cantonese  Operatic Songs Class",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "7/2026-12/2026 (逢星期一) 14:30-16:30 (27/7, 19/10除外)",
-   "venue": "沙田大會堂 (會議室)",
-   "venue_en": "Sha Tin Town Hall (Conference Room)",
-   "category": "工作坊/課程",
-   "category_group": "表演藝術及電影",
-   "category_en": "Workshop / Course",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "7/2026-12/2026 (Every Mon) 14:30-16:30 (Except 27/7, 19/10)",
-   "exhibition": false,
-   "url": "",
-   "url_kind": "",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-185587",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "粵曲班  (研習班．進修班．深造班)",
-   "title_en": "Cantonese  Operatic Songs Class",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "07/2026-12/2026 (逢星期一) 12:00-14:00 (19/10除外)",
-   "venue": "沙田大會堂 (會議室)",
-   "venue_en": "Sha Tin Town Hall (Conference Room)",
-   "category": "工作坊/課程",
-   "category_group": "表演藝術及電影",
-   "category_en": "Workshop / Course",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "07/2026-12/2026 (Every Mon) 12:00-14:00 (Except 19/10)",
-   "exhibition": false,
-   "url": "",
-   "url_kind": "",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-184366",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "粵曲研習班",
-   "title_en": "Cantonese Opera Class",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "07/2026-12/2026 (逢星期一) 09:30-11:30",
-   "venue": "沙田大會堂 (會議室)",
-   "venue_en": "Sha Tin Town Hall (Conference Room)",
-   "category": "工作坊/課程",
-   "category_group": "表演藝術及電影",
-   "category_en": "Workshop / Course",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "07/2026-12/2026 (Every Mon) 09:30-11:30",
-   "exhibition": false,
-   "url": "",
-   "url_kind": "",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-184388",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "凰軒粵曲研習班",
-   "title_en": "Cantonese Operatic Songs Class",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "07/2026-12/2026 (逢星期一) 12:00-14:00 (19/10除外)",
-   "venue": "沙田大會堂 (演講室(1))",
-   "venue_en": "Sha Tin Town Hall (Lecture Room (1))",
-   "category": "工作坊/課程",
-   "category_group": "表演藝術及電影",
-   "category_en": "Workshop / Course",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "07/2026-12/2026 (Every Mon) 12:00-14:00 (Except 19/10)",
-   "exhibition": false,
-   "url": "",
-   "url_kind": "",
-   "session_today": true,
+   "session_today": false,
    "section": "today",
    "subject": "工作坊"
   },
@@ -1363,31 +838,6 @@ window.DASHBOARD_DATA = {
    "subject": "工作坊"
   },
   {
-   "id": "lcsd-184374",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "粵曲唱腔訓練班",
-   "title_en": "Cantonese Opera Class",
-   "start": "20260706",
-   "end": "20261228",
-   "date_text": "07/2026-12/2026 (逢星期一) 14:30 -16:30 (19/10除外)",
-   "venue": "沙田大會堂 (演講室(2))",
-   "venue_en": "Sha Tin Town Hall (Lecture Room (2))",
-   "category": "工作坊/課程",
-   "category_group": "表演藝術及電影",
-   "category_en": "Workshop / Course",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "07/2026-12/2026 (Every Mon) 14:30 -16:30 (Except 19/10)",
-   "exhibition": false,
-   "url": "",
-   "url_kind": "",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
    "id": "lcsd-184398",
    "source": "康文署",
    "sources": [
@@ -1408,7 +858,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": true,
+   "session_today": false,
    "section": "today",
    "subject": "工作坊"
   },
@@ -1633,7 +1083,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -1658,7 +1108,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -1683,7 +1133,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -1708,7 +1158,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -1733,7 +1183,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -1758,7 +1208,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -1983,7 +1433,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -2008,7 +1458,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -2033,7 +1483,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -2058,7 +1508,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -2083,7 +1533,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -2108,7 +1558,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -2133,7 +1583,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -2158,7 +1608,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -2183,7 +1633,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -2208,7 +1658,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -2233,7 +1683,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -2983,7 +2433,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -3008,7 +2458,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -3033,7 +2483,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "工作坊"
   },
@@ -3108,7 +2558,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": true,
+   "session_today": false,
    "section": "today",
    "subject": "工作坊"
   },
@@ -3133,32 +2583,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-184356",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "瘦身拉筋拉丁舞班",
-   "title_en": "Dance Class",
-   "start": "20260731",
-   "end": "20261228",
-   "date_text": "07/2026-12/2026 (逢星期一) 14:30-16:30 (6/7, 13/7, 20/7, 27/7, 19/10除外); 7/2026-12/2026 (逢星期五) 12:00-14:00 (3/7, 10/7, 17/7, 24/7, 25/9, 25/12除外)",
-   "venue": "沙田大會堂 (舞蹈室)",
-   "venue_en": "Sha Tin Town Hall (Dance Studio)",
-   "category": "工作坊/課程",
-   "category_group": "表演藝術及電影",
-   "category_en": "Workshop / Course",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "7/2026-12/2026 (Every Mon) 14:30-16:30 (Except 6/7, 13/7, 20/7, 27/7, 19/10); 7/2026-12/2026 (Every Fri) 12:00-14:00 (Except 3/7, 10/7, 17/7, 24/7, 25/9, 25/12)",
-   "exhibition": false,
-   "url": "",
-   "url_kind": "",
-   "session_today": true,
+   "session_today": false,
    "section": "today",
    "subject": "工作坊"
   },
@@ -3186,56 +2611,6 @@ window.DASHBOARD_DATA = {
    "session_today": true,
    "section": "today",
    "subject": "展覽"
-  },
-  {
-   "id": "lcsd-184353",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "教授社交舞",
-   "title_en": "Social Dance Class",
-   "start": "20260803",
-   "end": "20261228",
-   "date_text": "07/2026-12/2026 (逢星期一) 12:00-14:00 (06/07, 13/07, 20/07, 27/07, 31/08, 19/10除外)",
-   "venue": "沙田大會堂 (舞蹈室)",
-   "venue_en": "Sha Tin Town Hall (Dance Studio)",
-   "category": "工作坊/課程",
-   "category_group": "表演藝術及電影",
-   "category_en": "Workshop / Course",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "07/2026-12/2026 (Every Mon) 12:00-14:00 (Except 06/07, 13/07, 20/07, 27/07, 31/08, 19/10)",
-   "exhibition": false,
-   "url": "",
-   "url_kind": "",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
-  },
-  {
-   "id": "lcsd-184359",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "莫鎮賢歌舞藝坊",
-   "title_en": "Western Opera Excerpts",
-   "start": "20260803",
-   "end": "20261228",
-   "date_text": "07/2026-12/2026 (逢星期一) 19:30-21:30 (06/07, 13/07, 20/07, 27/07除外)",
-   "venue": "沙田大會堂 (舞蹈室)",
-   "venue_en": "Sha Tin Town Hall (Dance Studio)",
-   "category": "工作坊/課程",
-   "category_group": "表演藝術及電影",
-   "category_en": "Workshop / Course",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "07/2026-12/2026 (Every Mon) 19:30-21:30 (Expect 06/07, 13/07, 20/07, 27/07)",
-   "exhibition": false,
-   "url": "",
-   "url_kind": "",
-   "session_today": true,
-   "section": "today",
-   "subject": "工作坊"
   },
   {
    "id": "lcsd-188471",
@@ -4909,7 +4284,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "http://www.hkpl.gov.hk/tc/extension-activities/all-events/search?lib_id=1031",
    "url_kind": "詳情",
-   "session_today": false,
+   "session_today": true,
    "section": "today",
    "subject": "文化"
   },
@@ -7839,31 +7214,6 @@ window.DASHBOARD_DATA = {
    "subject": "展覽"
   },
   {
-   "id": "lcsd-192064",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "智・型・新體驗系列 - 自助服務 / e閱讀 / 數碼館藏 (成人組)",
-   "title_en": "Smart・Stylish・Fresh Experience Series - Introduction to Self-services / e-Reading / Digital Collections (Adult)",
-   "start": "20261207",
-   "end": "20261228",
-   "date_text": "7, 28/12/2026 (星期一) 4: 00pm",
-   "venue": "蝴蝶邨公共圖書館",
-   "venue_en": "Butterfly Estate Public Library",
-   "category": "讀者教育活動",
-   "category_group": "香港公共圖書館推廣活動",
-   "category_en": "User Education",
-   "category_group_en": "Hong Kong Public Libraries Extension Activity",
-   "date_text_en": "7, 28/12/2026 (Mon) 4:00pm",
-   "exhibition": false,
-   "url": "http://www.hkpl.gov.hk/tc/extension-activities/all-events/search?lib_id=1029",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "文化"
-  },
-  {
    "id": "lcsd-192155",
    "source": "康文署",
    "sources": [
@@ -7962,31 +7312,6 @@ window.DASHBOARD_DATA = {
    "session_today": true,
    "section": "today",
    "subject": "展覽"
-  },
-  {
-   "id": "lcsd-191906",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "智‧型‧新體驗系列 - 自助服務 / e 閱讀 / 數碼館藏 (兒童組)",
-   "title_en": "Smart•Stylish•Fresh Experience Series - Introduction to Self-services / e-Reading / Digital Collections (Junior)",
-   "start": "20261214",
-   "end": "20261228",
-   "date_text": "14, 28/12/2026 (星期一) 6:00pm-7: 00pm",
-   "venue": "北葵涌公共圖書館",
-   "venue_en": "North Kwai Chung Public Library",
-   "category": "讀者教育活動",
-   "category_group": "香港公共圖書館推廣活動",
-   "category_en": "User Education",
-   "category_group_en": "Hong Kong Public Libraries Extension Activity",
-   "date_text_en": "14, 28/12/2026 (Mon) 6:00pm–7:00pm",
-   "exhibition": false,
-   "url": "http://www.hkpl.gov.hk/tc/extension-activities/all-events/search?lib_id=1001",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "文化"
   },
   {
    "id": "lcsd-189600",
@@ -9011,32 +8336,7 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "https://www.urbtix.hk/event-detail/15901/",
    "url_kind": "詳情",
-   "session_today": false,
-   "section": "today",
-   "subject": "表演藝術"
-  },
-  {
-   "id": "urbtix-HR26STAP",
-   "source": "城市售票網",
-   "sources": [
-    "城市售票網"
-   ],
-   "title": "耀梁昇粵劇團創團呈獻  粵劇演出",
-   "title_en": "Cantonese Opera by S Theatre Arts and Production",
-   "start": "20261226",
-   "end": "20261228",
-   "date_text": "26/12/2026 - 28/12/2026",
-   "venue": "沙田大會堂",
-   "venue_en": "SHA TIN TOWN HALL",
-   "category": "中國戲曲 · 粵劇",
-   "category_group": "中國戲曲",
-   "category_en": "Chinese Opera · Cantonese Opera",
-   "category_group_en": "Chinese Opera",
-   "date_text_en": "26/12/2026 - 28/12/2026",
-   "exhibition": false,
-   "url": "https://www.urbtix.hk/event-detail/15753",
-   "url_kind": "購票",
-   "session_today": null,
+   "session_today": true,
    "section": "today",
    "subject": "表演藝術"
   },
@@ -9116,108 +8416,6 @@ window.DASHBOARD_DATA = {
    "subject": "文化"
   },
   {
-   "id": "lcsd-189641",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "2026聖誕歌聲原創音樂分享會暨頒獎典禮",
-   "title_en": "2026聖誕歌聲原創音樂分享會暨頒獎典禮",
-   "start": "20261228",
-   "end": "20261228",
-   "date_text": "28/12/2026 (一) 19:30",
-   "venue": "上環文娛中心 (劇院)",
-   "venue_en": "Sheung Wan Civic Centre (Theatre)",
-   "category": "流行音樂會",
-   "category_group": "表演藝術及電影",
-   "category_en": "Pop Concerts",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "28/12/2026 (Mon) 19:30",
-   "exhibition": false,
-   "url": "https://www.gnci.org.hk/song2026",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "表演藝術"
-  },
-  {
-   "id": "lcsd-189514",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "輕歌妙韻金曲夜",
-   "title_en": "Oldies Concert",
-   "start": "20261228",
-   "end": "20261228",
-   "date_text": "28/12/2026 (一) 19:15",
-   "venue": "屯門大會堂 (文娛廳)",
-   "venue_en": "Tuen Mun Town Hall (Cultural Activities Hall)",
-   "category": "流行音樂會",
-   "category_group": "表演藝術及電影",
-   "category_en": "Pop Concerts",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "28/12/2026 (Mon) 19:15",
-   "exhibition": false,
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=189514",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "表演藝術"
-  },
-  {
-   "id": "lcsd-189586",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "耀梁昇粵劇團《紅樓夢》",
-   "title_en": "Cantonese Opera",
-   "start": "20261228",
-   "end": "20261228",
-   "date_text": "28/12/2026 (一) 19:15",
-   "venue": "沙田大會堂 (演奏廳)",
-   "venue_en": "Sha Tin Town Hall (Auditorium)",
-   "category": "中國戲曲",
-   "category_group": "表演藝術及電影",
-   "category_en": "Chinese Opera",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "28/12/2026 (Mon) 19:15",
-   "exhibition": false,
-   "url": "",
-   "url_kind": "",
-   "session_today": true,
-   "section": "today",
-   "subject": "表演藝術"
-  },
-  {
-   "id": "lcsd-190325",
-   "source": "康文署",
-   "sources": [
-    "康文署"
-   ],
-   "title": "粵劇《蝶影紅梨記》",
-   "title_en": "Cantonese Opera",
-   "start": "20261228",
-   "end": "20261228",
-   "date_text": "28/12/2026 (一) 19:30",
-   "venue": "高山劇場 (新翼演藝廳)",
-   "venue_en": "Ko Shan Theatre (New Wing Auditorium)",
-   "category": "中國戲曲",
-   "category_group": "表演藝術及電影",
-   "category_en": "Chinese Opera",
-   "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "28/12/2026 (Mon) 19:30",
-   "exhibition": false,
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=190325",
-   "url_kind": "詳情",
-   "session_today": true,
-   "section": "today",
-   "subject": "表演藝術"
-  }
- ],
- "future": [
-  {
    "id": "lcsd-189576",
    "source": "康文署",
    "sources": [
@@ -9238,9 +8436,34 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=189576",
    "url_kind": "詳情",
-   "session_today": false,
-   "section": "future",
+   "session_today": true,
+   "section": "today",
    "subject": "表演藝術"
+  },
+  {
+   "id": "lcsd-191620",
+   "source": "康文署",
+   "sources": [
+    "康文署"
+   ],
+   "title": "智・型・新體驗系列 - 自助服務 / e閱讀 / 數碼館藏 (兒童組)",
+   "title_en": "Smart・Stylish・Fresh Experience Series - Introduction to Self-services / e-Reading / Digital Collections (Junior)",
+   "start": "20261229",
+   "end": "20261229",
+   "date_text": "29/12/2026 (星期二) 5: 00pm",
+   "venue": "小西灣公共圖書館",
+   "venue_en": "Siu Sai Wan Public Library",
+   "category": "讀者教育活動",
+   "category_group": "香港公共圖書館推廣活動",
+   "category_en": "User Education",
+   "category_group_en": "Hong Kong Public Libraries Extension Activity",
+   "date_text_en": "29/12/2026 (Tue) 5:00pm",
+   "exhibition": false,
+   "url": "http://www.hkpl.gov.hk/tc/extension-activities/all-events/search?lib_id=988",
+   "url_kind": "詳情",
+   "session_today": true,
+   "section": "today",
+   "subject": "文化"
   },
   {
    "id": "lcsd-189515",
@@ -9263,8 +8486,8 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
-   "section": "future",
+   "session_today": true,
+   "section": "today",
    "subject": "表演藝術"
   },
   {
@@ -9288,9 +8511,34 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
-   "section": "future",
+   "session_today": true,
+   "section": "today",
    "subject": "表演藝術"
+  },
+  {
+   "id": "lcsd-191614",
+   "source": "康文署",
+   "sources": [
+    "康文署"
+   ],
+   "title": "智・型・新體驗系列 - 自助服務 / e閱讀 / 數碼館藏 (兒童組)",
+   "title_en": "Smart・Stylish・Fresh Experience Series - Introduction to Self-services / e-Reading / Digital Collections (Junior)",
+   "start": "20261229",
+   "end": "20261229",
+   "date_text": "29/12/2026 (星期二) 4:00pm",
+   "venue": "耀東公共圖書館",
+   "venue_en": "Yiu Tung Public Library",
+   "category": "讀者教育活動",
+   "category_group": "香港公共圖書館推廣活動",
+   "category_en": "User Education",
+   "category_group_en": "Hong Kong Public Libraries Extension Activity",
+   "date_text_en": "29/12/2026 (Tue) 4:00pm",
+   "exhibition": false,
+   "url": "http://www.hkpl.gov.hk/tc/extension-activities/all-events/search?lib_id=989",
+   "url_kind": "詳情",
+   "session_today": true,
+   "section": "today",
+   "subject": "文化"
   },
   {
    "id": "lcsd-189533",
@@ -9313,8 +8561,8 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=189533",
    "url_kind": "詳情",
-   "session_today": false,
-   "section": "future",
+   "session_today": true,
+   "section": "today",
    "subject": "表演藝術"
   },
   {
@@ -9338,8 +8586,8 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
-   "session_today": false,
-   "section": "future",
+   "session_today": true,
+   "section": "today",
    "subject": "表演藝術"
   },
   {
@@ -9364,8 +8612,8 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "https://www.hkphil.org/tc/concert/china-life-overseas-proudly-sponsors-new-year-celebration-amour-and-adieu",
    "url_kind": "詳情",
-   "session_today": false,
-   "section": "future",
+   "session_today": true,
+   "section": "today",
    "subject": "表演藝術"
   },
   {
@@ -9389,10 +8637,12 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=190326",
    "url_kind": "詳情",
-   "session_today": false,
-   "section": "future",
+   "session_today": true,
+   "section": "today",
    "subject": "表演藝術"
-  },
+  }
+ ],
+ "future": [
   {
    "id": "urbtix-HU26ANCM1",
    "source": "城市售票網",
@@ -10536,14 +9786,14 @@ window.DASHBOARD_DATA = {
    "title_en": "Cantonese Operatic Songs Concert",
    "start": "20270102",
    "end": "20270102",
-   "date_text": "02/01/2027 (六) 14:00, 19:15",
+   "date_text": "02/01/2027 (六) 14:00, 19:00",
    "venue": "沙田大會堂 (文娛廳)",
    "venue_en": "Sha Tin Town Hall (Cultural Activities Hall)",
    "category": "中國戲曲",
    "category_group": "表演藝術及電影",
    "category_en": "Chinese Opera",
    "category_group_en": "Cultural Presentations and Film",
-   "date_text_en": "02/01/2027 (Sat) 14:00, 19:15",
+   "date_text_en": "02/01/2027 (Sat) 14:00, 19:00",
    "exhibition": false,
    "url": "",
    "url_kind": "",
@@ -15990,7 +15240,8 @@ window.DASHBOARD_DATA = {
    "id": "lcsd-190659",
    "source": "康文署",
    "sources": [
-    "康文署"
+    "康文署",
+    "城市售票網"
    ],
    "title": "《粵劇名曲齊共賞2027折子戲專場》",
    "title_en": "Cantonese Opera Excerpts",
@@ -16633,6 +15884,32 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
+   "session_today": false,
+   "section": "future",
+   "subject": "表演藝術"
+  },
+  {
+   "id": "lcsd-192255",
+   "source": "康文署",
+   "sources": [
+    "康文署",
+    "城市售票網"
+   ],
+   "title": "沙田戲劇滙演2026/2027",
+   "title_en": "Shatin Drama Contest 2026/2027",
+   "start": "20270121",
+   "end": "20270123",
+   "date_text": "21-23/01/2027 (四至六) 19:30",
+   "venue": "沙田大會堂 (文娛廳)",
+   "venue_en": "Sha Tin Town Hall (Cultural Activities Hall)",
+   "category": "戲劇",
+   "category_group": "表演藝術及電影",
+   "category_en": "Theatre",
+   "category_group_en": "Cultural Presentations and Film",
+   "date_text_en": "21-23/01/2027 (Thu-Sat) 19:30",
+   "exhibition": false,
+   "url": "https://www.staa.com.hk/",
+   "url_kind": "詳情",
    "session_today": false,
    "section": "future",
    "subject": "表演藝術"
@@ -17494,6 +16771,31 @@ window.DASHBOARD_DATA = {
    "subject": "表演藝術"
   },
   {
+   "id": "lcsd-192256",
+   "source": "康文署",
+   "sources": [
+    "康文署"
+   ],
+   "title": "沙田戲劇滙演2026/2027 優異演出暨頒獎典禮",
+   "title_en": "Shatin Drama Contest 2026/2027",
+   "start": "20270124",
+   "end": "20270124",
+   "date_text": "24/01/2027 (日) 19:30",
+   "venue": "沙田大會堂 (文娛廳)",
+   "venue_en": "Sha Tin Town Hall (Cultural Activities Hall)",
+   "category": "戲劇",
+   "category_group": "表演藝術及電影",
+   "category_en": "Theatre",
+   "category_group_en": "Cultural Presentations and Film",
+   "date_text_en": "24/01/2027 (Sun) 19:30",
+   "exhibition": false,
+   "url": "https://www.staa.com.hk/",
+   "url_kind": "詳情",
+   "session_today": false,
+   "section": "future",
+   "subject": "表演藝術"
+  },
+  {
    "id": "lcsd-190376",
    "source": "康文署",
    "sources": [
@@ -17524,8 +16826,8 @@ window.DASHBOARD_DATA = {
    "sources": [
     "康文署"
    ],
-   "title": "一桌兩椅慈善基金《說說唱唱之唱南音，說香江》",
-   "title_en": "Stories of Hong Kong in Nanyin by One Table Two Chairs Charitable Foundation",
+   "title": "油麻地戲院重開誌慶節目：《說說唱唱之唱南音，說香江》互動講座",
+   "title_en": "Celebration Programme of the Reopening of Yau Ma Yei Theatre: Interactive Talk - Stories of Hong Kong in Nanyin",
    "start": "20270124",
    "end": "20270124",
    "date_text": "24/01/2027 (日) 15:00",
@@ -17745,6 +17047,31 @@ window.DASHBOARD_DATA = {
    "subject": "表演藝術"
   },
   {
+   "id": "lcsd-190525",
+   "source": "康文署",
+   "sources": [
+    "康文署"
+   ],
+   "title": "藝聲金曲之夜",
+   "title_en": "Variety Show",
+   "start": "20270125",
+   "end": "20270125",
+   "date_text": "25/01/2027 (一) 19:30",
+   "venue": "牛池灣文娛中心 (劇院)",
+   "venue_en": "Ngau Chi Wan Civic Centre (Theatre)",
+   "category": "綜合表演",
+   "category_group": "表演藝術及電影",
+   "category_en": "Variety Shows",
+   "category_group_en": "Cultural Presentations and Film",
+   "date_text_en": "25/01/2027 (Mon) 19:30",
+   "exhibition": false,
+   "url": "",
+   "url_kind": "",
+   "session_today": false,
+   "section": "future",
+   "subject": "表演藝術"
+  },
+  {
    "id": "lcsd-191511",
    "source": "康文署",
    "sources": [
@@ -17941,6 +17268,31 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "",
    "url_kind": "",
+   "session_today": false,
+   "section": "future",
+   "subject": "表演藝術"
+  },
+  {
+   "id": "lcsd-190697",
+   "source": "康文署",
+   "sources": [
+    "康文署"
+   ],
+   "title": "我們都是這樣長大的2.0演唱會",
+   "title_en": "我們都是這樣長大的2.0演唱會",
+   "start": "20270127",
+   "end": "20270127",
+   "date_text": "27/01/2027 (三) 19:15",
+   "venue": "上環文娛中心 (演講廳)",
+   "venue_en": "Sheung Wan Civic Centre (Lecture Hall)",
+   "category": "流行音樂會",
+   "category_group": "表演藝術及電影",
+   "category_en": "Pop Concerts",
+   "category_group_en": "Cultural Presentations and Film",
+   "date_text_en": "27/01/2027 (Wed) 19:15",
+   "exhibition": false,
+   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=190697",
+   "url_kind": "詳情",
    "session_today": false,
    "section": "future",
    "subject": "表演藝術"
@@ -18191,6 +17543,31 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=190577",
    "url_kind": "詳情",
+   "session_today": false,
+   "section": "future",
+   "subject": "表演藝術"
+  },
+  {
+   "id": "lcsd-191523",
+   "source": "康文署",
+   "sources": [
+    "康文署"
+   ],
+   "title": "菁葱之音樂會",
+   "title_en": "Variety Show",
+   "start": "20270128",
+   "end": "20270128",
+   "date_text": "28/01/2027 (四) 19:15",
+   "venue": "牛池灣文娛中心 (劇院)",
+   "venue_en": "Ngau Chi Wan Civic Centre (Theatre)",
+   "category": "綜合表演",
+   "category_group": "表演藝術及電影",
+   "category_en": "Variety Shows",
+   "category_group_en": "Cultural Presentations and Film",
+   "date_text_en": "28/01/2027 (Thu) 19:15",
+   "exhibition": false,
+   "url": "",
+   "url_kind": "",
    "session_today": false,
    "section": "future",
    "subject": "表演藝術"
@@ -18449,6 +17826,31 @@ window.DASHBOARD_DATA = {
    "subject": "表演藝術"
   },
   {
+   "id": "lcsd-190513",
+   "source": "康文署",
+   "sources": [
+    "康文署"
+   ],
+   "title": "歲月留聲愛永恒演唱會",
+   "title_en": "Variety Show",
+   "start": "20270129",
+   "end": "20270129",
+   "date_text": "29/01/2027 (五) 19:15",
+   "venue": "牛池灣文娛中心 (劇院)",
+   "venue_en": "Ngau Chi Wan Civic Centre (Theatre)",
+   "category": "綜合表演",
+   "category_group": "表演藝術及電影",
+   "category_en": "Variety Shows",
+   "category_group_en": "Cultural Presentations and Film",
+   "date_text_en": "29/01/2027 (Fri) 19:15",
+   "exhibition": false,
+   "url": "",
+   "url_kind": "",
+   "session_today": false,
+   "section": "future",
+   "subject": "表演藝術"
+  },
+  {
    "id": "urbtix-HK27SF04",
    "source": "城市售票網",
    "sources": [
@@ -18596,6 +17998,56 @@ window.DASHBOARD_DATA = {
    "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=190579",
    "url_kind": "詳情",
    "session_today": false,
+   "section": "future",
+   "subject": "表演藝術"
+  },
+  {
+   "id": "urbtix-HU27CHIN",
+   "source": "城市售票網",
+   "sources": [
+    "城市售票網"
+   ],
+   "title": "肆 ‧ 言音樂會",
+   "title_en": "The 4th Section",
+   "start": "20270130",
+   "end": "20270130",
+   "date_text": "30/1/2027",
+   "venue": "東九文化中心",
+   "venue_en": "EAST KOWLOON CULTURAL CENTRE",
+   "category": "流行音樂會",
+   "category_group": "流行音樂會",
+   "category_en": "Pop Concerts",
+   "category_group_en": "Pop Concerts",
+   "date_text_en": "30/1/2027",
+   "exhibition": false,
+   "url": "https://www.urbtix.hk/event-detail/16059",
+   "url_kind": "購票",
+   "session_today": null,
+   "section": "future",
+   "subject": "表演藝術"
+  },
+  {
+   "id": "urbtix-LC27YCOAC",
+   "source": "城市售票網",
+   "sources": [
+    "城市售票網"
+   ],
+   "title": "香港青年中樂團周年音樂會2027「中樂珍選」",
+   "title_en": "Hong Kong Youth Chinese Orchestra Annual Concert 2027 - \"Timeless Chinese Music Treasure\"",
+   "start": "20270130",
+   "end": "20270130",
+   "date_text": "30/1/2027",
+   "venue": "沙田大會堂",
+   "venue_en": "SHA TIN TOWN HALL",
+   "category": "音樂 · 中樂團音樂",
+   "category_group": "音樂",
+   "category_en": "Music · Chinese Orchestral Music",
+   "category_group_en": "Music",
+   "date_text_en": "30/1/2027",
+   "exhibition": false,
+   "url": "https://www.urbtix.hk/event-detail/16061",
+   "url_kind": "購票",
+   "session_today": null,
    "section": "future",
    "subject": "表演藝術"
   },
@@ -18831,7 +18283,7 @@ window.DASHBOARD_DATA = {
    "sources": [
     "康文署"
    ],
-   "title": "麗韻金曲會知音",
+   "title": "麗韻金曲會知音 Live Show",
    "title_en": "Oldies Concert",
    "start": "20270131",
    "end": "20270131",
@@ -18844,8 +18296,8 @@ window.DASHBOARD_DATA = {
    "category_group_en": "Cultural Presentations and Film",
    "date_text_en": "31/01/2027 (Sun) 14:15,19:15",
    "exhibition": false,
-   "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=190580",
-   "url_kind": "詳情",
+   "url": "",
+   "url_kind": "",
    "session_today": false,
    "section": "future",
    "subject": "表演藝術"
@@ -19048,6 +18500,31 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "https://www.lcsd.gov.hk/clpss/tc/search/culture/DetailForm.do?id=191539",
    "url_kind": "詳情",
+   "session_today": false,
+   "section": "future",
+   "subject": "表演藝術"
+  },
+  {
+   "id": "lcsd-192401",
+   "source": "康文署",
+   "sources": [
+    "康文署"
+   ],
+   "title": "經典回憶演唱會（二十四）",
+   "title_en": "Concert",
+   "start": "20270201",
+   "end": "20270201",
+   "date_text": "01/02/2027 (一) 19:15",
+   "venue": "西灣河文娛中心 (劇院)",
+   "venue_en": "Sai Wan Ho Civic Centre (Theatre)",
+   "category": "音樂",
+   "category_group": "表演藝術及電影",
+   "category_en": "Music",
+   "category_group_en": "Cultural Presentations and Film",
+   "date_text_en": "01/02/2027 (Mon) 19:15",
+   "exhibition": false,
+   "url": "",
+   "url_kind": "",
    "session_today": false,
    "section": "future",
    "subject": "表演藝術"
@@ -19280,6 +18757,31 @@ window.DASHBOARD_DATA = {
    "subject": "表演藝術"
   },
   {
+   "id": "urbtix-HU27COS",
+   "source": "城市售票網",
+   "sources": [
+    "城市售票網"
+   ],
+   "title": "眾樂樂粵劇折子戲分享",
+   "title_en": "Cantonese Opera Sharing",
+   "start": "20270210",
+   "end": "20270210",
+   "date_text": "10/2/2027",
+   "venue": "高山劇場",
+   "venue_en": "KO SHAN THEATRE",
+   "category": "中國戲曲 · 其他中國戲曲",
+   "category_group": "中國戲曲",
+   "category_en": "Chinese Opera · Other Chinese Opera / Operatic Songs",
+   "category_group_en": "Chinese Opera",
+   "date_text_en": "10/2/2027",
+   "exhibition": false,
+   "url": "https://www.urbtix.hk/event-detail/16092",
+   "url_kind": "購票",
+   "session_today": null,
+   "section": "future",
+   "subject": "表演藝術"
+  },
+  {
    "id": "urbtix-HR27TRUMP",
    "source": "城市售票網",
    "sources": [
@@ -19406,27 +18908,53 @@ window.DASHBOARD_DATA = {
    "subject": "表演藝術"
   },
   {
-   "id": "urbtix-HK27SF06",
-   "source": "城市售票網",
+   "id": "lcsd-192408",
+   "source": "康文署",
    "sources": [
+    "康文署"
+   ],
+   "title": "歌舞昇平同樂日",
+   "title_en": "Variety Show",
+   "start": "20270213",
+   "end": "20270213",
+   "date_text": "13/02/2027 (六) 14:15, 19:15",
+   "venue": "西灣河文娛中心 (文娛廳)",
+   "venue_en": "Sai Wan Ho Civic Centre (Cultural Activities Hall)",
+   "category": "綜合表演",
+   "category_group": "表演藝術及電影",
+   "category_en": "Variety Shows",
+   "category_group_en": "Cultural Presentations and Film",
+   "date_text_en": "13/02/2027 (Sat) 14:15, 19:15",
+   "exhibition": false,
+   "url": "",
+   "url_kind": "",
+   "session_today": false,
+   "section": "future",
+   "subject": "表演藝術"
+  },
+  {
+   "id": "lcsd-192253",
+   "source": "康文署",
+   "sources": [
+    "康文署",
     "城市售票網"
    ],
-   "title": "香港小交響樂團 — 寶寶愛音樂",
-   "title_en": "Hong Kong Sinfonietta — Good Music for Babies",
+   "title": "香港大會堂場地伙伴計劃：寶寶愛音樂",
+   "title_en": "Hong Kong City Hall Venue Partnership Scheme: Good Music for Babies",
    "start": "20270213",
    "end": "20270214",
-   "date_text": "13/2/2027 - 14/2/2027",
-   "venue": "香港大會堂",
-   "venue_en": "HONG KONG CITY HALL",
-   "category": "音樂 · 西樂團音樂",
-   "category_group": "音樂",
-   "category_en": "Music · Western Orchestral Music",
-   "category_group_en": "Music",
-   "date_text_en": "13/2/2027 - 14/2/2027",
+   "date_text": "13-14/02/2027 (六-日) 1430, 1700",
+   "venue": "香港大會堂 (劇院)",
+   "venue_en": "Hong Kong City Hall (Theatre)",
+   "category": "音樂",
+   "category_group": "表演藝術及電影",
+   "category_en": "Music",
+   "category_group_en": "Cultural Presentations and Film",
+   "date_text_en": "13-14/02/2027 (Sat-Sun) 1430, 1700",
    "exhibition": false,
-   "url": "https://www.urbtix.hk/event-detail/15986",
-   "url_kind": "購票",
-   "session_today": null,
+   "url": "https://hksl.org/zh-hant/concert/good-music-for-babies-2027/",
+   "url_kind": "詳情",
+   "session_today": false,
    "section": "future",
    "subject": "表演藝術"
   },
@@ -19477,6 +19005,31 @@ window.DASHBOARD_DATA = {
    "url": "https://www.urbtix.hk/event-detail/16053",
    "url_kind": "購票",
    "session_today": null,
+   "section": "future",
+   "subject": "表演藝術"
+  },
+  {
+   "id": "lcsd-192402",
+   "source": "康文署",
+   "sources": [
+    "康文署"
+   ],
+   "title": "2027「蓓蕾新聲」音樂事務處學員音樂會II",
+   "title_en": "2027 \"Budding Musicians Showcase\" Music Office Trainees' Concert II",
+   "start": "20270214",
+   "end": "20270214",
+   "date_text": "14/02/2027 (日) 15:00",
+   "venue": "西灣河文娛中心 (劇院)",
+   "venue_en": "Sai Wan Ho Civic Centre (Theatre)",
+   "category": "音樂",
+   "category_group": "表演藝術及電影",
+   "category_en": "Music",
+   "category_group_en": "Cultural Presentations and Film",
+   "date_text_en": "14/02/2027 (Sun) 15:00",
+   "exhibition": false,
+   "url": "https://www.lcsd.gov.hk/musicoffice",
+   "url_kind": "詳情",
+   "session_today": false,
    "section": "future",
    "subject": "表演藝術"
   },
@@ -19582,6 +19135,31 @@ window.DASHBOARD_DATA = {
    "subject": "表演藝術"
   },
   {
+   "id": "lcsd-192403",
+   "source": "康文署",
+   "sources": [
+    "康文署"
+   ],
+   "title": "粵曲會知音",
+   "title_en": "Cantonese Operatic Songs Concert",
+   "start": "20270216",
+   "end": "20270216",
+   "date_text": "16/02/2027 (二) 14:15, 19:15",
+   "venue": "西灣河文娛中心 (劇院)",
+   "venue_en": "Sai Wan Ho Civic Centre (Theatre)",
+   "category": "中國戲曲",
+   "category_group": "表演藝術及電影",
+   "category_en": "Chinese Opera",
+   "category_group_en": "Cultural Presentations and Film",
+   "date_text_en": "16/02/2027 (Tue) 14:15, 19:15",
+   "exhibition": false,
+   "url": "https://www.68893333.com",
+   "url_kind": "詳情",
+   "session_today": false,
+   "section": "future",
+   "subject": "表演藝術"
+  },
+  {
    "id": "urbtix-HU27LOVE",
    "source": "城市售票網",
    "sources": [
@@ -19632,27 +19210,53 @@ window.DASHBOARD_DATA = {
    "subject": "表演藝術"
   },
   {
-   "id": "urbtix-HK27SF07",
-   "source": "城市售票網",
+   "id": "lcsd-192404",
+   "source": "康文署",
    "sources": [
-    "城市售票網"
+    "康文署"
    ],
-   "title": "香港小交響樂團 — 雙簧管法式狂想",
-   "title_en": "Hong Kong Sinfonietta — François Leleux: French Delights",
+   "title": "真善美粵韻迎新春",
+   "title_en": "Cantonese Opera Excerpts and Operatic Songs Concert",
    "start": "20270217",
    "end": "20270217",
-   "date_text": "17/2/2027",
-   "venue": "香港大會堂",
-   "venue_en": "HONG KONG CITY HALL",
-   "category": "音樂 · 西樂團音樂",
-   "category_group": "音樂",
-   "category_en": "Music · Western Orchestral Music",
-   "category_group_en": "Music",
-   "date_text_en": "17/2/2027",
+   "date_text": "17/02/2027 (三) 14:15, 19:15",
+   "venue": "西灣河文娛中心 (劇院)",
+   "venue_en": "Sai Wan Ho Civic Centre (Theatre)",
+   "category": "中國戲曲",
+   "category_group": "表演藝術及電影",
+   "category_en": "Chinese Opera",
+   "category_group_en": "Cultural Presentations and Film",
+   "date_text_en": "17/02/2027 (Wed) 14:15, 19:15",
    "exhibition": false,
-   "url": "https://www.urbtix.hk/event-detail/16019",
-   "url_kind": "購票",
-   "session_today": null,
+   "url": "",
+   "url_kind": "",
+   "session_today": false,
+   "section": "future",
+   "subject": "表演藝術"
+  },
+  {
+   "id": "lcsd-192254",
+   "source": "康文署",
+   "sources": [
+    "康文署",
+    "城市售票網"
+   ],
+   "title": "香港大會堂場地伙伴計劃：雙簧管法式狂想",
+   "title_en": "Hong Kong City Hall Venue Partnership Scheme: François Leleux: French Delights",
+   "start": "20270217",
+   "end": "20270217",
+   "date_text": "17/02/2027 (三) 20:00",
+   "venue": "香港大會堂 (音樂廳)",
+   "venue_en": "Hong Kong City Hall (Concert Hall)",
+   "category": "音樂",
+   "category_group": "表演藝術及電影",
+   "category_en": "Music",
+   "category_group_en": "Cultural Presentations and Film",
+   "date_text_en": "17/02/2027 (Wed) 20:00",
+   "exhibition": false,
+   "url": "https://hksl.org/zh-hant/concert/francoix-leleux-french-delights/",
+   "url_kind": "詳情",
+   "session_today": false,
    "section": "future",
    "subject": "表演藝術"
   },
@@ -19678,6 +19282,31 @@ window.DASHBOARD_DATA = {
    "url": "https://www.urbtix.hk/event-detail/16055",
    "url_kind": "購票",
    "session_today": null,
+   "section": "future",
+   "subject": "表演藝術"
+  },
+  {
+   "id": "lcsd-192405",
+   "source": "康文署",
+   "sources": [
+    "康文署"
+   ],
+   "title": "佳韻名曲獻知音",
+   "title_en": "Cantonese Operatic Songs Concert",
+   "start": "20270218",
+   "end": "20270218",
+   "date_text": "18/02/2027 (四) 19:15",
+   "venue": "西灣河文娛中心 (劇院)",
+   "venue_en": "Sai Wan Ho Civic Centre (Theatre)",
+   "category": "中國戲曲",
+   "category_group": "表演藝術及電影",
+   "category_en": "Chinese Opera",
+   "category_group_en": "Cultural Presentations and Film",
+   "date_text_en": "18/02/2027 (Thu) 19:15",
+   "exhibition": false,
+   "url": "",
+   "url_kind": "",
+   "session_today": false,
    "section": "future",
    "subject": "表演藝術"
   },
@@ -19729,6 +19358,31 @@ window.DASHBOARD_DATA = {
    "exhibition": false,
    "url": "https://www.esidehk.com",
    "url_kind": "詳情",
+   "session_today": false,
+   "section": "future",
+   "subject": "表演藝術"
+  },
+  {
+   "id": "lcsd-192406",
+   "source": "康文署",
+   "sources": [
+    "康文署"
+   ],
+   "title": "耀榮粵曲賀新春",
+   "title_en": "Cantonese Operatic Songs Concert",
+   "start": "20270219",
+   "end": "20270219",
+   "date_text": "19/02/2027 (五) 14:15",
+   "venue": "西灣河文娛中心 (劇院)",
+   "venue_en": "Sai Wan Ho Civic Centre (Theatre)",
+   "category": "中國戲曲",
+   "category_group": "表演藝術及電影",
+   "category_en": "Chinese Opera",
+   "category_group_en": "Cultural Presentations and Film",
+   "date_text_en": "19/02/2027 (Fri) 14:15",
+   "exhibition": false,
+   "url": "",
+   "url_kind": "",
    "session_today": false,
    "section": "future",
    "subject": "表演藝術"
@@ -20419,6 +20073,31 @@ window.DASHBOARD_DATA = {
    "subject": "電影"
   },
   {
+   "id": "lcsd-192407",
+   "source": "康文署",
+   "sources": [
+    "康文署"
+   ],
+   "title": "銀幕之旅",
+   "title_en": "Movie Adventures",
+   "start": "20270227",
+   "end": "20270227",
+   "date_text": "27/02/2027 (六) 19:30",
+   "venue": "西灣河文娛中心 (劇院)",
+   "venue_en": "Sai Wan Ho Civic Centre (Theatre)",
+   "category": "音樂",
+   "category_group": "表演藝術及電影",
+   "category_en": "Music",
+   "category_group_en": "Cultural Presentations and Film",
+   "date_text_en": "27/02/2027 (Sat) 19:30",
+   "exhibition": false,
+   "url": "https://www.facebook.com/p/%E5%B4%87%E5%B1%B1%E7%AE%A1%E6%A8%82%E5%9C%98-Greenery-Winds-61560956647425/",
+   "url_kind": "詳情",
+   "session_today": false,
+   "section": "future",
+   "subject": "表演藝術"
+  },
+  {
    "id": "lcsd-191467",
    "source": "康文署",
    "sources": [
@@ -20756,8 +20435,8 @@ window.DASHBOARD_DATA = {
     "康文署",
     "城市售票網"
    ],
-   "title": "鍾嘉欣 A Walk to Remember 2027巡迴演唱會香港站",
-   "title_en": "Linda Chung A Walk to Remember Tour 2027 in Hong Kong",
+   "title": "TELOSIN Beauty Device 冠名贊助鍾嘉欣 A Walk to Remember 2027巡迴演唱會 香港站",
+   "title_en": "TELOSIN Beauty Device presents Linda Chung A Walk to Remember Tour 2027 in Hong Kong",
    "start": "20270306",
    "end": "20270306",
    "date_text": "6/3/2027 (六) 20:15",
@@ -22067,12 +21746,12 @@ window.DASHBOARD_DATA = {
   }
  ],
  "counts": {
-  "today": 367,
-  "future": 506,
-  "with_link": 633,
-  "today_with_link": 296,
-  "future_with_link": 337,
-  "deduplicated": 101,
+  "today": 344,
+  "future": 516,
+  "with_link": 624,
+  "today_with_link": 283,
+  "future_with_link": 341,
+  "deduplicated": 105,
   "urbtix_sports_excluded": 2,
   "lcsd_sports_excluded": 2
  }

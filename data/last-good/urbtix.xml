@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <BATCH>
-  <SEND_DATE>20261228</SEND_DATE>
+  <SEND_DATE>20261229</SEND_DATE>
   <SYSTEM>URBTIX</SYSTEM>
-  <TOTAL>213</TOTAL>
+  <TOTAL>217</TOTAL>
   <EVENTS>
     <EVENT>
       <ST_DATE>20241231</ST_DATE>
@@ -4257,62 +4257,6 @@
       </PERFORMANCES>
     </EVENT>
     <EVENT>
-      <ST_DATE>20261226</ST_DATE>
-      <ED_DATE>20261228</ED_DATE>
-      <EVENT_CODE>HR26STAP</EVENT_CODE>
-      <EVENT_EG>Cantonese Opera by S Theatre Arts and Production</EVENT_EG>
-      <EVENT_TC>耀梁昇粵劇團創團呈獻  粵劇演出</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15753</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Chinese Opera</EG>
-          <TC>中國戲曲</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Cantonese Opera</EG>
-          <TC>粵劇</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>STTH</VENUE_CODE>
-        <VENUE_EG>SHA TIN TOWN HALL</VENUE_EG>
-        <VENUE_TC>沙田大會堂</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>New Territories</REGION_EG>
-        <REGION_TC>新界</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>70150</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-26 19:15</PERFORMANCE_DATETIME>
-          <TITLE_EG>Cantonese Opera by S Theatre Arts and Production</TITLE_EG>
-          <TITLE_TC>耀梁昇粵劇團《樓台會》</TITLE_TC>
-          <REMARK_EG>Cantonese Opera by S Theatre Arts and Production 1</REMARK_EG>
-          <REMARK_TC>耀梁昇粵劇團《樓台會》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15753&amp;performanceId=70150</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70325</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 19:15</PERFORMANCE_DATETIME>
-          <TITLE_EG>Cantonese Opera by S Theatre Arts and Production</TITLE_EG>
-          <TITLE_TC>耀梁昇粵劇團《帝女花》</TITLE_TC>
-          <REMARK_EG>Cantonese Opera by S Theatre Arts and Production 2</REMARK_EG>
-          <REMARK_TC>耀梁昇粵劇團《帝女花》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15753&amp;performanceId=70325</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70326</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-28 19:15</PERFORMANCE_DATETIME>
-          <TITLE_EG>Cantonese Opera by S Theatre Arts and Production</TITLE_EG>
-          <TITLE_TC>耀梁昇粵劇團《紅樓夢》</TITLE_TC>
-          <REMARK_EG>Cantonese Opera by S Theatre Arts and Production 3</REMARK_EG>
-          <REMARK_TC>耀梁昇粵劇團《紅樓夢》</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15753&amp;performanceId=70326</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
       <ST_DATE>20270114</ST_DATE>
       <ED_DATE>20270114</ED_DATE>
       <EVENT_CODE>HU27JOE</EVENT_CODE>
@@ -5228,15 +5172,6 @@
         <REGION_TC>九龍</REGION_TC>
       </LOCATION>
       <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>70653</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 10:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Science Museum Permanent Exhibitions: Admission Tickets of December</TITLE_EG>
-          <TITLE_TC>香港科學館常設展覽：十二月份展覽入場券</TITLE_TC>
-          <REMARK_EG>HONG KONG SCIENCE MUSEUM PERMANENT EXHIBITIONS</REMARK_EG>
-          <REMARK_TC>香港科學館常設展覽</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15878&amp;performanceId=70653</REFERENCE_LINK>
-        </PERFORMANCE>
         <PERFORMANCE>
           <REF_NO>70654</REF_NO>
           <PERFORMANCE_DATETIME>2026-12-29 10:00</PERFORMANCE_DATETIME>
@@ -6970,15 +6905,6 @@
           <REMARK_EG>HONG KONG SCIENCE MUSEUM SPECIAL EXHIBITION</REMARK_EG>
           <REMARK_TC>香港科學館專題展覽</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15927&amp;performanceId=70781</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70782</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 10:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Science Museum Special Exhibition &quot;Meet the Ocean&quot; &amp; Permanent Exhibitions (December)</TITLE_EG>
-          <TITLE_TC>香港科學館專題展覽「遇見海洋」及常設展覽（十二月）</TITLE_TC>
-          <REMARK_EG>HONG KONG SCIENCE MUSEUM SPECIAL &amp; PERMANENT EXHIBITIONS</REMARK_EG>
-          <REMARK_TC>香港科學館專題展覽及常設展覽</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15927&amp;performanceId=70782</REFERENCE_LINK>
         </PERFORMANCE>
         <PERFORMANCE>
           <REF_NO>70787</REF_NO>
@@ -10567,15 +10493,6 @@
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15991&amp;performanceId=71158</REFERENCE_LINK>
         </PERFORMANCE>
         <PERFORMANCE>
-          <REF_NO>71159</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 10:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Space Museum Exhibition Halls: Admission Tickets of December</TITLE_EG>
-          <TITLE_TC>香港太空館展覽廳：十二月份展覽入場券</TITLE_TC>
-          <REMARK_EG>SPACE MUSEUM EXHIBITION HALLS</REMARK_EG>
-          <REMARK_TC>太空館展覽廳</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15991&amp;performanceId=71159</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
           <REF_NO>71170</REF_NO>
           <PERFORMANCE_DATETIME>2026-12-28 13:00</PERFORMANCE_DATETIME>
           <TITLE_EG>Hong Kong Space Museum Exhibition Halls: Admission Tickets of December</TITLE_EG>
@@ -10613,24 +10530,6 @@
         <REGION_TC>九龍</REGION_TC>
       </LOCATION>
       <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>71186</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 14:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Shenzhou 13 - Space Travel (2-31 December)</TITLE_EG>
-          <TITLE_TC>窗外是藍星之太空旅行 (12月2-31日)</TITLE_TC>
-          <REMARK_EG>SHENZHOU 13 - SPACE TRAVEL</REMARK_EG>
-          <REMARK_TC>窗外是藍星之太空旅行</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15992&amp;performanceId=71186</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>71194</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 18:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Shenzhou 13 - Space Travel (2-31 December)</TITLE_EG>
-          <TITLE_TC>窗外是藍星之太空旅行 (12月2-31日)</TITLE_TC>
-          <REMARK_EG>SHENZHOU 13 - SPACE TRAVEL</REMARK_EG>
-          <REMARK_TC>窗外是藍星之太空旅行</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15992&amp;performanceId=71194</REFERENCE_LINK>
-        </PERFORMANCE>
         <PERFORMANCE>
           <REF_NO>71211</REF_NO>
           <PERFORMANCE_DATETIME>2026-12-28 15:30</PERFORMANCE_DATETIME>
@@ -10706,33 +10605,6 @@
       </LOCATION>
       <PERFORMANCES>
         <PERFORMANCE>
-          <REF_NO>71238</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 11:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Wild Asia: Life at Extremes (2-31 December)</TITLE_EG>
-          <TITLE_TC>極境亞洲之生命奇跡 (12月2-31日)</TITLE_TC>
-          <REMARK_EG>WILD ASIA: LIFE AT EXTREMES</REMARK_EG>
-          <REMARK_TC>極境亞洲之生命奇跡</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15993&amp;performanceId=71238</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>71246</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 15:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Wild Asia: Life at Extremes (2-31 December)</TITLE_EG>
-          <TITLE_TC>極境亞洲之生命奇跡 (12月2-31日)</TITLE_TC>
-          <REMARK_EG>WILD ASIA: LIFE AT EXTREMES</REMARK_EG>
-          <REMARK_TC>極境亞洲之生命奇跡</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15993&amp;performanceId=71246</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>71254</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 20:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Wild Asia: Life at Extremes (2-31 December)</TITLE_EG>
-          <TITLE_TC>極境亞洲之生命奇跡 (12月2-31日)</TITLE_TC>
-          <REMARK_EG>WILD ASIA: LIFE AT EXTREMES</REMARK_EG>
-          <REMARK_TC>極境亞洲之生命奇跡</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15993&amp;performanceId=71254</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
           <REF_NO>71270</REF_NO>
           <PERFORMANCE_DATETIME>2026-12-28 17:00</PERFORMANCE_DATETIME>
           <TITLE_EG>Wild Asia: Life at Extremes (2-31 December)</TITLE_EG>
@@ -10779,24 +10651,6 @@
         <REGION_TC>九龍</REGION_TC>
       </LOCATION>
       <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>71280</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 12:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Explore 3D (2-31 December)</TITLE_EG>
-          <TITLE_TC>尋星探宇 3D (12月2-31日)</TITLE_TC>
-          <REMARK_EG>EXPLORE 3D</REMARK_EG>
-          <REMARK_TC>尋星探宇 3D</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15994&amp;performanceId=71280</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>71288</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-27 17:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Explore 3D (2-31 December)</TITLE_EG>
-          <TITLE_TC>尋星探宇 3D (12月2-31日)</TITLE_TC>
-          <REMARK_EG>EXPLORE 3D</REMARK_EG>
-          <REMARK_TC>尋星探宇 3D</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15994&amp;performanceId=71288</REFERENCE_LINK>
-        </PERFORMANCE>
         <PERFORMANCE>
           <REF_NO>71312</REF_NO>
           <PERFORMANCE_DATETIME>2026-12-28 14:00</PERFORMANCE_DATETIME>
@@ -13128,6 +12982,62 @@
       </PERFORMANCES>
     </EVENT>
     <EVENT>
+      <ST_DATE>20270121</ST_DATE>
+      <ED_DATE>20270123</ED_DATE>
+      <EVENT_CODE>HR27STDC</EVENT_CODE>
+      <EVENT_EG>Sha Tin Drama Contest 2026/2027</EVENT_EG>
+      <EVENT_TC>沙田戲劇滙演2026/2027</EVENT_TC>
+      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/16051</REFERENCE_LINK>
+      <CATEGORY>
+        <MAIN_CAT>
+          <EG>Theatre</EG>
+          <TC>戲劇</TC>
+        </MAIN_CAT>
+        <SUB_CAT>
+          <EG>Cantonese Drama</EG>
+          <TC>粵語話劇</TC>
+        </SUB_CAT>
+      </CATEGORY>
+      <LOCATION>
+        <VENUE_CODE>STTH</VENUE_CODE>
+        <VENUE_EG>SHA TIN TOWN HALL</VENUE_EG>
+        <VENUE_TC>沙田大會堂</VENUE_TC>
+        <CITY_EG>Hong Kong, China</CITY_EG>
+        <CITY_TC>中國香港</CITY_TC>
+        <REGION_EG>New Territories</REGION_EG>
+        <REGION_TC>新界</REGION_TC>
+      </LOCATION>
+      <PERFORMANCES>
+        <PERFORMANCE>
+          <REF_NO>71462</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-21 19:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>Sha Tin Drama Contest 2026/2027</TITLE_EG>
+          <TITLE_TC>沙田戲劇滙演2026/2027</TITLE_TC>
+          <REMARK_EG>SHA TIN DRAMA CONTEST 2026/2027</REMARK_EG>
+          <REMARK_TC>沙田戲劇滙演2026/2027</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16051&amp;performanceId=71462</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71463</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-22 19:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>Sha Tin Drama Contest 2026/2027</TITLE_EG>
+          <TITLE_TC>沙田戲劇滙演2026/2027</TITLE_TC>
+          <REMARK_EG>SHA TIN DRAMA CONTEST 2026/2027</REMARK_EG>
+          <REMARK_TC>沙田戲劇滙演2026/2027</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16051&amp;performanceId=71463</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71464</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-23 19:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>Sha Tin Drama Contest 2026/2027</TITLE_EG>
+          <TITLE_TC>沙田戲劇滙演2026/2027</TITLE_TC>
+          <REMARK_EG>SHA TIN DRAMA CONTEST 2026/2027</REMARK_EG>
+          <REMARK_TC>沙田戲劇滙演2026/2027</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16051&amp;performanceId=71464</REFERENCE_LINK>
+        </PERFORMANCE>
+      </PERFORMANCES>
+    </EVENT>
+    <EVENT>
       <ST_DATE>20270211</ST_DATE>
       <ED_DATE>20270213</ED_DATE>
       <EVENT_CODE>HR27TRUMP</EVENT_CODE>
@@ -13321,6 +13231,82 @@
           <REMARK_EG>ODE TO THE RED CLIFF</REMARK_EG>
           <REMARK_TC>大赤壁賦</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16055&amp;performanceId=71475</REFERENCE_LINK>
+        </PERFORMANCE>
+      </PERFORMANCES>
+    </EVENT>
+    <EVENT>
+      <ST_DATE>20270130</ST_DATE>
+      <ED_DATE>20270130</ED_DATE>
+      <EVENT_CODE>HU27CHIN</EVENT_CODE>
+      <EVENT_EG>The 4th Section</EVENT_EG>
+      <EVENT_TC>肆 ‧ 言音樂會</EVENT_TC>
+      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/16059</REFERENCE_LINK>
+      <CATEGORY>
+        <MAIN_CAT>
+          <EG>Pop Concerts</EG>
+          <TC>流行音樂會</TC>
+        </MAIN_CAT>
+        <SUB_CAT>
+          <EG>Pop Concerts</EG>
+          <TC>流行音樂會</TC>
+        </SUB_CAT>
+      </CATEGORY>
+      <LOCATION>
+        <VENUE_CODE>EKCC</VENUE_CODE>
+        <VENUE_EG>EAST KOWLOON CULTURAL CENTRE</VENUE_EG>
+        <VENUE_TC>東九文化中心</VENUE_TC>
+        <CITY_EG>Hong Kong, China</CITY_EG>
+        <CITY_TC>中國香港</CITY_TC>
+        <REGION_EG>Kowloon</REGION_EG>
+        <REGION_TC>九龍</REGION_TC>
+      </LOCATION>
+      <PERFORMANCES>
+        <PERFORMANCE>
+          <REF_NO>71482</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-30 20:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>The 4th Section</TITLE_EG>
+          <TITLE_TC>肆 ‧ 言音樂會</TITLE_TC>
+          <REMARK_EG>THE 4TH SECTION</REMARK_EG>
+          <REMARK_TC>肆 ‧ 言音樂會</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16059&amp;performanceId=71482</REFERENCE_LINK>
+        </PERFORMANCE>
+      </PERFORMANCES>
+    </EVENT>
+    <EVENT>
+      <ST_DATE>20270130</ST_DATE>
+      <ED_DATE>20270130</ED_DATE>
+      <EVENT_CODE>LC27YCOAC</EVENT_CODE>
+      <EVENT_EG>Hong Kong Youth Chinese Orchestra Annual Concert 2027 - &quot;Timeless Chinese Music Treasure&quot;</EVENT_EG>
+      <EVENT_TC>香港青年中樂團周年音樂會2027「中樂珍選」</EVENT_TC>
+      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/16061</REFERENCE_LINK>
+      <CATEGORY>
+        <MAIN_CAT>
+          <EG>Music</EG>
+          <TC>音樂</TC>
+        </MAIN_CAT>
+        <SUB_CAT>
+          <EG>Chinese Orchestral Music</EG>
+          <TC>中樂團音樂</TC>
+        </SUB_CAT>
+      </CATEGORY>
+      <LOCATION>
+        <VENUE_CODE>STTH</VENUE_CODE>
+        <VENUE_EG>SHA TIN TOWN HALL</VENUE_EG>
+        <VENUE_TC>沙田大會堂</VENUE_TC>
+        <CITY_EG>Hong Kong, China</CITY_EG>
+        <CITY_TC>中國香港</CITY_TC>
+        <REGION_EG>New Territories</REGION_EG>
+        <REGION_TC>新界</REGION_TC>
+      </LOCATION>
+      <PERFORMANCES>
+        <PERFORMANCE>
+          <REF_NO>71522</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-30 19:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>Hong Kong Youth Chinese Orchestra Annual Concert 2027 - &quot;Timeless Chinese Music Treasure&quot;</TITLE_EG>
+          <TITLE_TC>香港青年中樂團周年音樂會2027「中樂珍選」</TITLE_TC>
+          <REMARK_EG></REMARK_EG>
+          <REMARK_TC></REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16061&amp;performanceId=71522</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
@@ -13552,6 +13538,15 @@
           <REMARK_TC>香港科學館常設展覽</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16079&amp;performanceId=71557</REFERENCE_LINK>
         </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71558</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-03 10:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>Hong Kong Science Museum Permanent Exhibitions: Admission Tickets of January</TITLE_EG>
+          <TITLE_TC>香港科學館常設展覽：一月份展覽入場券</TITLE_TC>
+          <REMARK_EG>HONG KONG SCIENCE MUSEUM PERMANENT EXHIBITIONS</REMARK_EG>
+          <REMARK_TC>香港科學館常設展覽</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16079&amp;performanceId=71558</REFERENCE_LINK>
+        </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
     <EVENT>
@@ -13646,6 +13641,15 @@
           <REMARK_TC>太空館展覽廳</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16082&amp;performanceId=71591</REFERENCE_LINK>
         </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71592</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-03 10:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>Hong Kong Space Museum Exhibition Halls: Admission Tickets of January</TITLE_EG>
+          <TITLE_TC>香港太空館展覽廳：一月份展覽入場券</TITLE_TC>
+          <REMARK_EG>SPACE MUSEUM EXHIBITION HALLS</REMARK_EG>
+          <REMARK_TC>太空館展覽廳</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16082&amp;performanceId=71592</REFERENCE_LINK>
+        </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
     <EVENT>
@@ -13692,6 +13696,15 @@
           <REMARK_EG>HONG KONG SCIENCE MUSEUM SPECIAL &amp; PERMANENT EXHIBITIONS</REMARK_EG>
           <REMARK_TC>香港科學館專題展覽及常設展覽</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16083&amp;performanceId=71603</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71604</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-03 10:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>Hong Kong Science Museum Special Exhibition &quot;Meet the Ocean&quot; &amp; Permanent Exhibitions (January)</TITLE_EG>
+          <TITLE_TC>香港科學館專題展覽「遇見海洋」及常設展覽（一月）</TITLE_TC>
+          <REMARK_EG>HONG KONG SCIENCE MUSEUM SPECIAL &amp; PERMANENT EXHIBITIONS</REMARK_EG>
+          <REMARK_TC>香港科學館專題展覽及常設展覽</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16083&amp;performanceId=71604</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
@@ -13750,6 +13763,15 @@
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16087&amp;performanceId=71681</REFERENCE_LINK>
         </PERFORMANCE>
         <PERFORMANCE>
+          <REF_NO>71682</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-03 18:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>Shenzhou 13 - Space Travel (1-31 January)</TITLE_EG>
+          <TITLE_TC>窗外是藍星之太空旅行 (1月1-31日)</TITLE_TC>
+          <REMARK_EG>SHENZHOU 13 - SPACE TRAVEL</REMARK_EG>
+          <REMARK_TC>窗外是藍星之太空旅行</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16087&amp;performanceId=71682</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
           <REF_NO>71691</REF_NO>
           <PERFORMANCE_DATETIME>2027-01-02 14:00</PERFORMANCE_DATETIME>
           <TITLE_EG>Shenzhou 13 - Space Travel (1-31 January)</TITLE_EG>
@@ -13757,6 +13779,15 @@
           <REMARK_EG>SHENZHOU 13 - SPACE TRAVEL</REMARK_EG>
           <REMARK_TC>窗外是藍星之太空旅行</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16087&amp;performanceId=71691</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71692</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-03 14:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>Shenzhou 13 - Space Travel (1-31 January)</TITLE_EG>
+          <TITLE_TC>窗外是藍星之太空旅行 (1月1-31日)</TITLE_TC>
+          <REMARK_EG>SHENZHOU 13 - SPACE TRAVEL</REMARK_EG>
+          <REMARK_TC>窗外是藍星之太空旅行</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16087&amp;performanceId=71692</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
@@ -13824,6 +13855,15 @@
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16088&amp;performanceId=71720</REFERENCE_LINK>
         </PERFORMANCE>
         <PERFORMANCE>
+          <REF_NO>71721</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-03 15:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>Wild Asia: Life at Extremes (1-31 January)</TITLE_EG>
+          <TITLE_TC>極境亞洲之生命奇跡 (1月1-31日)</TITLE_TC>
+          <REMARK_EG>WILD ASIA: LIFE AT EXTREMES</REMARK_EG>
+          <REMARK_TC>極境亞洲之生命奇跡</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16088&amp;performanceId=71721</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
           <REF_NO>71730</REF_NO>
           <PERFORMANCE_DATETIME>2027-01-02 11:00</PERFORMANCE_DATETIME>
           <TITLE_EG>Wild Asia: Life at Extremes (1-31 January)</TITLE_EG>
@@ -13833,6 +13873,15 @@
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16088&amp;performanceId=71730</REFERENCE_LINK>
         </PERFORMANCE>
         <PERFORMANCE>
+          <REF_NO>71731</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-03 11:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>Wild Asia: Life at Extremes (1-31 January)</TITLE_EG>
+          <TITLE_TC>極境亞洲之生命奇跡 (1月1-31日)</TITLE_TC>
+          <REMARK_EG>WILD ASIA: LIFE AT EXTREMES</REMARK_EG>
+          <REMARK_TC>極境亞洲之生命奇跡</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16088&amp;performanceId=71731</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
           <REF_NO>71738</REF_NO>
           <PERFORMANCE_DATETIME>2027-01-02 20:00</PERFORMANCE_DATETIME>
           <TITLE_EG>Wild Asia: Life at Extremes (1-31 January)</TITLE_EG>
@@ -13840,6 +13889,15 @@
           <REMARK_EG>WILD ASIA: LIFE AT EXTREMES</REMARK_EG>
           <REMARK_TC>極境亞洲之生命奇跡</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16088&amp;performanceId=71738</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71740</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-03 20:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>Wild Asia: Life at Extremes (1-31 January)</TITLE_EG>
+          <TITLE_TC>極境亞洲之生命奇跡 (1月1-31日)</TITLE_TC>
+          <REMARK_EG>WILD ASIA: LIFE AT EXTREMES</REMARK_EG>
+          <REMARK_TC>極境亞洲之生命奇跡</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16088&amp;performanceId=71740</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
@@ -13898,6 +13956,15 @@
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16089&amp;performanceId=71784</REFERENCE_LINK>
         </PERFORMANCE>
         <PERFORMANCE>
+          <REF_NO>71785</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-03 17:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>Explore 3D (1-31 January)</TITLE_EG>
+          <TITLE_TC>尋星探宇 3D (1月1-31日)</TITLE_TC>
+          <REMARK_EG>EXPLORE 3D</REMARK_EG>
+          <REMARK_TC>尋星探宇 3D</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16089&amp;performanceId=71785</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
           <REF_NO>71794</REF_NO>
           <PERFORMANCE_DATETIME>2027-01-02 12:30</PERFORMANCE_DATETIME>
           <TITLE_EG>Explore 3D (1-31 January)</TITLE_EG>
@@ -13905,6 +13972,91 @@
           <REMARK_EG>EXPLORE 3D</REMARK_EG>
           <REMARK_TC>尋星探宇 3D</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16089&amp;performanceId=71794</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71795</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-03 12:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>Explore 3D (1-31 January)</TITLE_EG>
+          <TITLE_TC>尋星探宇 3D (1月1-31日)</TITLE_TC>
+          <REMARK_EG>EXPLORE 3D</REMARK_EG>
+          <REMARK_TC>尋星探宇 3D</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16089&amp;performanceId=71795</REFERENCE_LINK>
+        </PERFORMANCE>
+      </PERFORMANCES>
+    </EVENT>
+    <EVENT>
+      <ST_DATE>20270117</ST_DATE>
+      <ED_DATE>20270117</ED_DATE>
+      <EVENT_CODE>HU27COE</EVENT_CODE>
+      <EVENT_EG>Cantonese Opera Excerpts</EVENT_EG>
+      <EVENT_TC>粵藝承傳三十載</EVENT_TC>
+      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/16090</REFERENCE_LINK>
+      <CATEGORY>
+        <MAIN_CAT>
+          <EG>Chinese Opera</EG>
+          <TC>中國戲曲</TC>
+        </MAIN_CAT>
+        <SUB_CAT>
+          <EG>Other Chinese Opera / Operatic Songs</EG>
+          <TC>其他中國戲曲</TC>
+        </SUB_CAT>
+      </CATEGORY>
+      <LOCATION>
+        <VENUE_CODE>KST</VENUE_CODE>
+        <VENUE_EG>KO SHAN THEATRE</VENUE_EG>
+        <VENUE_TC>高山劇場</VENUE_TC>
+        <CITY_EG>Hong Kong, China</CITY_EG>
+        <CITY_TC>中國香港</CITY_TC>
+        <REGION_EG>Kowloon</REGION_EG>
+        <REGION_TC>九龍</REGION_TC>
+      </LOCATION>
+      <PERFORMANCES>
+        <PERFORMANCE>
+          <REF_NO>71804</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-17 14:15</PERFORMANCE_DATETIME>
+          <TITLE_EG>Cantonese Opera Excerpts</TITLE_EG>
+          <TITLE_TC>粵藝承傳三十載</TITLE_TC>
+          <REMARK_EG>CANTONESE OPERA EXCERPTS</REMARK_EG>
+          <REMARK_TC>粵藝承傳三十載</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16090&amp;performanceId=71804</REFERENCE_LINK>
+        </PERFORMANCE>
+      </PERFORMANCES>
+    </EVENT>
+    <EVENT>
+      <ST_DATE>20270210</ST_DATE>
+      <ED_DATE>20270210</ED_DATE>
+      <EVENT_CODE>HU27COS</EVENT_CODE>
+      <EVENT_EG>Cantonese Opera Sharing</EVENT_EG>
+      <EVENT_TC>眾樂樂粵劇折子戲分享</EVENT_TC>
+      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/16092</REFERENCE_LINK>
+      <CATEGORY>
+        <MAIN_CAT>
+          <EG>Chinese Opera</EG>
+          <TC>中國戲曲</TC>
+        </MAIN_CAT>
+        <SUB_CAT>
+          <EG>Other Chinese Opera / Operatic Songs</EG>
+          <TC>其他中國戲曲</TC>
+        </SUB_CAT>
+      </CATEGORY>
+      <LOCATION>
+        <VENUE_CODE>KST</VENUE_CODE>
+        <VENUE_EG>KO SHAN THEATRE</VENUE_EG>
+        <VENUE_TC>高山劇場</VENUE_TC>
+        <CITY_EG>Hong Kong, China</CITY_EG>
+        <CITY_TC>中國香港</CITY_TC>
+        <REGION_EG>Kowloon</REGION_EG>
+        <REGION_TC>九龍</REGION_TC>
+      </LOCATION>
+      <PERFORMANCES>
+        <PERFORMANCE>
+          <REF_NO>71806</REF_NO>
+          <PERFORMANCE_DATETIME>2027-02-10 19:15</PERFORMANCE_DATETIME>
+          <TITLE_EG>Cantonese Opera Sharing</TITLE_EG>
+          <TITLE_TC>眾樂樂粵劇折子戲分享</TITLE_TC>
+          <REMARK_EG>CANTONESE OPERA SHARING</REMARK_EG>
+          <REMARK_TC>眾樂樂粵劇折子戲分享</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16092&amp;performanceId=71806</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>

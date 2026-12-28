@@ -480,6 +480,12 @@
     <latitude><![CDATA[22.391810]]></latitude>
     <longitude><![CDATA[113.976771]]></longitude>
   </venue>
+  <venue id="76810831">
+    <venuec><![CDATA[屯門大會堂 (演講室(1))]]></venuec>
+    <venuee><![CDATA[Tuen Mun Town Hall (Lecture Room (1))]]></venuee>
+    <latitude><![CDATA[22.391810]]></latitude>
+    <longitude><![CDATA[113.976771]]></longitude>
+  </venue>
   <venue id="77">
     <venuec><![CDATA[北角公共圖書館]]></venuec>
     <venuee><![CDATA[North Point Public Library]]></venuee>
