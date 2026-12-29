@@ -631,6 +631,12 @@
     <latitude />
     <longitude />
   </venue>
+  <venue id="8344">
+    <venuec><![CDATA[沙田區內場地]]></venuec>
+    <venuee><![CDATA[Venues in Sha Tin district]]></venuee>
+    <latitude />
+    <longitude />
+  </venue>
   <venue id="8346">
     <venuec><![CDATA[荃灣區內場地]]></venuec>
     <venuee><![CDATA[Venues in Tsuen Wan district]]></venuee>
