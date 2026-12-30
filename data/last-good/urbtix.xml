@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <BATCH>
-  <SEND_DATE>20261230</SEND_DATE>
+  <SEND_DATE>20261231</SEND_DATE>
   <SYSTEM>URBTIX</SYSTEM>
   <TOTAL>218</TOTAL>
   <EVENTS>
@@ -180,53 +180,6 @@
           <REMARK_EG>SWIRE FAMILY SERIES: PIANO VS ORCHESTRA WITH HYUNG-KI JOO</REMARK_EG>
           <REMARK_TC>朱亨基的鋼琴・管弦樂團對戰</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=14939&amp;performanceId=67522</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
-      <ST_DATE>20261229</ST_DATE>
-      <ED_DATE>20261230</ED_DATE>
-      <EVENT_CODE>HK26PA27</EVENT_CODE>
-      <EVENT_EG>HK Phil: China Life (Overseas) Proudly Sponsors: New Year Celebration: Amour &amp; Adieu</EVENT_EG>
-      <EVENT_TC>香港管弦樂團：中國人壽（海外）榮譽呈獻：新年音樂會：愛與再會</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15028</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Music</EG>
-          <TC>音樂</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Western Orchestral Music</EG>
-          <TC>西樂團音樂</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>HKCC</VENUE_CODE>
-        <VENUE_EG>HONG KONG CULTURAL CENTRE</VENUE_EG>
-        <VENUE_TC>香港文化中心</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>Kowloon</REGION_EG>
-        <REGION_TC>九龍</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>67400</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-29 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>HK Phil: China Life (Overseas) Proudly Sponsors: New Year Celebration: Amour &amp; Adieu</TITLE_EG>
-          <TITLE_TC>香港管弦樂團：中國人壽（海外）榮譽呈獻：新年音樂會：愛與再會</TITLE_TC>
-          <REMARK_EG>NEW YEAR CELEBRATION: AMOUR &amp; ADIEU</REMARK_EG>
-          <REMARK_TC>新年音樂會：愛與再會</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15028&amp;performanceId=67400</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>67505</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-30 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>HK Phil: China Life (Overseas) Proudly Sponsors: New Year Celebration: Amour &amp; Adieu</TITLE_EG>
-          <TITLE_TC>香港管弦樂團：中國人壽（海外）榮譽呈獻：新年音樂會：愛與再會</TITLE_TC>
-          <REMARK_EG>NEW YEAR CELEBRATION: AMOUR &amp; ADIEU</REMARK_EG>
-          <REMARK_TC>新年音樂會：愛與再會</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15028&amp;performanceId=67505</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
@@ -4436,44 +4389,6 @@
       </PERFORMANCES>
     </EVENT>
     <EVENT>
-      <ST_DATE>20261230</ST_DATE>
-      <ED_DATE>20261230</ED_DATE>
-      <EVENT_CODE>HR26BCWL</EVENT_CODE>
-      <EVENT_EG>Cantonese Opera</EVENT_EG>
-      <EVENT_TC>新編粵劇〈慈航普渡觀世音〉</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15819</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Chinese Opera</EG>
-          <TC>中國戲曲</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Cantonese Opera</EG>
-          <TC>粵劇</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>STTH</VENUE_CODE>
-        <VENUE_EG>SHA TIN TOWN HALL</VENUE_EG>
-        <VENUE_TC>沙田大會堂</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>New Territories</REGION_EG>
-        <REGION_TC>新界</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>70334</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-30 19:30</PERFORMANCE_DATETIME>
-          <TITLE_EG>Cantonese Opera</TITLE_EG>
-          <TITLE_TC>新編粵劇〈慈航普渡觀世音〉</TITLE_TC>
-          <REMARK_EG></REMARK_EG>
-          <REMARK_TC>新編粵劇〈慈航普渡觀世音〉</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15819&amp;performanceId=70334</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
       <ST_DATE>20270113</ST_DATE>
       <ED_DATE>20270113</ED_DATE>
       <EVENT_CODE>HK27PA23</EVENT_CODE>
@@ -5108,64 +5023,26 @@
       </PERFORMANCES>
     </EVENT>
     <EVENT>
-      <ST_DATE>20261230</ST_DATE>
-      <ED_DATE>20261230</ED_DATE>
-      <EVENT_CODE>HU26HON</EVENT_CODE>
-      <EVENT_EG>Chinese Opera by Cantonese Art Study Association</EVENT_EG>
-      <EVENT_TC>漢服粵韻紫釵記</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15874</REFERENCE_LINK>
+      <ST_DATE>20270228</ST_DATE>
+      <ED_DATE>20270228</ED_DATE>
+      <EVENT_CODE>HU27TKSC</EVENT_CODE>
+      <EVENT_EG>Traces on the Keys: 2027 Spring Concert</EVENT_EG>
+      <EVENT_TC>黑白觸跡：2027春季音樂會</EVENT_TC>
+      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15876</REFERENCE_LINK>
       <CATEGORY>
         <MAIN_CAT>
-          <EG>Chinese Opera</EG>
-          <TC>中國戲曲</TC>
+          <EG>Music</EG>
+          <TC>音樂</TC>
         </MAIN_CAT>
         <SUB_CAT>
-          <EG>Cantonese Opera</EG>
-          <TC>粵劇</TC>
+          <EG>Western Instrumental Music</EG>
+          <TC>西方器樂</TC>
         </SUB_CAT>
       </CATEGORY>
       <LOCATION>
-        <VENUE_CODE>SWHCC</VENUE_CODE>
-        <VENUE_EG>SAI WAN HO CIVIC CENTRE</VENUE_EG>
-        <VENUE_TC>西灣河文娛中心</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>Hong Kong Island</REGION_EG>
-        <REGION_TC>香港</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>70651</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-30 19:15</PERFORMANCE_DATETIME>
-          <TITLE_EG>Chinese Opera by Cantonese Art Study Association</TITLE_EG>
-          <TITLE_TC>漢服粵韻紫釵記</TITLE_TC>
-          <REMARK_EG></REMARK_EG>
-          <REMARK_TC>漢服粵韻紫釵記</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15874&amp;performanceId=70651</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
-      <ST_DATE>20261201</ST_DATE>
-      <ED_DATE>20261229</ED_DATE>
-      <EVENT_CODE>LC26SCME12</EVENT_CODE>
-      <EVENT_EG>Hong Kong Science Museum Permanent Exhibitions: Admission Tickets of December</EVENT_EG>
-      <EVENT_TC>香港科學館常設展覽：十二月份展覽入場券</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15878</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Exhibition</EG>
-          <TC>展覽</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Exhibition</EG>
-          <TC>展覽</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>HKSM</VENUE_CODE>
-        <VENUE_EG>HONG KONG SCIENCE MUSEUM</VENUE_EG>
-        <VENUE_TC>香港科學館</VENUE_TC>
+        <VENUE_CODE>HKSPM</VENUE_CODE>
+        <VENUE_EG>HONG KONG SPACE MUSEUM</VENUE_EG>
+        <VENUE_TC>香港太空館</VENUE_TC>
         <CITY_EG>Hong Kong, China</CITY_EG>
         <CITY_TC>中國香港</CITY_TC>
         <REGION_EG>Kowloon</REGION_EG>
@@ -5173,13 +5050,13 @@
       </LOCATION>
       <PERFORMANCES>
         <PERFORMANCE>
-          <REF_NO>70654</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-29 10:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Science Museum Permanent Exhibitions: Admission Tickets of December</TITLE_EG>
-          <TITLE_TC>香港科學館常設展覽：十二月份展覽入場券</TITLE_TC>
-          <REMARK_EG>HONG KONG SCIENCE MUSEUM PERMANENT EXHIBITIONS</REMARK_EG>
-          <REMARK_TC>香港科學館常設展覽</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15878&amp;performanceId=70654</REFERENCE_LINK>
+          <REF_NO>70652</REF_NO>
+          <PERFORMANCE_DATETIME>2027-02-28 17:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>Traces on the Keys: 2027 Spring Concert</TITLE_EG>
+          <TITLE_TC>黑白觸跡：2027春季音樂會</TITLE_TC>
+          <REMARK_EG>TRACES ON THE KEYS: 2027 SPRING CONCERT</REMARK_EG>
+          <REMARK_TC>黑白觸跡：2027春季音樂會</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15876&amp;performanceId=70652</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
@@ -6896,15 +6773,6 @@
           <REMARK_EG>HONG KONG SCIENCE MUSEUM SPECIAL EXHIBITION</REMARK_EG>
           <REMARK_TC>香港科學館專題展覽</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15927&amp;performanceId=70781</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70788</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-29 10:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>Hong Kong Science Museum Special Exhibition &quot;Meet the Ocean&quot; &amp; Permanent Exhibitions (December)</TITLE_EG>
-          <TITLE_TC>香港科學館專題展覽「遇見海洋」及常設展覽（十二月）</TITLE_TC>
-          <REMARK_EG>HONG KONG SCIENCE MUSEUM SPECIAL &amp; PERMANENT EXHIBITIONS</REMARK_EG>
-          <REMARK_TC>香港科學館專題展覽及常設展覽</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15927&amp;performanceId=70788</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
@@ -9607,44 +9475,6 @@
       </PERFORMANCES>
     </EVENT>
     <EVENT>
-      <ST_DATE>20261230</ST_DATE>
-      <ED_DATE>20261230</ED_DATE>
-      <EVENT_CODE>HU26ANCM1</EVENT_CODE>
-      <EVENT_EG>Pop Concert by Art and Culture Motivation</EVENT_EG>
-      <EVENT_TC>獅子山下金曲情演唱會</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15972</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Pop Concerts</EG>
-          <TC>流行音樂會</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Pop Concerts</EG>
-          <TC>流行音樂會</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>SWCC</VENUE_CODE>
-        <VENUE_EG>SHEUNG WAN CIVIC CENTRE</VENUE_EG>
-        <VENUE_TC>上環文娛中心</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>Hong Kong Island</REGION_EG>
-        <REGION_TC>香港</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>70897</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-30 19:45</PERFORMANCE_DATETIME>
-          <TITLE_EG>Pop Concert by Art and Culture Motivation</TITLE_EG>
-          <TITLE_TC>獅子山下金曲情演唱會</TITLE_TC>
-          <REMARK_EG></REMARK_EG>
-          <REMARK_TC>獅子山下金曲情演唱會</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15972&amp;performanceId=70897</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
       <ST_DATE>20270129</ST_DATE>
       <ED_DATE>20270131</ED_DATE>
       <EVENT_CODE>HR27LCPH</EVENT_CODE>
@@ -9864,53 +9694,6 @@
           <REMARK_EG>18dART – “HOME IS WHERE THE TREE IS”</REMARK_EG>
           <REMARK_TC>十八有藝－原創音樂劇《家庭．保育．大作戰》</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15977&amp;performanceId=70910</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
-      <ST_DATE>20261230</ST_DATE>
-      <ED_DATE>20261230</ED_DATE>
-      <EVENT_CODE>HR26DYNAM</EVENT_CODE>
-      <EVENT_EG>2026 Dynamic Children Musical - A Winter Tale: The Wishing Tree is Gone ?</EVENT_EG>
-      <EVENT_TC>2026 Dynamic兒童歌舞劇 - 冬天故事：是誰偷走了許願大樹？</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/15978</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Theatre</EG>
-          <TC>戲劇</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Musical</EG>
-          <TC>音樂劇</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>TPCC</VENUE_CODE>
-        <VENUE_EG>TAI PO CIVIC CENTRE</VENUE_EG>
-        <VENUE_TC>大埔文娛中心</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>New Territories</REGION_EG>
-        <REGION_TC>新界</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>70915</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-30 15:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>2026 Dynamic Children Musical - A Winter Tale: The Wishing Tree is Gone ?</TITLE_EG>
-          <TITLE_TC>2026 Dynamic兒童歌舞劇 - 冬天故事：是誰偷走了許願大樹？</TITLE_TC>
-          <REMARK_EG>A WINTER TALE: THE WISHING TREE IS GONE ?</REMARK_EG>
-          <REMARK_TC>兒童歌舞劇 - 冬天故事：是誰偷走了許願大樹？</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15978&amp;performanceId=70915</REFERENCE_LINK>
-        </PERFORMANCE>
-        <PERFORMANCE>
-          <REF_NO>70916</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-30 20:00</PERFORMANCE_DATETIME>
-          <TITLE_EG>2026 Dynamic Children Musical - A Winter Tale: The Wishing Tree is Gone ?</TITLE_EG>
-          <TITLE_TC>2026 Dynamic兒童歌舞劇 - 冬天故事：是誰偷走了許願大樹？</TITLE_TC>
-          <REMARK_EG>A WINTER TALE: THE WISHING TREE IS GONE ?</REMARK_EG>
-          <REMARK_TC>兒童歌舞劇 - 冬天故事：是誰偷走了許願大樹？</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=15978&amp;performanceId=70916</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
@@ -12284,44 +12067,6 @@
       </PERFORMANCES>
     </EVENT>
     <EVENT>
-      <ST_DATE>20261230</ST_DATE>
-      <ED_DATE>20261230</ED_DATE>
-      <EVENT_CODE>HU26SUMI</EVENT_CODE>
-      <EVENT_EG>Cantonese Opera Excerpts by Super Ming Song Opera Assoication</EVENT_EG>
-      <EVENT_TC>志德如瑜景敏明輝</EVENT_TC>
-      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/16033</REFERENCE_LINK>
-      <CATEGORY>
-        <MAIN_CAT>
-          <EG>Chinese Opera</EG>
-          <TC>中國戲曲</TC>
-        </MAIN_CAT>
-        <SUB_CAT>
-          <EG>Cantonese Opera</EG>
-          <TC>粵劇</TC>
-        </SUB_CAT>
-      </CATEGORY>
-      <LOCATION>
-        <VENUE_CODE>KST</VENUE_CODE>
-        <VENUE_EG>KO SHAN THEATRE</VENUE_EG>
-        <VENUE_TC>高山劇場</VENUE_TC>
-        <CITY_EG>Hong Kong, China</CITY_EG>
-        <CITY_TC>中國香港</CITY_TC>
-        <REGION_EG>Kowloon</REGION_EG>
-        <REGION_TC>九龍</REGION_TC>
-      </LOCATION>
-      <PERFORMANCES>
-        <PERFORMANCE>
-          <REF_NO>71479</REF_NO>
-          <PERFORMANCE_DATETIME>2026-12-30 19:15</PERFORMANCE_DATETIME>
-          <TITLE_EG>Cantonese Opera Excerpts</TITLE_EG>
-          <TITLE_TC>志德如瑜景敏明輝</TITLE_TC>
-          <REMARK_EG></REMARK_EG>
-          <REMARK_TC>志德如瑜景敏明輝</REMARK_TC>
-          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16033&amp;performanceId=71479</REFERENCE_LINK>
-        </PERFORMANCE>
-      </PERFORMANCES>
-    </EVENT>
-    <EVENT>
       <ST_DATE>20270116</ST_DATE>
       <ED_DATE>20270116</ED_DATE>
       <EVENT_CODE>HU27SMOT</EVENT_CODE>
@@ -12799,6 +12544,82 @@
       </PERFORMANCES>
     </EVENT>
     <EVENT>
+      <ST_DATE>20270221</ST_DATE>
+      <ED_DATE>20270221</ED_DATE>
+      <EVENT_CODE>HU27AA2</EVENT_CODE>
+      <EVENT_EG>Guzheng&apos;s Affinity</EVENT_EG>
+      <EVENT_TC>箏情 — 古箏音樂會</EVENT_TC>
+      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/16046</REFERENCE_LINK>
+      <CATEGORY>
+        <MAIN_CAT>
+          <EG>Music</EG>
+          <TC>音樂</TC>
+        </MAIN_CAT>
+        <SUB_CAT>
+          <EG>Chinese Instrumental Music</EG>
+          <TC>中樂器樂</TC>
+        </SUB_CAT>
+      </CATEGORY>
+      <LOCATION>
+        <VENUE_CODE>HKCH</VENUE_CODE>
+        <VENUE_EG>HONG KONG CITY HALL</VENUE_EG>
+        <VENUE_TC>香港大會堂</VENUE_TC>
+        <CITY_EG>Hong Kong, China</CITY_EG>
+        <CITY_TC>中國香港</CITY_TC>
+        <REGION_EG>Hong Kong Island</REGION_EG>
+        <REGION_TC>香港</REGION_TC>
+      </LOCATION>
+      <PERFORMANCES>
+        <PERFORMANCE>
+          <REF_NO>71456</REF_NO>
+          <PERFORMANCE_DATETIME>2027-02-21 19:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>Guzheng&apos;s Affinity</TITLE_EG>
+          <TITLE_TC>箏情 — 古箏音樂會</TITLE_TC>
+          <REMARK_EG>GUZHENG&apos;S AFFINITY</REMARK_EG>
+          <REMARK_TC>箏情 — 古箏音樂會</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16046&amp;performanceId=71456</REFERENCE_LINK>
+        </PERFORMANCE>
+      </PERFORMANCES>
+    </EVENT>
+    <EVENT>
+      <ST_DATE>20270202</ST_DATE>
+      <ED_DATE>20270202</ED_DATE>
+      <EVENT_CODE>HU27IACM</EVENT_CODE>
+      <EVENT_EG>JUVENILE Chamber Music Showcase</EVENT_EG>
+      <EVENT_TC>年少大師室樂集</EVENT_TC>
+      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/16048</REFERENCE_LINK>
+      <CATEGORY>
+        <MAIN_CAT>
+          <EG>Music</EG>
+          <TC>音樂</TC>
+        </MAIN_CAT>
+        <SUB_CAT>
+          <EG>Chamber Music</EG>
+          <TC>室樂</TC>
+        </SUB_CAT>
+      </CATEGORY>
+      <LOCATION>
+        <VENUE_CODE>HKCH</VENUE_CODE>
+        <VENUE_EG>HONG KONG CITY HALL</VENUE_EG>
+        <VENUE_TC>香港大會堂</VENUE_TC>
+        <CITY_EG>Hong Kong, China</CITY_EG>
+        <CITY_TC>中國香港</CITY_TC>
+        <REGION_EG>Hong Kong Island</REGION_EG>
+        <REGION_TC>香港</REGION_TC>
+      </LOCATION>
+      <PERFORMANCES>
+        <PERFORMANCE>
+          <REF_NO>71459</REF_NO>
+          <PERFORMANCE_DATETIME>2027-02-02 19:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>JUVENILE Chamber Music Showcase</TITLE_EG>
+          <TITLE_TC>年少大師室樂集</TITLE_TC>
+          <REMARK_EG>JUVENILE CHAMBER MUSIC SHOWCASE</REMARK_EG>
+          <REMARK_TC>年少大師室樂集</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16048&amp;performanceId=71459</REFERENCE_LINK>
+        </PERFORMANCE>
+      </PERFORMANCES>
+    </EVENT>
+    <EVENT>
       <ST_DATE>20270216</ST_DATE>
       <ED_DATE>20270218</ED_DATE>
       <EVENT_CODE>HU27ESCT</EVENT_CODE>
@@ -13163,6 +12984,53 @@
       </PERFORMANCES>
     </EVENT>
     <EVENT>
+      <ST_DATE>20270228</ST_DATE>
+      <ED_DATE>20270228</ED_DATE>
+      <EVENT_CODE>HR27BECOA</EVENT_CODE>
+      <EVENT_EG>Cantonese Opera Performance by Begonia Chinese Opera Association</EVENT_EG>
+      <EVENT_TC>海棠紅粵劇團 粵劇演出</EVENT_TC>
+      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/16056</REFERENCE_LINK>
+      <CATEGORY>
+        <MAIN_CAT>
+          <EG>Chinese Opera</EG>
+          <TC>中國戲曲</TC>
+        </MAIN_CAT>
+        <SUB_CAT>
+          <EG>Cantonese Opera</EG>
+          <TC>粵劇</TC>
+        </SUB_CAT>
+      </CATEGORY>
+      <LOCATION>
+        <VENUE_CODE>STTH</VENUE_CODE>
+        <VENUE_EG>SHA TIN TOWN HALL</VENUE_EG>
+        <VENUE_TC>沙田大會堂</VENUE_TC>
+        <CITY_EG>Hong Kong, China</CITY_EG>
+        <CITY_TC>中國香港</CITY_TC>
+        <REGION_EG>New Territories</REGION_EG>
+        <REGION_TC>新界</REGION_TC>
+      </LOCATION>
+      <PERFORMANCES>
+        <PERFORMANCE>
+          <REF_NO>71476</REF_NO>
+          <PERFORMANCE_DATETIME>2027-02-28 14:15</PERFORMANCE_DATETIME>
+          <TITLE_EG>Cantonese Opera Performance by Begonia Chinese Opera Association</TITLE_EG>
+          <TITLE_TC>紫釵記</TITLE_TC>
+          <REMARK_EG>1</REMARK_EG>
+          <REMARK_TC>紫釵記</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16056&amp;performanceId=71476</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71478</REF_NO>
+          <PERFORMANCE_DATETIME>2027-02-28 19:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>Cantonese Opera Performance by Begonia Chinese Opera Association</TITLE_EG>
+          <TITLE_TC>紅伶新春薈知音—折子戲專場</TITLE_TC>
+          <REMARK_EG>2</REMARK_EG>
+          <REMARK_TC>紅伶新春薈知音—折子戲專場</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16056&amp;performanceId=71478</REFERENCE_LINK>
+        </PERFORMANCE>
+      </PERFORMANCES>
+    </EVENT>
+    <EVENT>
       <ST_DATE>20270130</ST_DATE>
       <ED_DATE>20270130</ED_DATE>
       <EVENT_CODE>HU27CHIN</EVENT_CODE>
@@ -13273,6 +13141,48 @@
           <REMARK_EG></REMARK_EG>
           <REMARK_TC></REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16061&amp;performanceId=71522</REFERENCE_LINK>
+        </PERFORMANCE>
+      </PERFORMANCES>
+    </EVENT>
+    <EVENT>
+      <ST_DATE>20270228</ST_DATE>
+      <ED_DATE>20270228</ED_DATE>
+      <EVENT_CODE>HR27TAK</EVENT_CODE>
+      <EVENT_EG>HK Tak Ming Philharmonic Winds 20th Anniversary and HKSAR 30th Anniversary Concert– Dreamy film &amp; Mozart</EVENT_EG>
+      <EVENT_TC>香港德明愛樂管樂團20周年暨慶祝香港回歸30周年音樂會-夢幻電影與莫扎特</EVENT_TC>
+      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/16065</REFERENCE_LINK>
+      <CATEGORY>
+        <MAIN_CAT>
+          <EG>Music</EG>
+          <TC>音樂</TC>
+        </MAIN_CAT>
+        <SUB_CAT>
+          <EG>Western Orchestral Music</EG>
+          <TC>西樂團音樂</TC>
+        </SUB_CAT>
+        <SUB_CAT>
+          <EG>Western Instrumental Music</EG>
+          <TC>西方器樂</TC>
+        </SUB_CAT>
+      </CATEGORY>
+      <LOCATION>
+        <VENUE_CODE>TWTH</VENUE_CODE>
+        <VENUE_EG>TSUEN WAN TOWN HALL</VENUE_EG>
+        <VENUE_TC>荃灣大會堂</VENUE_TC>
+        <CITY_EG>Hong Kong, China</CITY_EG>
+        <CITY_TC>中國香港</CITY_TC>
+        <REGION_EG>New Territories</REGION_EG>
+        <REGION_TC>新界</REGION_TC>
+      </LOCATION>
+      <PERFORMANCES>
+        <PERFORMANCE>
+          <REF_NO>71530</REF_NO>
+          <PERFORMANCE_DATETIME>2027-02-28 19:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>HK Tak Ming Philharmonic Winds 20th Anniversary and HKSAR 30th Anniversary Concert– Dreamy film &amp; Mozart</TITLE_EG>
+          <TITLE_TC>香港德明愛樂管樂團20周年暨慶祝香港回歸30周年音樂會-夢幻電影與莫扎特</TITLE_TC>
+          <REMARK_EG>TAK MING WINDS 20TH &amp; HKSAR 30 ANNIVERSARY CONCERT– DREAMY FILM</REMARK_EG>
+          <REMARK_TC>德明愛樂20周年暨香港30周年音樂會夢幻電影與莫扎特</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16065&amp;performanceId=71530</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
@@ -13522,6 +13432,15 @@
           <REMARK_TC>香港科學館常設展覽</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16079&amp;performanceId=71566</REFERENCE_LINK>
         </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71567</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-05 10:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>Hong Kong Science Museum Permanent Exhibitions: Admission Tickets of January</TITLE_EG>
+          <TITLE_TC>香港科學館常設展覽：一月份展覽入場券</TITLE_TC>
+          <REMARK_EG>HONG KONG SCIENCE MUSEUM PERMANENT EXHIBITIONS</REMARK_EG>
+          <REMARK_TC>香港科學館常設展覽</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16079&amp;performanceId=71567</REFERENCE_LINK>
+        </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
     <EVENT>
@@ -13698,6 +13617,15 @@
           <REMARK_EG>HONG KONG SCIENCE MUSEUM SPECIAL &amp; PERMANENT EXHIBITIONS</REMARK_EG>
           <REMARK_TC>香港科學館專題展覽及常設展覽</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16083&amp;performanceId=71616</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71617</REF_NO>
+          <PERFORMANCE_DATETIME>2027-01-05 10:00</PERFORMANCE_DATETIME>
+          <TITLE_EG>Hong Kong Science Museum Special Exhibition &quot;Meet the Ocean&quot; &amp; Permanent Exhibitions (January)</TITLE_EG>
+          <TITLE_TC>香港科學館專題展覽「遇見海洋」及常設展覽（一月）</TITLE_TC>
+          <REMARK_EG>HONG KONG SCIENCE MUSEUM SPECIAL &amp; PERMANENT EXHIBITIONS</REMARK_EG>
+          <REMARK_TC>香港科學館專題展覽及常設展覽</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16083&amp;performanceId=71617</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>
@@ -14095,6 +14023,131 @@
           <REMARK_EG>CANTONESE OPERA SHARING</REMARK_EG>
           <REMARK_TC>眾樂樂粵劇折子戲分享</REMARK_TC>
           <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16092&amp;performanceId=71806</REFERENCE_LINK>
+        </PERFORMANCE>
+      </PERFORMANCES>
+    </EVENT>
+    <EVENT>
+      <ST_DATE>20270307</ST_DATE>
+      <ED_DATE>20270307</ED_DATE>
+      <EVENT_CODE>HU27YLCO</EVENT_CODE>
+      <EVENT_EG>Cantonese Opera by Yat Long Cantonese Opera Production Studio</EVENT_EG>
+      <EVENT_TC>宋韻揚波 洪逸飛揚</EVENT_TC>
+      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/16099</REFERENCE_LINK>
+      <CATEGORY>
+        <MAIN_CAT>
+          <EG>Chinese Opera</EG>
+          <TC>中國戲曲</TC>
+        </MAIN_CAT>
+        <SUB_CAT>
+          <EG>Cantonese Opera</EG>
+          <TC>粵劇</TC>
+        </SUB_CAT>
+      </CATEGORY>
+      <LOCATION>
+        <VENUE_CODE>KST</VENUE_CODE>
+        <VENUE_EG>KO SHAN THEATRE</VENUE_EG>
+        <VENUE_TC>高山劇場</VENUE_TC>
+        <CITY_EG>Hong Kong, China</CITY_EG>
+        <CITY_TC>中國香港</CITY_TC>
+        <REGION_EG>Kowloon</REGION_EG>
+        <REGION_TC>九龍</REGION_TC>
+      </LOCATION>
+      <PERFORMANCES>
+        <PERFORMANCE>
+          <REF_NO>71812</REF_NO>
+          <PERFORMANCE_DATETIME>2027-03-07 14:15</PERFORMANCE_DATETIME>
+          <TITLE_EG>Cantonese Opera</TITLE_EG>
+          <TITLE_TC>宋韻揚波 洪逸飛揚</TITLE_TC>
+          <REMARK_EG></REMARK_EG>
+          <REMARK_TC>長劇：戎馬金戈萬里情</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16099&amp;performanceId=71812</REFERENCE_LINK>
+        </PERFORMANCE>
+      </PERFORMANCES>
+    </EVENT>
+    <EVENT>
+      <ST_DATE>20270319</ST_DATE>
+      <ED_DATE>20270323</ED_DATE>
+      <EVENT_CODE>HU27SHSH</EVENT_CODE>
+      <EVENT_EG>Cantonese Opera by Shan Shan Chinese Opera</EVENT_EG>
+      <EVENT_TC>珊珊粵劇曲藝會 粵劇演出</EVENT_TC>
+      <REFERENCE_LINK>https://www.urbtix.hk/event-detail/16100</REFERENCE_LINK>
+      <CATEGORY>
+        <MAIN_CAT>
+          <EG>Chinese Opera</EG>
+          <TC>中國戲曲</TC>
+        </MAIN_CAT>
+        <SUB_CAT>
+          <EG>Cantonese Opera</EG>
+          <TC>粵劇</TC>
+        </SUB_CAT>
+        <SUB_CAT>
+          <EG>Other Chinese Opera / Operatic Songs</EG>
+          <TC>其他中國戲曲</TC>
+        </SUB_CAT>
+      </CATEGORY>
+      <LOCATION>
+        <VENUE_CODE>KST</VENUE_CODE>
+        <VENUE_EG>KO SHAN THEATRE</VENUE_EG>
+        <VENUE_TC>高山劇場</VENUE_TC>
+        <CITY_EG>Hong Kong, China</CITY_EG>
+        <CITY_TC>中國香港</CITY_TC>
+        <REGION_EG>Kowloon</REGION_EG>
+        <REGION_TC>九龍</REGION_TC>
+      </LOCATION>
+      <PERFORMANCES>
+        <PERFORMANCE>
+          <REF_NO>71813</REF_NO>
+          <PERFORMANCE_DATETIME>2027-03-19 19:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>Cantonese Opera</TITLE_EG>
+          <TITLE_TC>李後主</TITLE_TC>
+          <REMARK_EG></REMARK_EG>
+          <REMARK_TC>李後主</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16100&amp;performanceId=71813</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71903</REF_NO>
+          <PERFORMANCE_DATETIME>2027-03-20 13:45</PERFORMANCE_DATETIME>
+          <TITLE_EG>Cantonese Opera</TITLE_EG>
+          <TITLE_TC>跨鳳乘鳳</TITLE_TC>
+          <REMARK_EG></REMARK_EG>
+          <REMARK_TC>跨鳳乘鳳</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16100&amp;performanceId=71903</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71904</REF_NO>
+          <PERFORMANCE_DATETIME>2027-03-20 19:30</PERFORMANCE_DATETIME>
+          <TITLE_EG>Cantonese Opera</TITLE_EG>
+          <TITLE_TC>獅吼記</TITLE_TC>
+          <REMARK_EG></REMARK_EG>
+          <REMARK_TC>獅吼記</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16100&amp;performanceId=71904</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71905</REF_NO>
+          <PERFORMANCE_DATETIME>2027-03-21 14:15</PERFORMANCE_DATETIME>
+          <TITLE_EG>Cantonese Opera</TITLE_EG>
+          <TITLE_TC>帝女花</TITLE_TC>
+          <REMARK_EG></REMARK_EG>
+          <REMARK_TC>帝女花</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16100&amp;performanceId=71905</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71906</REF_NO>
+          <PERFORMANCE_DATETIME>2027-03-22 19:15</PERFORMANCE_DATETIME>
+          <TITLE_EG>Cantonese Opera</TITLE_EG>
+          <TITLE_TC>莫婷 Vs 雛星・耀高山《粵劇戲寶雙中篇》</TITLE_TC>
+          <REMARK_EG></REMARK_EG>
+          <REMARK_TC>莫婷 Vs 雛星・耀高山《粵劇戲寶雙中篇》</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16100&amp;performanceId=71906</REFERENCE_LINK>
+        </PERFORMANCE>
+        <PERFORMANCE>
+          <REF_NO>71907</REF_NO>
+          <PERFORMANCE_DATETIME>2027-03-23 19:15</PERFORMANCE_DATETIME>
+          <TITLE_EG>Cantonese Opera</TITLE_EG>
+          <TITLE_TC>莫婷 Vs 雛星・耀高山《粵劇折子戲專場》</TITLE_TC>
+          <REMARK_EG></REMARK_EG>
+          <REMARK_TC>莫婷 Vs 雛星・耀高山《粵劇折子戲專場》</REMARK_TC>
+          <REFERENCE_LINK>https://www.urbtix.hk/performance-detail?eventId=16100&amp;performanceId=71907</REFERENCE_LINK>
         </PERFORMANCE>
       </PERFORMANCES>
     </EVENT>

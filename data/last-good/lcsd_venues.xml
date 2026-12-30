@@ -42,21 +42,9 @@
     <latitude />
     <longitude />
   </venue>
-  <venue id="107">
-    <venuec><![CDATA[慈雲山公共圖書館]]></venuec>
-    <venuee><![CDATA[Tsz Wan Shan Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
   <venue id="108">
     <venuec><![CDATA[屯門公共圖書館]]></venuec>
     <venuee><![CDATA[Tuen Mun Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
-  <venue id="109">
-    <venuec><![CDATA[元州街公共圖書館]]></venuec>
-    <venuee><![CDATA[Un Chau Street Public Library]]></venuee>
     <latitude />
     <longitude />
   </venue>
@@ -75,12 +63,6 @@
   <venue id="1117413">
     <venuec><![CDATA[香港體育館 (表演場)]]></venuec>
     <venuee><![CDATA[Hong Kong Coliseum (Arena)]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
-  <venue id="112">
-    <venuec><![CDATA[耀東公共圖書館]]></venuec>
-    <venuee><![CDATA[Yiu Tung Public Library]]></venuee>
     <latitude />
     <longitude />
   </venue>
@@ -156,12 +138,6 @@
     <latitude><![CDATA[22.45175]]></latitude>
     <longitude><![CDATA[114.16815]]></longitude>
   </venue>
-  <venue id="357">
-    <venuec><![CDATA[富山公共圖書館]]></venuec>
-    <venuee><![CDATA[Fu Shan Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
   <venue id="36310035">
     <venuec><![CDATA[沙田大會堂 (演奏廳)]]></venuec>
     <venuee><![CDATA[Sha Tin Town Hall (Auditorium)]]></venuee>
@@ -216,12 +192,6 @@
     <latitude><![CDATA[22.38136]]></latitude>
     <longitude><![CDATA[114.18990]]></longitude>
   </venue>
-  <venue id="4662">
-    <venuec><![CDATA[小西灣公共圖書館]]></venuec>
-    <venuee><![CDATA[Siu Sai Wan Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
   <venue id="500415306">
     <venuec><![CDATA[油麻地戲院 (劇院)]]></venuec>
     <venuee><![CDATA[Yau Ma Tei Theatre (Theatre)]]></venuee>
@@ -252,18 +222,6 @@
     <latitude />
     <longitude />
   </venue>
-  <venue id="54">
-    <venuec><![CDATA[鴨脷洲公共圖書館]]></venuec>
-    <venuee><![CDATA[Ap Lei Chau Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
-  <venue id="55">
-    <venuec><![CDATA[蝴蝶邨公共圖書館]]></venuec>
-    <venuee><![CDATA[Butterfly Estate Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
   <venue id="56">
     <venuec><![CDATA[柴灣公共圖書館]]></venuec>
     <venuee><![CDATA[Chai Wan Public Library]]></venuee>
@@ -279,12 +237,6 @@
   <venue id="58">
     <venuec><![CDATA[大會堂公共圖書館]]></venuec>
     <venuee><![CDATA[City Hall Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
-  <venue id="59">
-    <venuec><![CDATA[電氣道公共圖書館]]></venuec>
-    <venuee><![CDATA[Electric Road Public Library]]></venuee>
     <latitude />
     <longitude />
   </venue>
@@ -324,18 +276,6 @@
     <latitude />
     <longitude />
   </venue>
-  <venue id="63">
-    <venuec><![CDATA[紅磡公共圖書館]]></venuec>
-    <venuee><![CDATA[Hung Hom Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
-  <venue id="64">
-    <venuec><![CDATA[九龍城公共圖書館]]></venuec>
-    <venuee><![CDATA[Kowloon City Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
   <venue id="65">
     <venuec><![CDATA[九龍公共圖書館]]></venuec>
     <venuee><![CDATA[Kowloon Public Library]]></venuee>
@@ -369,24 +309,6 @@
   <venue id="69">
     <venuec><![CDATA[駱克道公共圖書館]]></venuec>
     <venuee><![CDATA[Lockhart Road Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
-  <venue id="70">
-    <venuec><![CDATA[樂富公共圖書館]]></venuec>
-    <venuee><![CDATA[Lok Fu Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
-  <venue id="71">
-    <venuec><![CDATA[龍興公共圖書館]]></venuec>
-    <venuee><![CDATA[Lung Hing Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
-  <venue id="72">
-    <venuec><![CDATA[梅窩公共圖書館]]></venuec>
-    <venuee><![CDATA[Mui Wo Public Library]]></venuee>
     <latitude />
     <longitude />
   </venue>
@@ -431,12 +353,6 @@
     <venuee><![CDATA[Hong Kong Film Archive (Exhibition Hall)]]></venuee>
     <latitude><![CDATA[22.285056]]></latitude>
     <longitude><![CDATA[114.222075]]></longitude>
-  </venue>
-  <venue id="76">
-    <venuec><![CDATA[南丫島北段公共圖書館]]></venuec>
-    <venuee><![CDATA[North Lamma Public Library]]></venuee>
-    <latitude />
-    <longitude />
   </venue>
   <venue id="76810048">
     <venuec><![CDATA[屯門大會堂 (演奏廳)]]></venuec>
@@ -498,12 +414,6 @@
     <latitude />
     <longitude />
   </venue>
-  <venue id="78">
-    <venuec><![CDATA[石硤尾公共圖書館]]></venuec>
-    <venuee><![CDATA[Shek Kip Mei Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
   <venue id="7870">
     <venuec><![CDATA[調景嶺體育館]]></venuec>
     <venuee><![CDATA[Tiu Keng Leng Sports Centre]]></venuee>
@@ -519,12 +429,6 @@
   <venue id="80">
     <venuec><![CDATA[保安道公共圖書館]]></venuec>
     <venuee><![CDATA[Po On Road Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
-  <venue id="81">
-    <venuec><![CDATA[薄扶林公共圖書館]]></venuec>
-    <venuee><![CDATA[Pok Fu Lam Public Library]]></venuee>
     <latitude />
     <longitude />
   </venue>
@@ -673,21 +577,9 @@
     <latitude />
     <longitude />
   </venue>
-  <venue id="84">
-    <venuec><![CDATA[鯉魚門公共圖書館]]></venuec>
-    <venuee><![CDATA[Lei Yue Mun Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
   <venue id="85">
     <venuec><![CDATA[新蒲崗公共圖書館]]></venuec>
     <venuee><![CDATA[San Po Kong Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
-  <venue id="86">
-    <venuec><![CDATA[秀茂坪公共圖書館]]></venuec>
-    <venuee><![CDATA[Sau Mau Ping Public Library]]></venuee>
     <latitude />
     <longitude />
   </venue>
@@ -853,12 +745,6 @@
     <latitude />
     <longitude />
   </venue>
-  <venue id="90">
-    <venuec><![CDATA[石圍角公共圖書館]]></venuec>
-    <venuee><![CDATA[Shek Wai Kok Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
   <venue id="91">
     <venuec><![CDATA[上水公共圖書館]]></venuec>
     <venuee><![CDATA[Sheung Shui Public Library]]></venuee>
@@ -871,45 +757,15 @@
     <latitude />
     <longitude />
   </venue>
-  <venue id="93">
-    <venuec><![CDATA[順利邨公共圖書館]]></venuec>
-    <venuee><![CDATA[Shun Lee Estate Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
-  <venue id="94">
-    <venuec><![CDATA[士美非路公共圖書館]]></venuec>
-    <venuee><![CDATA[Smithfield Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
   <venue id="95">
     <venuec><![CDATA[南葵涌公共圖書館]]></venuec>
     <venuee><![CDATA[South Kwai Chung Public Library]]></venuee>
     <latitude />
     <longitude />
   </venue>
-  <venue id="96">
-    <venuec><![CDATA[南丫島南段公共圖書館]]></venuec>
-    <venuee><![CDATA[South Lamma Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
-  <venue id="969">
-    <venuec><![CDATA[赤柱公共圖書館]]></venuec>
-    <venuee><![CDATA[Stanley Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
   <venue id="97">
     <venuec><![CDATA[大興公共圖書館]]></venuec>
     <venuee><![CDATA[Tai Hing Public Library]]></venuee>
-    <latitude />
-    <longitude />
-  </venue>
-  <venue id="98">
-    <venuec><![CDATA[大角咀公共圖書館]]></venuec>
-    <venuee><![CDATA[Tai Kok Tsui Public Library]]></venuee>
     <latitude />
     <longitude />
   </venue>
