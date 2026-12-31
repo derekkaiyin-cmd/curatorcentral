@@ -25,7 +25,7 @@ window.DASHBOARD_DATA = {
    "其他": 0
   }
  },
- "generated_at": "2027-01-01T06:47+08:00",
+ "generated_at": "2027-01-01T07:57+08:00",
  "for_date": "2027-01-01",
  "data_dates": {
   "lcsd": "2027-01-01",
