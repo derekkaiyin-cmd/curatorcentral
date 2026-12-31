@@ -24,7 +24,7 @@
 | `scripts/daily_update.sh` | 每日更新：更新資料、出錯時還原、重新建立 `dist-site/`。只更新本機檔案，不上載。 |
 | `scripts/build_public.py` | 建立 `dist-site/`。 |
 | `scripts/check_site.mjs` | 本機檢查頁面用。 |
-| `.github/workflows/update-and-deploy.yml` | GitHub Actions 流程。可以手動執行，也設定每日香港時間 06:15 執行。執行每日更新，資料有變時寫回程式庫，並只把 `dist-site/` 發布到 GitHub Pages。 |
+| `.github/workflows/update-and-deploy.yml` | GitHub Actions 流程。可以手動執行，也設定每日香港時間 06:15 執行。`main` 上的 `data/culture-news.js` 有新增或更新時，也會自動執行。執行每日更新，資料有變時寫回程式庫，並只把 `dist-site/` 發布到 GitHub Pages。流程自己寫回的提交不會再次啟動發布。 |
 | `.gitignore` | 不把本機執行時產生的記錄、鎖定檔和暫存檔放進程式庫。 |
 
 頁首小字仍是「博物志略 ．curatorcentral」，主標題仍是「香港藝文節目資訊庫」。

@@ -10,6 +10,12 @@
 #   2. checks the visitor package in dist-site/
 #   3. commits the updated data back to the repository when it changed
 #   4. deploys only dist-site/ (the visitor files) to GitHub Pages
+#
+# A push to main that adds or updates data/culture-news.js also starts this
+# workflow, so a saved daily news record is published without a manual run.
+# The workflow's own commit is made with GITHUB_TOKEN and does not start
+# another run. Pushes by github-actions[bot] are skipped as well, so that
+# commit cannot start a deploy loop.
 
 name: Update and deploy GitHub Pages
 
@@ -20,6 +26,12 @@ on:
   schedule:
     - cron: "15 6 * * *"
       timezone: "Asia/Hong_Kong"
+  # Publish when the saved daily news records change on main.
+  push:
+    branches:
+      - main
+    paths:
+      - data/culture-news.js
 
 permissions:
   contents: read
@@ -32,6 +44,9 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    # Schedule and manual runs always proceed. A push starts a deploy only
+    # when it is not this workflow writing programme data back to main.
+    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     permissions:
       contents: write
     outputs:
