@@ -4,6 +4,32 @@
 // The page sorts records by date, newest first.
 window.CULTURE_NEWS = [
   {
+    date: "2027-01-01",
+    title: "每日文化新聞資訊｜2027年1月1日",
+    items: [
+      {
+        event: "12月31日晚，香港文化中心觀景台舉行跨年舞台表演，陳慧琳、張智霖及女團MYNT獻唱，並首次加入由舞蹈員吳宇飛聯同機械人及機械狗以中式醒獅造型登場的表演。",
+        source: "https://www.crntt.com/zh-hk/articles/210000000002112"
+      },
+      {
+        event: "文化體育及旅遊局12月31日公布，委任楊偉誠教授為新一屆藝術發展諮詢委員會主席，區君儀為副主席，任期由2027年1月1日至2028年12月31日。",
+        source: "https://www.info.gov.hk/gia/general/202612/31/P2026123100184.htm"
+      },
+      {
+        event: "文化體育及旅遊局12月31日公布新一屆非物質文化遺產諮詢委員會任命，莫家豪教授任主席，任期兩年，由2027年1月1日起。",
+        source: "https://www.info.gov.hk/gia/general/202612/31/P2026123100182.htm"
+      },
+      {
+        event: "發展局12月31日公布，保育歷史建築基金新一輪公眾參與項目資助計劃批出四個項目，涉及金額共約800萬元，活動預期於2027年第二季起陸續推出。",
+        source: "https://www.info.gov.hk/gia/general/202612/31/P2026123100278.htm"
+      },
+      {
+        event: "美國歌手Lana Del Rey於12月31日宣布兩張新專輯《Stove》及《You’ve Got a Friend》，均定於2027年4月16日發行，是她四年來首批新專輯。",
+        source: "https://www.theguardian.com/music/2027/jan/01/lana-del-rey-announces-two-new-albums-in-2027-stove-and-youve-got-a-friend"
+      }
+    ]
+  },
+  {
     date: "2026-12-31",
     title: "每日文化新聞資訊｜2026年12月31日",
     items: [
