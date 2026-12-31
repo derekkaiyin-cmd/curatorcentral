@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>香港藝文節目資訊庫</title>
+<style>
+  :root {
+    --paper: #f4f0e8;
+    --panel: #faf7f1;
+    --ink: #1a1714;
+    --muted: #5c554c;
+    --line: #d9d0c2;
+    --rule: #1a1714;
+    --black: #12110f;
+    --ivory: #f7f3eb;
+    --ivory-dim: #d8cfc0;
+    --bronze: #a4895c;
+    --accent: #6e2c28;
+    --open: #efeae0;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "PingFang HK", "Noto Sans CJK TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.55;
+    overflow-x: clip;
+  }
+  .serif, h1, h2, h3, .brief-date {
+    font-family: "Noto Serif CJK TC", "Noto Serif CJK HK", "Songti TC", "Songti SC", "PMingLiU", serif;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 56px; }
+  header.hero {
+    background: var(--black);
+    color: var(--ivory);
+    border-radius: 0;
+    margin: 0 -20px 8px;
+    padding: 34px 20px 28px;
+    box-shadow: none;
+    border-bottom: 3px solid var(--bronze);
+  }
+  .kicker {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    color: var(--bronze);
+    opacity: 1;
+  }
+  h1 {
+    font-family: "Noto Serif CJK TC", "Noto Serif CJK HK", "Songti TC", "Songti SC", "PMingLiU", serif;
+    font-size: 32px;
+    line-height: 1.28;
+    margin: 12px 0 0;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+  }
+  h1::after {
+    content: "";
+    display: block;
+    width: 42px;
+    height: 1px;
+    background: var(--bronze);
+    margin-top: 16px;
+  }
+  h2 {
+    font-family: "Noto Serif CJK TC", "Noto Serif CJK HK", "Songti TC", "Songti SC", "PMingLiU", serif;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    margin: 38px 0 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--rule);
+  }
+  a.back {
+    display: inline-flex;
+    align-items: center;
+    border: 0;
+    border-bottom: 1px solid var(--ink);
+    background: transparent;
+    color: var(--ink);
+    border-radius: 0;
+    padding: 4px 0 3px;
+    font-size: 14px;
+    letter-spacing: 0.06em;
+    font-family: inherit;
+    text-decoration: none;
+    margin: 4px 0 14px;
+  }
+  a.back:focus-visible, a.detail-link:focus-visible, button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+  .feed { margin-top: 8px; }
+  article.brief {
+    margin: 0 0 36px;
+    padding: 0 0 8px;
+  }
+  article.brief + article.brief {
+    padding-top: 8px;
+    border-top: 1px solid var(--line);
+  }
+  .brief-date {
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    margin: 22px 0 10px;
+    line-height: 1.4;
+  }
+  .brief-lead {
+    margin: 0 0 16px;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+  .table-wrap { overflow-x: auto; }
+  table.brief-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--panel);
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+  }
+  table.brief-table th,
+  table.brief-table td {
+    text-align: left;
+    vertical-align: top;
+    padding: 12px 10px;
+    font-size: 14px;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+  }
+  table.brief-table th {
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    border-bottom: 1px solid var(--rule);
+    background: transparent;
+    width: 50%;
+  }
+  table.brief-table td {
+    border-top: 1px solid var(--line);
+  }
+  table.brief-table th + th,
+  table.brief-table td + td {
+    border-left: 1px solid var(--line);
+  }
+  footer {
+    margin-top: 40px;
+    padding-top: 16px;
+    border-top: 1px solid var(--rule);
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.7;
+  }
+  footer p { margin: 0 0 8px; }
+  @media (min-width: 680px) {
+    .wrap { padding: 0 28px 72px; }
+    header.hero { margin: 0 -28px 12px; padding: 48px 28px 36px; }
+    h1 { font-size: 42px; }
+    h2 { font-size: 28px; }
+    .brief-date { font-size: 22px; }
+    table.brief-table th,
+    table.brief-table td { padding: 14px 12px; font-size: 15px; }
+  }
+  @media (max-width: 360px) {
+    .wrap { padding-left: 14px; padding-right: 14px; }
+    header.hero { margin-left: -14px; margin-right: -14px; padding: 28px 14px 24px; }
+    h1 { font-size: 28px; letter-spacing: 0.04em; }
+    h2 { letter-spacing: 0.08em; }
+    table.brief-table th,
+    table.brief-table td { padding: 10px 6px; font-size: 13px; }
+  }
+
+  .hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+  }
+  .lang {
+    display: flex;
+    gap: 14px;
+    flex: 0 0 auto;
+  }
+  .lang button {
+    border: 0;
+    border-bottom: 1px solid transparent;
+    background: transparent;
+    color: var(--ivory-dim);
+    border-radius: 0;
+    padding: 0 0 3px;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    font-family: inherit;
+    cursor: pointer;
+  }
+  .lang button[aria-pressed="true"] {
+    color: var(--ivory);
+    border-bottom-color: var(--bronze);
+  }
+  html[lang="en"] body {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Noto Serif", Georgia, "Times New Roman", serif;
+  }
+  html[lang="en"] h1,
+  html[lang="en"] h2,
+  html[lang="en"] h3,
+  html[lang="en"] .brief-date {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Noto Serif", Georgia, "Times New Roman", serif;
+    letter-spacing: 0.01em;
+  }
+  html[lang="en"] h1 { letter-spacing: 0.04em; }
+  html[lang="en"] h2 { letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-top">
+      <div class="kicker">博物志略 ．curatorcentral</div>
+      <div class="lang" role="group" aria-label="語言 / Language">
+        <button type="button" id="lang-zh" aria-pressed="true" lang="zh-Hant">中文</button>
+        <button type="button" id="lang-en" aria-pressed="false" lang="en">English</button>
+      </div>
+    </div>
+    <h1>香港藝文節目資訊庫</h1>
+  </header>
+
+  <a class="back" id="back-home" href="index.html">‹ 返回節目資訊庫</a>
+  <h2 id="h-news">每日文化新聞資訊</h2>
+
+  <!-- 新的每日簡報加在最上方，舊的日子留在下面。Add later daily briefs above older ones. -->
+  <div class="feed" id="feed">
+    <article class="brief" data-date="2026-12-31">
+      <h3 class="brief-date">每日文化新聞資訊｜2026年12月31日</h3>
+      <p class="brief-lead">過去24小時內找到3則已核實的香港資訊，國際保留2則，並已包括香港表演藝術項目。</p>
+      <div class="table-wrap">
+        <table class="brief-table">
+          <thead>
+            <tr>
+              <th scope="col">事件</th>
+              <th scope="col">影響</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>12月30日晚，紅磡新海濱舉行「聲耀維港·福啟嘉年」，有民族音樂及流行音樂演出，並首次在該處動用5,000架無人機作光影表演。</td>
+              <td>現場音樂與大型光影表演同場舉行，為市民及旅客提供戶外文化節目。文匯報指現場吸引大批市民觀看。</td>
+            </tr>
+            <tr>
+              <td>韻律動力基金12月30日宣布，《愛在社區的故事 · 社區的光》慈善音樂會將於2027年2月16日及17日晚上7時30分，在香港文化中心音樂廳舉行。</td>
+              <td>為參與歌手提供慈善演出。收益將撥作社區義務調解服務，把表演項目連到社區支援。</td>
+            </tr>
+            <tr>
+              <td>康文署12月30日公布，香港青年中樂團周年音樂會「中樂珍選」將於2027年1月30日晚上7時30分在沙田大會堂演奏廳舉行，呈獻委約中樂作品，以及世界首演《童趣嬉遊》。</td>
+              <td>為青年中樂演奏者提供周年演出，並讓觀眾聽到音樂事務處的委約作品和年青作曲家的新作。</td>
+            </tr>
+            <tr>
+              <td>英國廣播公司12月30日報道，《沙丘瀚戰：第三部》雖取消內地首映及優先場，仍列入官方片單，按原定於12月31日在中國內地戲院上映。</td>
+              <td>首映取消後，上映安排仍然維持，對關注內地發行的電影從業員是一項明確的檔期消息。</td>
+            </tr>
+            <tr>
+              <td>英國2027年新年授勳名單公布，《超級無敵掌門狗》創作人Nick Park獲封爵士，原因是他對動畫、創意產業及慈善的貢獻。</td>
+              <td>官方授勳肯定動畫創作，也讓創意產業從業員看到相關工作獲得公開表彰。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+  </div>
+
+  <footer>
+    <p id="foot-news">每日文化新聞資訊按日子排列，最新的日子在最上方。</p>
+  </footer>
+</div>
+<script>
+(function () {
+  var LANG_KEY = "hk-culture-public-lang";
+  var lang = "zh";
+  try {
+    var saved = localStorage.getItem(LANG_KEY);
+    if (saved === "en" || saved === "zh") lang = saved;
+  } catch (e) {}
+
+  var I18N = {
+    zh: {
+      newsHead: "每日文化新聞資訊",
+      back: "‹ 返回節目資訊庫",
+      foot: "每日文化新聞資訊按日子排列，最新的日子在最上方。"
+    },
+    en: {
+      newsHead: "Daily culture news",
+      back: "‹ Back to programmes",
+      foot: "Daily culture news is listed by date, with the newest day first."
+    }
+  };
+
+  function t(key) { return I18N[lang][key]; }
+
+  function applyStatic() {
+    document.documentElement.lang = lang === "en" ? "en" : "zh-Hant";
+    document.title = "香港藝文節目資訊庫";
+    document.getElementById("lang-zh").setAttribute("aria-pressed", lang === "zh" ? "true" : "false");
+    document.getElementById("lang-en").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+    document.getElementById("h-news").textContent = t("newsHead");
+    document.getElementById("back-home").textContent = t("back");
+    document.getElementById("foot-news").textContent = t("foot");
+  }
+
+  function setLang(next) {
+    if (next !== "en" && next !== "zh") return;
+    lang = next;
+    try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+    applyStatic();
+  }
+
+  document.getElementById("lang-zh").addEventListener("click", function () { setLang("zh"); });
+  document.getElementById("lang-en").addEventListener("click", function () { setLang("en"); });
+  applyStatic();
+})();
+</script>
+</body>
+</html>

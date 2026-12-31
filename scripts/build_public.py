@@ -3,6 +3,7 @@
 
 Copies only the files visitors need into dist-site/:
   index.html              (publish copy; the noindex, nofollow robots meta is removed here only)
+  news.html               (daily culture news page; the noindex, nofollow robots meta is removed here only)
   data/dashboard-data.js  (the programme data the page reads)
   robots.txt              (allows search engines; no sitemap, because there is no public URL yet)
   .nojekyll               (lets GitHub Pages serve the files unchanged; ignored by other hosts)
@@ -25,8 +26,9 @@ BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(BASE, "dist-site")
 ZIP = os.path.join(BASE, "dist-site.zip")
 NOINDEX = '<meta name="robots" content="noindex, nofollow">'
-REQUIRED_TEXT = ["博物志略 ．curatorcentral", "香港藝文節目資訊庫", 'id="lang-en"', 'src="data/dashboard-data.js"']
-ALLOWED = {"index.html", "data/dashboard-data.js", "robots.txt", ".nojekyll"}
+REQUIRED_TEXT = ["博物志略 ．curatorcentral", "香港藝文節目資訊庫", 'id="lang-en"', 'src="data/dashboard-data.js"', 'href="news.html"', "每日文化新聞資訊"]
+REQUIRED_NEWS_TEXT = ["博物志略 ．curatorcentral", "香港藝文節目資訊庫", 'id="lang-en"', "每日文化新聞資訊", "事件", "影響", "過去24小時內找到3則已核實的香港資訊，國際保留2則，並已包括香港表演藝術項目。"]
+ALLOWED = {"index.html", "news.html", "data/dashboard-data.js", "robots.txt", ".nojekyll"}
 ROBOTS = "User-agent: *\nAllow: /\n"
 
 
@@ -45,14 +47,19 @@ def load_data(path):
 
 def main():
     index_src = os.path.join(BASE, "index.html")
+    news_src = os.path.join(BASE, "news.html")
     data_src = os.path.join(BASE, "data", "dashboard-data.js")
-    for p in (index_src, data_src):
+    for p in (index_src, news_src, data_src):
         if not os.path.exists(p):
             fail("missing " + p)
     html = open(index_src, encoding="utf-8").read()
     for s in REQUIRED_TEXT:
         if s not in html:
             fail("index.html is missing expected text: " + s)
+    news_html = open(news_src, encoding="utf-8").read()
+    for s in REQUIRED_NEWS_TEXT:
+        if s not in news_html:
+            fail("news.html is missing expected text: " + s)
     data = load_data(data_src)
     for key in ("for_date", "today", "future", "institutions"):
         if key not in data:
@@ -66,6 +73,11 @@ def main():
             fail("could not remove the robots meta cleanly")
         with open(os.path.join(tmp, "index.html"), "w", encoding="utf-8") as f:
             f.write(pub)
+        news_pub = news_html.replace("  " + NOINDEX + "\n", "").replace(NOINDEX + "\n", "").replace(NOINDEX, "")
+        if "noindex" in news_pub or "nofollow" in news_pub:
+            fail("could not remove the robots meta from news.html cleanly")
+        with open(os.path.join(tmp, "news.html"), "w", encoding="utf-8") as f:
+            f.write(news_pub)
         os.makedirs(os.path.join(tmp, "data"))
         shutil.copyfile(data_src, os.path.join(tmp, "data", "dashboard-data.js"))
         with open(os.path.join(tmp, "robots.txt"), "w", encoding="utf-8") as f:
@@ -110,7 +122,7 @@ def main():
         "today": len(data["today"]),
         "future": len(data["future"]),
         "institutions": len(data["institutions"]),
-        "robots_meta_in_package": "noindex" in open(os.path.join(OUT, "index.html"), encoding="utf-8").read(),
+        "robots_meta_in_package": "noindex" in open(os.path.join(OUT, "index.html"), encoding="utf-8").read() or "noindex" in open(os.path.join(OUT, "news.html"), encoding="utf-8").read(),
         "published": False,
     }, ensure_ascii=False))
 

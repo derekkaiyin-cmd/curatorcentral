@@ -48,6 +48,10 @@ const snapshot = `(() => {
     h1: txt("h1"),
     forDate: txt("#forDate"),
     headings: [...document.querySelectorAll("h2")].map((h) => h.textContent.trim()),
+    newsLink: (() => {
+      const a = document.getElementById("news-link");
+      return a ? { href: a.getAttribute("href"), text: a.textContent.trim().replace(/\\s+/g, " ") } : null;
+    })(),
     switch: [txt("#btn-today"), txt("#btn-future")],
     categories: [...document.querySelectorAll("#groups button.cat")].map((b) => b.textContent.trim().replace(/\\s+/g, " ")),
     institutions: inst.map((a) => ({ text: a.textContent.trim().replace(/\\s+/g, " "), href: a.getAttribute("href"), tag: a.tagName })),
@@ -88,7 +92,34 @@ await evalJs("document.getElementById('lang-zh').click()");
 await sleep(500);
 const zhBack = await evalJs(snapshot);
 
-const out = { base, responses, errors, zh, zhListItemsInFirstCategory: zhList, en, enAfterReload: { htmlLang: enReload.htmlLang, h1: enReload.h1, langPressed: enReload.langPressed }, zhBack: { htmlLang: zhBack.htmlLang, h1: zhBack.h1, headings: zhBack.headings } };
+const newsUrl = new URL("news.html", base).href;
+await send("Page.navigate", { url: newsUrl });
+await sleep(1500);
+const newsSnapshot = `(() => {
+  const txt = (s) => (document.querySelector(s)?.textContent || "").trim();
+  const rows = [...document.querySelectorAll("table.brief-table tbody tr")].map((tr) => [...tr.children].map((td) => td.textContent.trim()));
+  return {
+    htmlLang: document.documentElement.lang,
+    title: document.title,
+    kicker: txt(".kicker"),
+    h1: txt("h1"),
+    h2: txt("h2"),
+    lead: txt(".brief-lead"),
+    headers: [...document.querySelectorAll("table.brief-table th")].map((th) => th.textContent.trim()),
+    rowCount: rows.length,
+    firstEvent: rows[0]?.[0] || "",
+    lastImpact: rows[rows.length - 1]?.[1] || "",
+    dates: [...document.querySelectorAll("article.brief")].map((a) => a.getAttribute("data-date")),
+    robots: document.querySelector('meta[name="robots"]')?.getAttribute("content") || null,
+    langPressed: [document.getElementById("lang-zh")?.getAttribute("aria-pressed"), document.getElementById("lang-en")?.getAttribute("aria-pressed")],
+  };
+})()`;
+const newsZh = await evalJs(newsSnapshot);
+await evalJs("document.getElementById('lang-en').click()");
+await sleep(400);
+const newsEn = await evalJs(newsSnapshot);
+
+const out = { base, responses, errors, zh, zhListItemsInFirstCategory: zhList, en, enAfterReload: { htmlLang: enReload.htmlLang, h1: enReload.h1, langPressed: enReload.langPressed }, zhBack: { htmlLang: zhBack.htmlLang, h1: zhBack.h1, headings: zhBack.headings }, newsZh, newsEn };
 console.log(JSON.stringify(out, null, 1));
 ws.close();
 chrome.kill();
