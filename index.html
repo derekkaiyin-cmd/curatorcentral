@@ -143,30 +143,36 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    min-height: 88px;
+    min-height: 108px;
     text-decoration: none;
-    color: var(--ink);
-    background: var(--panel);
-    border: 1px solid var(--line);
-    border-top: 1px solid var(--rule);
+    color: var(--ivory);
+    background: var(--black);
+    border: 1px solid var(--bronze);
+    border-top: 3px solid var(--bronze);
+    border-bottom: 3px solid var(--bronze);
     border-radius: 0;
-    padding: 16px 14px 14px;
+    padding: 20px 18px 18px;
     margin: 18px 0 8px;
   }
   a.news-link .name {
     font-family: "Noto Serif CJK TC", "Noto Serif CJK HK", "Songti TC", "Songti SC", "PMingLiU", serif;
-    font-size: 20px;
+    font-size: 24px;
     font-weight: 600;
-    letter-spacing: 0.04em;
+    letter-spacing: 0.08em;
     line-height: 1.35;
+    color: var(--ivory);
   }
   a.news-link .go {
-    color: var(--muted);
-    font-size: 12px;
-    letter-spacing: 0.06em;
-    margin-top: 14px;
+    color: var(--bronze);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    margin-top: 16px;
   }
-  a.news-link:hover { background: #fffdf8; }
+  a.news-link:hover { background: #1c1916; }
+  a.news-link:focus-visible {
+    outline: 2px solid var(--bronze);
+    outline-offset: 3px;
+  }
 
   .switch {
     display: flex;
@@ -363,14 +369,18 @@
     .inst-grid { grid-template-columns: repeat(4, 1fr); gap: 14px; }
     h1 { font-size: 42px; }
     h2 { font-size: 28px; }
+    a.news-link { padding: 24px 22px 20px; min-height: 120px; }
+    a.news-link .name { font-size: 28px; }
   }
   @media (max-width: 360px) {
     .wrap { padding-left: 14px; padding-right: 14px; }
     header.hero { margin-left: -14px; margin-right: -14px; padding: 28px 14px 24px; }
     h1 { font-size: 28px; letter-spacing: 0.04em; }
     h2 { letter-spacing: 0.08em; }
-    a.inst, button.cat, a.news-link { padding-left: 10px; padding-right: 10px; }
-    a.inst .name, button.cat .name, a.news-link .name { font-size: 16px; letter-spacing: 0; }
+    a.inst, button.cat { padding-left: 10px; padding-right: 10px; }
+    a.inst .name, button.cat .name { font-size: 16px; letter-spacing: 0; }
+    a.news-link { padding: 16px 12px 14px; min-height: 96px; }
+    a.news-link .name { font-size: 20px; letter-spacing: 0.04em; }
     details.item summary { grid-template-columns: minmax(0, 1fr); gap: 2px; }
     .date { text-align: left; white-space: normal; }
     .switch { gap: 22px; }
