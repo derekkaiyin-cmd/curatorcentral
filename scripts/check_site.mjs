@@ -111,6 +111,8 @@ const newsSnapshot = `(() => {
     sourceHrefs: [...document.querySelectorAll("a.source-link")].map((a) => a.getAttribute("href")),
     lastSource: rows[rows.length - 1]?.[1] || "",
     dates: [...document.querySelectorAll("article.brief")].map((a) => a.getAttribute("data-date")),
+    calendarDaysWithNews: [...document.querySelectorAll("button.cal-day.has-news")].map((b) => b.getAttribute("data-date")),
+    emptyCalendarDays: document.querySelectorAll(".cal-day[aria-disabled='true']").length,
     robots: document.querySelector('meta[name="robots"]')?.getAttribute("content") || null,
     langPressed: [document.getElementById("lang-zh")?.getAttribute("aria-pressed"), document.getElementById("lang-en")?.getAttribute("aria-pressed")],
   };

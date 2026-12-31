@@ -19,6 +19,7 @@
     --bronze: #a4895c;
     --accent: #6e2c28;
     --open: #efeae0;
+    --news-blue: #1565c0;
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; }
@@ -29,7 +30,7 @@
     line-height: 1.55;
     overflow-x: clip;
   }
-  .serif, h1, h2, h3, .brief-date {
+  .serif, h1, h2, h3, .brief-date, .cal-month {
     font-family: "Noto Serif CJK TC", "Noto Serif CJK HK", "Songti TC", "Songti SC", "PMingLiU", serif;
   }
   .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px 56px; }
@@ -69,7 +70,7 @@
     font-size: 24px;
     font-weight: 600;
     letter-spacing: 0.12em;
-    margin: 38px 0 10px;
+    margin: 28px 0 10px;
     padding-bottom: 10px;
     border-bottom: 1px solid var(--rule);
   }
@@ -88,9 +89,85 @@
     text-decoration: none;
     margin: 4px 0 14px;
   }
-  a.back:focus-visible, a.detail-link:focus-visible, a.source-link:focus-visible, button:focus-visible {
+  a.back:focus-visible, a.source-link:focus-visible, button:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 3px;
+  }
+  .hint { color: var(--muted); font-size: 13px; line-height: 1.65; margin: 0 0 14px; }
+  .calendar {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-top: 1px solid var(--rule);
+    padding: 14px 12px 16px;
+    margin: 8px 0 22px;
+  }
+  .cal-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  .cal-month {
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    margin: 0;
+  }
+  .cal-nav button {
+    border: 0;
+    border-bottom: 1px solid var(--ink);
+    background: transparent;
+    color: var(--ink);
+    padding: 2px 0 3px;
+    font-size: 13px;
+    letter-spacing: 0.04em;
+    font-family: inherit;
+    cursor: pointer;
+  }
+  .cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .cal-dow {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    padding: 4px 0;
+  }
+  .cal-day, .cal-empty {
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+  }
+  .cal-empty { color: #b3aa9d; }
+  .cal-day {
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--muted);
+    font-family: inherit;
+    padding: 0;
+  }
+  .cal-day.has-news {
+    background: var(--news-blue);
+    color: #ffffff;
+    border-color: #0d47a1;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .cal-day.has-news[aria-current="date"] {
+    outline: 2px solid var(--ink);
+    outline-offset: 1px;
+  }
+  .cal-status {
+    margin: 12px 0 0;
+    color: var(--muted);
+    font-size: 13px;
   }
   .feed { margin-top: 8px; }
   article.brief {
@@ -100,6 +177,10 @@
   article.brief + article.brief {
     padding-top: 8px;
     border-top: 1px solid var(--line);
+  }
+  article.brief.is-open {
+    background: var(--open);
+    padding: 8px 10px 12px;
   }
   .brief-date {
     font-size: 20px;
@@ -146,6 +227,7 @@
   table.brief-table td + td {
     border-left: 1px solid var(--line);
   }
+  .empty { color: var(--muted); padding: 18px 2px; }
   footer {
     margin-top: 40px;
     padding-top: 16px;
@@ -161,6 +243,7 @@
     h1 { font-size: 42px; }
     h2 { font-size: 28px; }
     .brief-date { font-size: 22px; }
+    .cal-day, .cal-empty { min-height: 44px; }
     table.brief-table th,
     table.brief-table td { padding: 14px 12px; font-size: 15px; }
   }
@@ -206,7 +289,8 @@
   html[lang="en"] h1,
   html[lang="en"] h2,
   html[lang="en"] h3,
-  html[lang="en"] .brief-date {
+  html[lang="en"] .brief-date,
+  html[lang="en"] .cal-month {
     font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Noto Serif", Georgia, "Times New Roman", serif;
     letter-spacing: 0.01em;
   }
@@ -229,49 +313,64 @@
 
   <a class="back" id="back-home" href="index.html">‹ 返回節目資訊庫</a>
 
-  <!-- 新的每日簡報加在最上方，舊的日子留在下面。Add later daily briefs above older ones. -->
+  <h2 id="h-cal">月曆查詢</h2>
+  <p class="hint" id="hint-cal">藍色日子有已保存的新聞。沒有新聞的日子不能開啟。</p>
+  <div class="calendar" id="calendar">
+    <div class="cal-nav">
+      <button type="button" id="cal-prev">上個月</button>
+      <p class="cal-month" id="cal-month">2026年12月</p>
+      <button type="button" id="cal-next">下個月</button>
+    </div>
+    <div class="cal-grid" id="cal-grid" role="grid" aria-labelledby="cal-month"></div>
+    <p class="cal-status" id="cal-status" hidden></p>
+  </div>
+
+  <!-- 新的每日簡報加在 data/culture-news.js，不要覆蓋舊日子。Add later daily briefs as new records. -->
   <div class="feed" id="feed">
-    <article class="brief" data-date="2026-12-31">
-      <h3 class="brief-date">每日文化新聞資訊｜2026年12月31日</h3>
-      <div class="table-wrap">
-        <table class="brief-table">
-          <thead>
-            <tr>
-              <th scope="col" id="col-event">事件</th>
-              <th scope="col" id="col-source">資料來源</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>12月30日晚，紅磡新海濱舉行「聲耀維港·福啟嘉年」，有民族音樂及流行音樂演出，並首次在該處動用5,000架無人機作光影表演。</td>
-              <td><a class="source-link" href="https://www.wenweipo.com/a/202612/31/AP6b35710de4b0ab208cde3450.html" target="_blank" rel="noopener noreferrer">資料來源</a></td>
-            </tr>
-            <tr>
-              <td>韻律動力基金12月30日宣布，《愛在社區的故事 · 社區的光》慈善音樂會將於2027年2月16日及17日晚上7時30分，在香港文化中心音樂廳舉行。</td>
-              <td><a class="source-link" href="https://www.wenweipo.com/a/202612/30/AP6b351475e4b0ab208cde2f47.html" target="_blank" rel="noopener noreferrer">資料來源</a></td>
-            </tr>
-            <tr>
-              <td>康文署12月30日公布，香港青年中樂團周年音樂會「中樂珍選」將於2027年1月30日晚上7時30分在沙田大會堂演奏廳舉行，呈獻委約中樂作品，以及世界首演《童趣嬉遊》。</td>
-              <td><a class="source-link" href="https://www.info.gov.hk/gia/general/202612/30/P2026123000249.htm" target="_blank" rel="noopener noreferrer">資料來源</a></td>
-            </tr>
-            <tr>
-              <td>英國廣播公司12月30日報道，《沙丘瀚戰：第三部》雖取消內地首映及優先場，仍列入官方片單，按原定於12月31日在中國內地戲院上映。</td>
-              <td><a class="source-link" href="https://www.bbc.co.uk/news/articles/cvzeede52dldo" target="_blank" rel="noopener noreferrer">資料來源</a></td>
-            </tr>
-            <tr>
-              <td>英國2027年新年授勳名單公布，《超級無敵掌門狗》創作人Nick Park獲封爵士，原因是他對動畫、創意產業及慈善的貢獻。</td>
-              <td><a class="source-link" href="https://www.bbc.com/news/articles/cqx22g7npx1go" target="_blank" rel="noopener noreferrer">資料來源</a></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </article>
+    <noscript>
+      <article class="brief" data-date="2026-12-31">
+        <h3 class="brief-date">每日文化新聞資訊｜2026年12月31日</h3>
+        <div class="table-wrap">
+          <table class="brief-table">
+            <thead>
+              <tr>
+                <th scope="col">事件</th>
+                <th scope="col">資料來源</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>12月30日晚，紅磡新海濱舉行「聲耀維港·福啟嘉年」，有民族音樂及流行音樂演出，並首次在該處動用5,000架無人機作光影表演。</td>
+                <td><a class="source-link" href="https://www.wenweipo.com/a/202612/31/AP6b35710de4b0ab208cde3450.html" target="_blank" rel="noopener noreferrer">資料來源</a></td>
+              </tr>
+              <tr>
+                <td>韻律動力基金12月30日宣布，《愛在社區的故事 · 社區的光》慈善音樂會將於2027年2月16日及17日晚上7時30分，在香港文化中心音樂廳舉行。</td>
+                <td><a class="source-link" href="https://www.wenweipo.com/a/202612/30/AP6b351475e4b0ab208cde2f47.html" target="_blank" rel="noopener noreferrer">資料來源</a></td>
+              </tr>
+              <tr>
+                <td>康文署12月30日公布，香港青年中樂團周年音樂會「中樂珍選」將於2027年1月30日晚上7時30分在沙田大會堂演奏廳舉行，呈獻委約中樂作品，以及世界首演《童趣嬉遊》。</td>
+                <td><a class="source-link" href="https://www.info.gov.hk/gia/general/202612/30/P2026123000249.htm" target="_blank" rel="noopener noreferrer">資料來源</a></td>
+              </tr>
+              <tr>
+                <td>英國廣播公司12月30日報道，《沙丘瀚戰：第三部》雖取消內地首映及優先場，仍列入官方片單，按原定於12月31日在中國內地戲院上映。</td>
+                <td><a class="source-link" href="https://www.bbc.co.uk/news/articles/cvzeede52dldo" target="_blank" rel="noopener noreferrer">資料來源</a></td>
+              </tr>
+              <tr>
+                <td>英國2027年新年授勳名單公布，《超級無敵掌門狗》創作人Nick Park獲封爵士，原因是他對動畫、創意產業及慈善的貢獻。</td>
+                <td><a class="source-link" href="https://www.bbc.com/news/articles/cqx22g7npx1go" target="_blank" rel="noopener noreferrer">資料來源</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+    </noscript>
   </div>
 
   <footer>
     <p id="foot-news">每日文化新聞資訊按日子排列，最新的日子在最上方。</p>
   </footer>
 </div>
+<script src="data/culture-news.js"></script>
 <script>
 (function () {
   var LANG_KEY = "hk-culture-public-lang";
@@ -284,21 +383,64 @@
   var I18N = {
     zh: {
       back: "‹ 返回節目資訊庫",
+      calHead: "月曆查詢",
+      calHint: "藍色日子有已保存的新聞。沒有新聞的日子不能開啟。",
+      prev: "上個月",
+      next: "下個月",
+      weekdays: ["日", "一", "二", "三", "四", "五", "六"],
+      monthLabel: function (y, m) { return y + "年" + m + "月"; },
+      noNews: "這一天沒有已保存的新聞。",
+      opened: function (d) { return "已開啟 " + d + " 的新聞。"; },
       eventCol: "事件",
       sourceCol: "資料來源",
       sourceLink: "資料來源",
+      emptyFeed: "尚未保存任何新聞。",
+      loadFail: "未能載入新聞記錄 data/culture-news.js",
       foot: "每日文化新聞資訊按日子排列，最新的日子在最上方。"
     },
     en: {
       back: "‹ Back to programmes",
+      calHead: "Calendar",
+      calHint: "Blue days have a saved brief. Days with no news cannot be opened.",
+      prev: "Previous month",
+      next: "Next month",
+      weekdays: ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"],
+      monthLabel: function (y, m) {
+        return ["January","February","March","April","May","June","July","August","September","October","November","December"][m - 1] + " " + y;
+      },
+      noNews: "No saved news for this day.",
+      opened: function (d) { return "Opened the news for " + d + "."; },
       eventCol: "Event",
       sourceCol: "Source",
       sourceLink: "Source",
+      emptyFeed: "No news has been saved yet.",
+      loadFail: "Could not load the news records in data/culture-news.js",
       foot: "Daily culture news is listed by date, with the newest day first."
     }
   };
 
   function t(key) { return I18N[lang][key]; }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c];
+    });
+  }
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function iso(y, m, d) { return y + "-" + pad(m) + "-" + pad(d); }
+
+  var records = Array.isArray(window.CULTURE_NEWS) ? window.CULTURE_NEWS.slice() : null;
+  var byDate = {};
+  if (records) {
+    records.sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); });
+    records.forEach(function (rec) {
+      if (rec && rec.date) byDate[rec.date] = rec;
+    });
+  }
+
+  var newest = records && records.length ? records[0].date : "2026-12-31";
+  var viewYear = Number(newest.slice(0, 4));
+  var viewMonth = Number(newest.slice(5, 7));
+  var openDate = null;
 
   function applyStatic() {
     document.documentElement.lang = lang === "en" ? "en" : "zh-Hant";
@@ -306,24 +448,129 @@
     document.getElementById("lang-zh").setAttribute("aria-pressed", lang === "zh" ? "true" : "false");
     document.getElementById("lang-en").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
     document.getElementById("back-home").textContent = t("back");
-    document.getElementById("col-event").textContent = t("eventCol");
-    document.getElementById("col-source").textContent = t("sourceCol");
-    Array.prototype.forEach.call(document.querySelectorAll("a.source-link"), function (a) {
-      a.textContent = t("sourceLink");
-    });
+    document.getElementById("h-cal").textContent = t("calHead");
+    document.getElementById("hint-cal").textContent = t("calHint");
+    document.getElementById("cal-prev").textContent = t("prev");
+    document.getElementById("cal-next").textContent = t("next");
     document.getElementById("foot-news").textContent = t("foot");
+  }
+
+  function renderFeed() {
+    var feed = document.getElementById("feed");
+    if (!records) {
+      feed.innerHTML = '<div class="empty">' + esc(t("loadFail")) + "</div>";
+      return;
+    }
+    if (!records.length) {
+      feed.innerHTML = '<div class="empty">' + esc(t("emptyFeed")) + "</div>";
+      return;
+    }
+    feed.innerHTML = records.map(function (rec) {
+      var rows = (rec.items || []).map(function (item) {
+        var link = item.source
+          ? '<a class="source-link" href="' + esc(item.source) + '" target="_blank" rel="noopener noreferrer">' + esc(t("sourceLink")) + "</a>"
+          : "";
+        return "<tr><td>" + esc(item.event) + "</td><td>" + link + "</td></tr>";
+      }).join("");
+      return '<article class="brief' + (openDate === rec.date ? " is-open" : "") + '" id="day-' + esc(rec.date) + '" data-date="' + esc(rec.date) + '">' +
+        '<h3 class="brief-date">' + esc(rec.title || rec.date) + "</h3>" +
+        '<div class="table-wrap"><table class="brief-table"><thead><tr>' +
+        '<th scope="col">' + esc(t("eventCol")) + "</th>" +
+        '<th scope="col">' + esc(t("sourceCol")) + "</th>" +
+        "</tr></thead><tbody>" + rows + "</tbody></table></div></article>";
+    }).join("");
+  }
+
+  function renderCalendar() {
+    document.getElementById("cal-month").textContent = t("monthLabel")(viewYear, viewMonth);
+    var first = new Date(viewYear, viewMonth - 1, 1).getDay();
+    var days = new Date(viewYear, viewMonth, 0).getDate();
+    var html = t("weekdays").map(function (d) { return '<div class="cal-dow">' + esc(d) + "</div>"; }).join("");
+    var i;
+    for (i = 0; i < first; i++) html += '<div class="cal-empty" aria-hidden="true"></div>';
+    for (i = 1; i <= days; i++) {
+      var date = iso(viewYear, viewMonth, i);
+      if (byDate[date]) {
+        html += '<button type="button" class="cal-day has-news" data-date="' + date + '"' +
+          (openDate === date ? ' aria-current="date"' : "") + ">" + i + "</button>";
+      } else {
+        html += '<div class="cal-day" aria-disabled="true">' + i + "</div>";
+      }
+    }
+    document.getElementById("cal-grid").innerHTML = html;
+  }
+
+  function setStatus(msg) {
+    var el = document.getElementById("cal-status");
+    if (!msg) {
+      el.hidden = true;
+      el.textContent = "";
+      return;
+    }
+    el.hidden = false;
+    el.textContent = msg;
+  }
+
+  function openDay(date, updateHash) {
+    if (!byDate[date]) {
+      openDate = null;
+      setStatus(t("noNews"));
+      renderCalendar();
+      renderFeed();
+      return;
+    }
+    openDate = date;
+    viewYear = Number(date.slice(0, 4));
+    viewMonth = Number(date.slice(5, 7));
+    setStatus(t("opened")(date));
+    renderCalendar();
+    renderFeed();
+    var article = document.getElementById("day-" + date);
+    if (article) article.scrollIntoView({ block: "start" });
+    if (updateHash) {
+      try { history.replaceState(null, "", "#" + date); } catch (e) { location.hash = date; }
+    }
+  }
+
+  function paint() {
+    applyStatic();
+    renderCalendar();
+    renderFeed();
+    if (openDate && byDate[openDate]) setStatus(t("opened")(openDate));
   }
 
   function setLang(next) {
     if (next !== "en" && next !== "zh") return;
     lang = next;
     try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
-    applyStatic();
+    paint();
   }
 
   document.getElementById("lang-zh").addEventListener("click", function () { setLang("zh"); });
   document.getElementById("lang-en").addEventListener("click", function () { setLang("en"); });
-  applyStatic();
+  document.getElementById("cal-prev").addEventListener("click", function () {
+    viewMonth -= 1;
+    if (viewMonth < 1) { viewMonth = 12; viewYear -= 1; }
+    renderCalendar();
+  });
+  document.getElementById("cal-next").addEventListener("click", function () {
+    viewMonth += 1;
+    if (viewMonth > 12) { viewMonth = 1; viewYear += 1; }
+    renderCalendar();
+  });
+  document.getElementById("cal-grid").addEventListener("click", function (ev) {
+    var btn = ev.target.closest("button.cal-day.has-news");
+    if (btn) openDay(btn.getAttribute("data-date"), true);
+  });
+
+  function openHash() {
+    var hash = String(location.hash || "").replace(/^#/, "");
+    if (/^\d{4}-\d{2}-\d{2}$/.test(hash)) openDay(hash, false);
+  }
+
+  paint();
+  openHash();
+  window.addEventListener("hashchange", openHash);
 })();
 </script>
 </body>

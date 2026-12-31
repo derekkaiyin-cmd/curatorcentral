@@ -5,6 +5,7 @@ Copies only the files visitors need into dist-site/:
   index.html              (publish copy; the noindex, nofollow robots meta is removed here only)
   news.html               (daily culture news page; the noindex, nofollow robots meta is removed here only)
   data/dashboard-data.js  (the programme data the page reads)
+  data/culture-news.js    (saved daily culture news records)
   robots.txt              (allows search engines; no sitemap, because there is no public URL yet)
   .nojekyll               (lets GitHub Pages serve the files unchanged; ignored by other hosts)
 
@@ -27,8 +28,9 @@ OUT = os.path.join(BASE, "dist-site")
 ZIP = os.path.join(BASE, "dist-site.zip")
 NOINDEX = '<meta name="robots" content="noindex, nofollow">'
 REQUIRED_TEXT = ["博物志略 ．curatorcentral", "香港藝文節目資訊庫", 'id="lang-en"', 'src="data/dashboard-data.js"', 'href="news.html"', "每日文化新聞資訊"]
-REQUIRED_NEWS_TEXT = ["博物志略 ．curatorcentral", "香港藝文節目資訊庫", 'id="lang-en"', "每日文化新聞資訊", "事件", "資料來源", "https://www.wenweipo.com/a/202612/31/AP6b35710de4b0ab208cde3450.html", "https://www.bbc.com/news/articles/cqx22g7npx1go"]
-ALLOWED = {"index.html", "news.html", "data/dashboard-data.js", "robots.txt", ".nojekyll"}
+REQUIRED_NEWS_TEXT = ["博物志略 ．curatorcentral", "香港藝文節目資訊庫", 'id="lang-en"', "每日文化新聞資訊", 'src="data/culture-news.js"', "月曆查詢"]
+REQUIRED_NEWS_DATA = ["window.CULTURE_NEWS", 'date: "2026-12-31"', "每日文化新聞資訊｜2026年12月31日", "https://www.wenweipo.com/a/202612/31/AP6b35710de4b0ab208cde3450.html", "https://www.bbc.com/news/articles/cqx22g7npx1go"]
+ALLOWED = {"index.html", "news.html", "data/dashboard-data.js", "data/culture-news.js", "robots.txt", ".nojekyll"}
 ROBOTS = "User-agent: *\nAllow: /\n"
 
 
@@ -49,7 +51,8 @@ def main():
     index_src = os.path.join(BASE, "index.html")
     news_src = os.path.join(BASE, "news.html")
     data_src = os.path.join(BASE, "data", "dashboard-data.js")
-    for p in (index_src, news_src, data_src):
+    news_data_src = os.path.join(BASE, "data", "culture-news.js")
+    for p in (index_src, news_src, data_src, news_data_src):
         if not os.path.exists(p):
             fail("missing " + p)
     html = open(index_src, encoding="utf-8").read()
@@ -60,6 +63,10 @@ def main():
     for s in REQUIRED_NEWS_TEXT:
         if s not in news_html:
             fail("news.html is missing expected text: " + s)
+    news_data = open(news_data_src, encoding="utf-8").read()
+    for s in REQUIRED_NEWS_DATA:
+        if s not in news_data and s not in news_html:
+            fail("culture news records are missing expected text: " + s)
     data = load_data(data_src)
     for key in ("for_date", "today", "future", "institutions"):
         if key not in data:
@@ -80,6 +87,7 @@ def main():
             f.write(news_pub)
         os.makedirs(os.path.join(tmp, "data"))
         shutil.copyfile(data_src, os.path.join(tmp, "data", "dashboard-data.js"))
+        shutil.copyfile(news_data_src, os.path.join(tmp, "data", "culture-news.js"))
         with open(os.path.join(tmp, "robots.txt"), "w", encoding="utf-8") as f:
             f.write(ROBOTS)
         open(os.path.join(tmp, ".nojekyll"), "w").close()
