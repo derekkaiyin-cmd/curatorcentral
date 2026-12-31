@@ -13,9 +13,11 @@
 
 | 位置 | 用途 |
 | --- | --- |
-| `dist-site/` | 訪客看到的網站：`index.html`、`data/dashboard-data.js`、`robots.txt`、`.nojekyll`。公開版的 `index.html` 已移除 noindex。 |
+| `dist-site/` | 訪客看到的網站：`index.html`、`news.html`、`data/dashboard-data.js`、`data/culture-news.js`、`robots.txt`、`.nojekyll`。公開版的 `index.html` 和 `news.html` 已移除 noindex。 |
 | `index.html` | 工作用頁面，仍保留 noindex。每日建立 `dist-site/` 時需要它，不會直接發布。 |
+| `news.html` | 每日文化新聞資訊頁。工作用頁面仍保留 noindex。每日建立 `dist-site/` 時會一併複製。 |
 | `data/dashboard-data.js` | 目前的節目資料。 |
+| `data/culture-news.js` | 已保存的每日文化新聞記錄。每一天是一筆獨立記錄。 |
 | `data/last-good/` | 上次成功下載的開放數據來源檔。下載失敗時沿用。 |
 | `data/last-good-page/` | 上一份可用的頁面資料。更新出錯時還原。 |
 | `update_dashboard.py` | 下載開放數據並重新產生節目資料。 |

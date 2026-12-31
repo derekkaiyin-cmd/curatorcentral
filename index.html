@@ -135,8 +135,42 @@
     margin-top: 14px;
   }
   a.inst:hover { background: #fffdf8; }
-  a.inst:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible, a.detail-link:focus-visible {
+  a.inst:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible, a.detail-link:focus-visible, a.news-link:focus-visible {
     outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+  a.news-link {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 108px;
+    text-decoration: none;
+    color: #ffffff;
+    background: #1565c0;
+    border: 1px solid #0d47a1;
+    border-top: 3px solid #0d47a1;
+    border-bottom: 3px solid #0d47a1;
+    border-radius: 0;
+    padding: 20px 18px 18px;
+    margin: 18px 0 8px;
+  }
+  a.news-link .name {
+    font-family: "Noto Serif CJK TC", "Noto Serif CJK HK", "Songti TC", "Songti SC", "PMingLiU", serif;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    line-height: 1.35;
+    color: #ffffff;
+  }
+  a.news-link .go {
+    color: #e3f2fd;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    margin-top: 16px;
+  }
+  a.news-link:hover { background: #0d47a1; }
+  a.news-link:focus-visible {
+    outline: 2px solid #0d47a1;
     outline-offset: 3px;
   }
 
@@ -335,6 +369,8 @@
     .inst-grid { grid-template-columns: repeat(4, 1fr); gap: 14px; }
     h1 { font-size: 42px; }
     h2 { font-size: 28px; }
+    a.news-link { padding: 24px 22px 20px; min-height: 120px; }
+    a.news-link .name { font-size: 28px; }
   }
   @media (max-width: 360px) {
     .wrap { padding-left: 14px; padding-right: 14px; }
@@ -343,6 +379,8 @@
     h2 { letter-spacing: 0.08em; }
     a.inst, button.cat { padding-left: 10px; padding-right: 10px; }
     a.inst .name, button.cat .name { font-size: 16px; letter-spacing: 0; }
+    a.news-link { padding: 16px 12px 14px; min-height: 96px; }
+    a.news-link .name { font-size: 20px; letter-spacing: 0.04em; }
     details.item summary { grid-template-columns: minmax(0, 1fr); gap: 2px; }
     .date { text-align: left; white-space: normal; }
     .switch { gap: 22px; }
@@ -383,6 +421,7 @@
   html[lang="en"] h3,
   html[lang="en"] button.cat .name,
   html[lang="en"] a.inst .name,
+  html[lang="en"] a.news-link .name,
   html[lang="en"] .list-head,
   html[lang="en"] details.item .name {
     font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Noto Serif", Georgia, "Times New Roman", serif;
@@ -392,7 +431,8 @@
   html[lang="en"] h2 { letter-spacing: 0.04em; }
   html[lang="en"] .details dl { grid-template-columns: 5.8em minmax(0, 1fr); }
   html[lang="en"] button.cat .name,
-  html[lang="en"] a.inst .name { letter-spacing: 0.01em; }
+  html[lang="en"] a.inst .name,
+  html[lang="en"] a.news-link .name { letter-spacing: 0.01em; }
 </style>
 </head>
 <body>
@@ -410,6 +450,11 @@
     <div class="meta" id="meta"></div>
     <div class="warn" id="warn" hidden></div>
   </header>
+
+  <a class="news-link" id="news-link" href="news.html">
+    <span class="name" id="news-link-name">每日文化新聞資訊</span>
+    <span class="go" id="news-link-go">開啟每日文化新聞資訊 ›</span>
+  </a>
 
   <h2 id="h-public">公開節目</h2>
   <p class="hint" id="hint-public">「當天」包括今天舉行，以及較早開始、今天仍在舉行的節目。「未來」是今天之後才開始的節目。先點選範疇，才會列出節目名稱和日子；再點擊節目可查看詳細資料。</p>
@@ -449,6 +494,8 @@
       lcsdData: "康文署資料：",
       urbtixData: "城市售票網資料：",
       unknown: "未知",
+      newsLink: "每日文化新聞資訊",
+      newsLinkGo: "開啟每日文化新聞資訊 ›",
       publicHead: "公開節目",
       publicHint: "「當天」包括今天舉行，以及較早開始、今天仍在舉行的節目。「未來」是今天之後才開始的節目。先點選範疇，才會列出節目名稱和日子；再點擊節目可查看詳細資料。",
       today: "當天",
@@ -495,6 +542,8 @@
       lcsdData: "LCSD data: ",
       urbtixData: "URBTIX data: ",
       unknown: "Unknown",
+      newsLink: "Daily culture news",
+      newsLinkGo: "Open daily culture news ›",
       publicHead: "Public programmes",
       publicHint: "“Today” includes programmes taking place today, including those that started earlier and are still running. “Upcoming” lists programmes that start after today. Choose a category to see programme names and dates, then select a programme for details.",
       today: "Today",
@@ -622,6 +671,8 @@
     document.title = "香港藝文節目資訊庫";
     document.getElementById("lang-zh").setAttribute("aria-pressed", lang === "zh" ? "true" : "false");
     document.getElementById("lang-en").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+    document.getElementById("news-link-name").textContent = t("newsLink");
+    document.getElementById("news-link-go").textContent = t("newsLinkGo");
     document.getElementById("h-public").textContent = t("publicHead");
     document.getElementById("hint-public").textContent = t("publicHint");
     document.getElementById("btn-today").textContent = t("today");
