@@ -225,7 +225,6 @@
   </header>
 
   <a class="back" id="back-home" href="index.html">‹ 返回節目資訊庫</a>
-  <h2 id="h-news">每日文化新聞資訊</h2>
 
   <!-- 新的每日簡報加在最上方，舊的日子留在下面。Add later daily briefs above older ones. -->
   <div class="feed" id="feed">
@@ -282,12 +281,10 @@
 
   var I18N = {
     zh: {
-      newsHead: "每日文化新聞資訊",
       back: "‹ 返回節目資訊庫",
       foot: "每日文化新聞資訊按日子排列，最新的日子在最上方。"
     },
     en: {
-      newsHead: "Daily culture news",
       back: "‹ Back to programmes",
       foot: "Daily culture news is listed by date, with the newest day first."
     }
@@ -300,7 +297,6 @@
     document.title = "香港藝文節目資訊庫";
     document.getElementById("lang-zh").setAttribute("aria-pressed", lang === "zh" ? "true" : "false");
     document.getElementById("lang-en").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
-    document.getElementById("h-news").textContent = t("newsHead");
     document.getElementById("back-home").textContent = t("back");
     document.getElementById("foot-news").textContent = t("foot");
   }

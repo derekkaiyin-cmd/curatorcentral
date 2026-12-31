@@ -103,7 +103,7 @@ const newsSnapshot = `(() => {
     title: document.title,
     kicker: txt(".kicker"),
     h1: txt("h1"),
-    h2: txt("h2"),
+    briefDate: txt(".brief-date"),
     lead: txt(".brief-lead"),
     headers: [...document.querySelectorAll("table.brief-table th")].map((th) => th.textContent.trim()),
     rowCount: rows.length,
