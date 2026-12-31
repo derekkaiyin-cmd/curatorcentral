@@ -27,7 +27,7 @@ OUT = os.path.join(BASE, "dist-site")
 ZIP = os.path.join(BASE, "dist-site.zip")
 NOINDEX = '<meta name="robots" content="noindex, nofollow">'
 REQUIRED_TEXT = ["博物志略 ．curatorcentral", "香港藝文節目資訊庫", 'id="lang-en"', 'src="data/dashboard-data.js"', 'href="news.html"', "每日文化新聞資訊"]
-REQUIRED_NEWS_TEXT = ["博物志略 ．curatorcentral", "香港藝文節目資訊庫", 'id="lang-en"', "每日文化新聞資訊", "事件", "影響", "過去24小時內找到3則已核實的香港資訊，國際保留2則，並已包括香港表演藝術項目。"]
+REQUIRED_NEWS_TEXT = ["博物志略 ．curatorcentral", "香港藝文節目資訊庫", 'id="lang-en"', "每日文化新聞資訊", "事件", "資料來源", "https://www.wenweipo.com/a/202612/31/AP6b35710de4b0ab208cde3450.html", "https://www.bbc.com/news/articles/cqx22g7npx1go"]
 ALLOWED = {"index.html", "news.html", "data/dashboard-data.js", "robots.txt", ".nojekyll"}
 ROBOTS = "User-agent: *\nAllow: /\n"
 

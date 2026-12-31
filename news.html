@@ -88,7 +88,7 @@
     text-decoration: none;
     margin: 4px 0 14px;
   }
-  a.back:focus-visible, a.detail-link:focus-visible, button:focus-visible {
+  a.back:focus-visible, a.detail-link:focus-visible, a.source-link:focus-visible, button:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 3px;
   }
@@ -108,12 +108,7 @@
     margin: 22px 0 10px;
     line-height: 1.4;
   }
-  .brief-lead {
-    margin: 0 0 16px;
-    font-size: 15px;
-    line-height: 1.7;
-  }
-  .table-wrap { overflow-x: auto; }
+  .table-wrap { overflow-x: auto; margin-top: 16px; }
   table.brief-table {
     width: 100%;
     border-collapse: collapse;
@@ -135,7 +130,14 @@
     letter-spacing: 0.08em;
     border-bottom: 1px solid var(--rule);
     background: transparent;
-    width: 50%;
+  }
+  table.brief-table th:first-child,
+  table.brief-table td:first-child { width: 72%; }
+  table.brief-table th:last-child,
+  table.brief-table td:last-child { width: 28%; }
+  a.source-link {
+    color: var(--accent);
+    text-underline-offset: 3px;
   }
   table.brief-table td {
     border-top: 1px solid var(--line);
@@ -231,35 +233,34 @@
   <div class="feed" id="feed">
     <article class="brief" data-date="2026-12-31">
       <h3 class="brief-date">每日文化新聞資訊｜2026年12月31日</h3>
-      <p class="brief-lead">過去24小時內找到3則已核實的香港資訊，國際保留2則，並已包括香港表演藝術項目。</p>
       <div class="table-wrap">
         <table class="brief-table">
           <thead>
             <tr>
-              <th scope="col">事件</th>
-              <th scope="col">影響</th>
+              <th scope="col" id="col-event">事件</th>
+              <th scope="col" id="col-source">資料來源</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td>12月30日晚，紅磡新海濱舉行「聲耀維港·福啟嘉年」，有民族音樂及流行音樂演出，並首次在該處動用5,000架無人機作光影表演。</td>
-              <td>現場音樂與大型光影表演同場舉行，為市民及旅客提供戶外文化節目。文匯報指現場吸引大批市民觀看。</td>
+              <td><a class="source-link" href="https://www.wenweipo.com/a/202612/31/AP6b35710de4b0ab208cde3450.html" target="_blank" rel="noopener noreferrer">資料來源</a></td>
             </tr>
             <tr>
               <td>韻律動力基金12月30日宣布，《愛在社區的故事 · 社區的光》慈善音樂會將於2027年2月16日及17日晚上7時30分，在香港文化中心音樂廳舉行。</td>
-              <td>為參與歌手提供慈善演出。收益將撥作社區義務調解服務，把表演項目連到社區支援。</td>
+              <td><a class="source-link" href="https://www.wenweipo.com/a/202612/30/AP6b351475e4b0ab208cde2f47.html" target="_blank" rel="noopener noreferrer">資料來源</a></td>
             </tr>
             <tr>
               <td>康文署12月30日公布，香港青年中樂團周年音樂會「中樂珍選」將於2027年1月30日晚上7時30分在沙田大會堂演奏廳舉行，呈獻委約中樂作品，以及世界首演《童趣嬉遊》。</td>
-              <td>為青年中樂演奏者提供周年演出，並讓觀眾聽到音樂事務處的委約作品和年青作曲家的新作。</td>
+              <td><a class="source-link" href="https://www.info.gov.hk/gia/general/202612/30/P2026123000249.htm" target="_blank" rel="noopener noreferrer">資料來源</a></td>
             </tr>
             <tr>
               <td>英國廣播公司12月30日報道，《沙丘瀚戰：第三部》雖取消內地首映及優先場，仍列入官方片單，按原定於12月31日在中國內地戲院上映。</td>
-              <td>首映取消後，上映安排仍然維持，對關注內地發行的電影從業員是一項明確的檔期消息。</td>
+              <td><a class="source-link" href="https://www.bbc.co.uk/news/articles/cvzeede52dldo" target="_blank" rel="noopener noreferrer">資料來源</a></td>
             </tr>
             <tr>
               <td>英國2027年新年授勳名單公布，《超級無敵掌門狗》創作人Nick Park獲封爵士，原因是他對動畫、創意產業及慈善的貢獻。</td>
-              <td>官方授勳肯定動畫創作，也讓創意產業從業員看到相關工作獲得公開表彰。</td>
+              <td><a class="source-link" href="https://www.bbc.com/news/articles/cqx22g7npx1go" target="_blank" rel="noopener noreferrer">資料來源</a></td>
             </tr>
           </tbody>
         </table>
@@ -283,10 +284,16 @@
   var I18N = {
     zh: {
       back: "‹ 返回節目資訊庫",
+      eventCol: "事件",
+      sourceCol: "資料來源",
+      sourceLink: "資料來源",
       foot: "每日文化新聞資訊按日子排列，最新的日子在最上方。"
     },
     en: {
       back: "‹ Back to programmes",
+      eventCol: "Event",
+      sourceCol: "Source",
+      sourceLink: "Source",
       foot: "Daily culture news is listed by date, with the newest day first."
     }
   };
@@ -299,6 +306,11 @@
     document.getElementById("lang-zh").setAttribute("aria-pressed", lang === "zh" ? "true" : "false");
     document.getElementById("lang-en").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
     document.getElementById("back-home").textContent = t("back");
+    document.getElementById("col-event").textContent = t("eventCol");
+    document.getElementById("col-source").textContent = t("sourceCol");
+    Array.prototype.forEach.call(document.querySelectorAll("a.source-link"), function (a) {
+      a.textContent = t("sourceLink");
+    });
     document.getElementById("foot-news").textContent = t("foot");
   }
 

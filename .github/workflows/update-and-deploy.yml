@@ -67,7 +67,7 @@ jobs:
           grep -qF '香港藝文節目資訊庫' dist-site/news.html || { echo "::error::news page title missing"; exit 1; }
           grep -qF '每日文化新聞資訊' dist-site/news.html || { echo "::error::news page heading missing"; exit 1; }
           grep -qF '事件' dist-site/news.html || { echo "::error::news page event column missing"; exit 1; }
-          grep -qF '影響' dist-site/news.html || { echo "::error::news page impact column missing"; exit 1; }
+          grep -qF '資料來源' dist-site/news.html || { echo "::error::news page source column missing"; exit 1; }
           if grep -qi 'noindex' dist-site/index.html || grep -qi 'noindex' dist-site/news.html; then
             echo "::error::visitor page still contains noindex"
             exit 1
