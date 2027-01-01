@@ -111,7 +111,9 @@ const newsSnapshot = `(() => {
     sourceHrefs: [...document.querySelectorAll("a.source-link")].map((a) => a.getAttribute("href")),
     lastSource: rows[rows.length - 1]?.[1] || "",
     dates: [...document.querySelectorAll("article.brief")].map((a) => a.getAttribute("data-date")),
-    calendarDaysWithNews: [...document.querySelectorAll("button.cal-day.has-news")].map((b) => b.getAttribute("data-date")),
+    calendarDaysWithNews: [...document.querySelectorAll("a.cal-day.has-news, button.cal-day.has-news")].map((b) => b.getAttribute("data-date")),
+    calendarHrefs: [...document.querySelectorAll("a.cal-day.has-news")].map((b) => b.getAttribute("href")),
+    briefCount: document.querySelectorAll("article.brief").length,
     emptyCalendarDays: document.querySelectorAll(".cal-day[aria-disabled='true']").length,
     robots: document.querySelector('meta[name="robots"]')?.getAttribute("content") || null,
     langPressed: [document.getElementById("lang-zh")?.getAttribute("aria-pressed"), document.getElementById("lang-en")?.getAttribute("aria-pressed")],
@@ -121,8 +123,24 @@ const newsZh = await evalJs(newsSnapshot);
 await evalJs("document.getElementById('lang-en').click()");
 await sleep(400);
 const newsEn = await evalJs(newsSnapshot);
+await evalJs("document.getElementById('lang-zh').click()");
+await sleep(300);
+await evalJs(`(() => {
+  const prev = document.getElementById("cal-prev");
+  if (prev) prev.click();
+})()`);
+await sleep(300);
+const earlierHref = await evalJs(`(() => {
+  const link = document.querySelector('a.cal-day.has-news[data-date="2026-12-31"]');
+  return link ? link.getAttribute("href") : null;
+})()`);
+if (earlierHref) {
+  await send("Page.navigate", { url: new URL(earlierHref, newsUrl).href });
+  await sleep(1500);
+}
+const earlierDay = await evalJs(newsSnapshot);
 
-const out = { base, responses, errors, zh, zhListItemsInFirstCategory: zhList, en, enAfterReload: { htmlLang: enReload.htmlLang, h1: enReload.h1, langPressed: enReload.langPressed }, zhBack: { htmlLang: zhBack.htmlLang, h1: zhBack.h1, headings: zhBack.headings }, newsZh, newsEn };
+const out = { base, responses, errors, zh, zhListItemsInFirstCategory: zhList, en, enAfterReload: { htmlLang: enReload.htmlLang, h1: enReload.h1, langPressed: enReload.langPressed }, zhBack: { htmlLang: zhBack.htmlLang, h1: zhBack.h1, headings: zhBack.headings }, newsZh, newsEn, earlierHref, earlierDay };
 console.log(JSON.stringify(out, null, 1));
 ws.close();
 chrome.kill();

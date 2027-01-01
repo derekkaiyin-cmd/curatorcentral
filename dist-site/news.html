@@ -88,7 +88,7 @@
     text-decoration: none;
     margin: 4px 0 14px;
   }
-  a.back:focus-visible, a.source-link:focus-visible, button:focus-visible {
+  a.back:focus-visible, a.source-link:focus-visible, a.cal-day:focus-visible, button:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 3px;
   }
@@ -151,6 +151,7 @@
     color: var(--muted);
     font-family: inherit;
     padding: 0;
+    text-decoration: none;
   }
   .cal-day.has-news {
     background: var(--news-blue);
@@ -312,11 +313,12 @@
 
   <a class="back" id="back-home" href="index.html">‹ 返回節目資訊庫</a>
 
-  <!-- 新的每日簡報加在 data/culture-news.js，不要覆蓋舊日子。Add later daily briefs as new records. -->
+  <!-- 每一天的新聞在獨立頁面。news.html 顯示最新一天。較早日子由建立程序寫成 news-YYYY-MM-DD.html。新記錄加在 data/culture-news.js，不要覆蓋舊日子。 -->
   <div class="feed" id="feed">
     <noscript>
-      <article class="brief" data-date="2026-12-31">
-        <h3 class="brief-date">每日文化新聞資訊｜2026年12月31日</h3>
+      <!--NEWS_NOSCRIPT-->
+      <article class="brief" data-date="2027-01-01">
+        <h3 class="brief-date">每日文化新聞資訊｜2027年1月1日</h3>
         <div class="table-wrap">
           <table class="brief-table">
             <thead>
@@ -327,34 +329,35 @@
             </thead>
             <tbody>
               <tr>
-                <td>12月30日晚，紅磡新海濱舉行「聲耀維港·福啟嘉年」，有民族音樂及流行音樂演出，並首次在該處動用5,000架無人機作光影表演。</td>
-                <td><a class="source-link" href="https://www.wenweipo.com/a/202612/31/AP6b35710de4b0ab208cde3450.html" target="_blank" rel="noopener noreferrer">資料來源</a></td>
+                <td>12月31日晚，香港文化中心觀景台舉行跨年舞台表演，陳慧琳、張智霖及女團MYNT獻唱，並首次加入由舞蹈員吳宇飛聯同機械人及機械狗以中式醒獅造型登場的表演。</td>
+                <td><a class="source-link" href="https://www.crntt.com/zh-hk/articles/210000000002112" target="_blank" rel="noopener noreferrer">資料來源</a></td>
               </tr>
               <tr>
-                <td>韻律動力基金12月30日宣布，《愛在社區的故事 · 社區的光》慈善音樂會將於2027年2月16日及17日晚上7時30分，在香港文化中心音樂廳舉行。</td>
-                <td><a class="source-link" href="https://www.wenweipo.com/a/202612/30/AP6b351475e4b0ab208cde2f47.html" target="_blank" rel="noopener noreferrer">資料來源</a></td>
+                <td>文化體育及旅遊局12月31日公布，委任楊偉誠教授為新一屆藝術發展諮詢委員會主席，區君儀為副主席，任期由2027年1月1日至2028年12月31日。</td>
+                <td><a class="source-link" href="https://www.info.gov.hk/gia/general/202612/31/P2026123100184.htm" target="_blank" rel="noopener noreferrer">資料來源</a></td>
               </tr>
               <tr>
-                <td>康文署12月30日公布，香港青年中樂團周年音樂會「中樂珍選」將於2027年1月30日晚上7時30分在沙田大會堂演奏廳舉行，呈獻委約中樂作品，以及世界首演《童趣嬉遊》。</td>
-                <td><a class="source-link" href="https://www.info.gov.hk/gia/general/202612/30/P2026123000249.htm" target="_blank" rel="noopener noreferrer">資料來源</a></td>
+                <td>文化體育及旅遊局12月31日公布新一屆非物質文化遺產諮詢委員會任命，莫家豪教授任主席，任期兩年，由2027年1月1日起。</td>
+                <td><a class="source-link" href="https://www.info.gov.hk/gia/general/202612/31/P2026123100182.htm" target="_blank" rel="noopener noreferrer">資料來源</a></td>
               </tr>
               <tr>
-                <td>英國廣播公司12月30日報道，《沙丘瀚戰：第三部》雖取消內地首映及優先場，仍列入官方片單，按原定於12月31日在中國內地戲院上映。</td>
-                <td><a class="source-link" href="https://www.bbc.co.uk/news/articles/cvzeede52dldo" target="_blank" rel="noopener noreferrer">資料來源</a></td>
+                <td>發展局12月31日公布，保育歷史建築基金新一輪公眾參與項目資助計劃批出四個項目，涉及金額共約800萬元，活動預期於2027年第二季起陸續推出。</td>
+                <td><a class="source-link" href="https://www.info.gov.hk/gia/general/202612/31/P2026123100278.htm" target="_blank" rel="noopener noreferrer">資料來源</a></td>
               </tr>
               <tr>
-                <td>英國2027年新年授勳名單公布，《超級無敵掌門狗》創作人Nick Park獲封爵士，原因是他對動畫、創意產業及慈善的貢獻。</td>
-                <td><a class="source-link" href="https://www.bbc.com/news/articles/cqx22g7npx1go" target="_blank" rel="noopener noreferrer">資料來源</a></td>
+                <td>美國歌手Lana Del Rey於12月31日宣布兩張新專輯《Stove》及《You’ve Got a Friend》，均定於2027年4月16日發行，是她四年來首批新專輯。</td>
+                <td><a class="source-link" href="https://www.theguardian.com/music/2027/jan/01/lana-del-rey-announces-two-new-albums-in-2027-stove-and-youve-got-a-friend" target="_blank" rel="noopener noreferrer">資料來源</a></td>
               </tr>
             </tbody>
           </table>
         </div>
       </article>
+      <!--/NEWS_NOSCRIPT-->
     </noscript>
   </div>
 
   <h2 id="h-cal">月曆查詢</h2>
-  <p class="hint" id="hint-cal">藍色日子有已保存的新聞。沒有新聞的日子不能開啟。</p>
+  <p class="hint" id="hint-cal">藍色日子有已保存的新聞。選擇日子會開啟該日的新聞頁面。沒有新聞的日子不能開啟。</p>
   <div class="calendar" id="calendar">
     <div class="cal-nav">
       <button type="button" id="cal-prev">上個月</button>
@@ -366,7 +369,7 @@
   </div>
 
   <footer>
-    <p id="foot-news">每日文化新聞資訊按日子排列，最新的日子在最上方。</p>
+    <p id="foot-news">每一天的文化新聞存放在獨立頁面。月曆用來開啟之前日子的新聞。</p>
   </footer>
 </div>
 <script src="data/culture-news.js"></script>
@@ -383,24 +386,24 @@
     zh: {
       back: "‹ 返回節目資訊庫",
       calHead: "月曆查詢",
-      calHint: "藍色日子有已保存的新聞。沒有新聞的日子不能開啟。",
+      calHint: "藍色日子有已保存的新聞。選擇日子會開啟該日的新聞頁面。沒有新聞的日子不能開啟。",
       prev: "上個月",
       next: "下個月",
       weekdays: ["日", "一", "二", "三", "四", "五", "六"],
       monthLabel: function (y, m) { return y + "年" + m + "月"; },
       noNews: "這一天沒有已保存的新聞。",
-      opened: function (d) { return "已開啟 " + d + " 的新聞。"; },
+      missingDay: "這一天的新聞頁面尚未建立。",
       eventCol: "事件",
       sourceCol: "資料來源",
       sourceLink: "資料來源",
       emptyFeed: "尚未保存任何新聞。",
       loadFail: "未能載入新聞記錄 data/culture-news.js",
-      foot: "每日文化新聞資訊按日子排列，最新的日子在最上方。"
+      foot: "每一天的文化新聞存放在獨立頁面。月曆用來開啟之前日子的新聞。"
     },
     en: {
       back: "‹ Back to programmes",
       calHead: "Calendar",
-      calHint: "Blue days have a saved brief. Days with no news cannot be opened.",
+      calHint: "Blue days have a saved brief. Choose a day to open that day's news page. Days with no news cannot be opened.",
       prev: "Previous month",
       next: "Next month",
       weekdays: ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"],
@@ -408,13 +411,13 @@
         return ["January","February","March","April","May","June","July","August","September","October","November","December"][m - 1] + " " + y;
       },
       noNews: "No saved news for this day.",
-      opened: function (d) { return "Opened the news for " + d + "."; },
+      missingDay: "This day's news page has not been built yet.",
       eventCol: "Event",
       sourceCol: "Source",
       sourceLink: "Source",
       emptyFeed: "No news has been saved yet.",
       loadFail: "Could not load the news records in data/culture-news.js",
-      foot: "Daily culture news is listed by date, with the newest day first."
+      foot: "Each day's culture news is kept on its own page. The calendar opens an earlier day's news."
     }
   };
 
@@ -436,10 +439,33 @@
     });
   }
 
-  var newest = records && records.length ? records[0].date : "2026-12-31";
-  var viewYear = Number(newest.slice(0, 4));
-  var viewMonth = Number(newest.slice(5, 7));
-  var openDate = null;
+  var newest = records && records.length ? records[0].date : "";
+
+  function pageFile() {
+    var path = String(location.pathname || "");
+    var file = path.split("/").pop() || "";
+    return file;
+  }
+
+  function requestedDate() {
+    var marked = document.body.getAttribute("data-news-date") || "";
+    if (/^\d{4}-\d{2}-\d{2}$/.test(marked)) return marked;
+    var file = pageFile();
+    var named = file.match(/^news-(\d{4}-\d{2}-\d{2})\.html$/i);
+    if (named) return named[1];
+    return newest;
+  }
+
+  function dayHref(date) {
+    if (!date) return "news.html";
+    if (date === newest) return "news.html";
+    return "news-" + date + ".html";
+  }
+
+  var pageDate = requestedDate();
+  var viewSeed = pageDate || newest || "2026-12-31";
+  var viewYear = Number(viewSeed.slice(0, 4));
+  var viewMonth = Number(viewSeed.slice(5, 7));
 
   function applyStatic() {
     document.documentElement.lang = lang === "en" ? "en" : "zh-Hant";
@@ -454,6 +480,21 @@
     document.getElementById("foot-news").textContent = t("foot");
   }
 
+  function renderArticle(rec) {
+    var rows = (rec.items || []).map(function (item) {
+      var link = item.source
+        ? '<a class="source-link" href="' + esc(item.source) + '" target="_blank" rel="noopener noreferrer">' + esc(t("sourceLink")) + "</a>"
+        : "";
+      return "<tr><td>" + esc(item.event) + "</td><td>" + link + "</td></tr>";
+    }).join("");
+    return '<article class="brief" id="day-' + esc(rec.date) + '" data-date="' + esc(rec.date) + '">' +
+      '<h3 class="brief-date">' + esc(rec.title || rec.date) + "</h3>" +
+      '<div class="table-wrap"><table class="brief-table"><thead><tr>' +
+      '<th scope="col">' + esc(t("eventCol")) + "</th>" +
+      '<th scope="col">' + esc(t("sourceCol")) + "</th>" +
+      "</tr></thead><tbody>" + rows + "</tbody></table></div></article>";
+  }
+
   function renderFeed() {
     var feed = document.getElementById("feed");
     if (!records) {
@@ -464,20 +505,12 @@
       feed.innerHTML = '<div class="empty">' + esc(t("emptyFeed")) + "</div>";
       return;
     }
-    feed.innerHTML = records.map(function (rec) {
-      var rows = (rec.items || []).map(function (item) {
-        var link = item.source
-          ? '<a class="source-link" href="' + esc(item.source) + '" target="_blank" rel="noopener noreferrer">' + esc(t("sourceLink")) + "</a>"
-          : "";
-        return "<tr><td>" + esc(item.event) + "</td><td>" + link + "</td></tr>";
-      }).join("");
-      return '<article class="brief' + (openDate === rec.date ? " is-open" : "") + '" id="day-' + esc(rec.date) + '" data-date="' + esc(rec.date) + '">' +
-        '<h3 class="brief-date">' + esc(rec.title || rec.date) + "</h3>" +
-        '<div class="table-wrap"><table class="brief-table"><thead><tr>' +
-        '<th scope="col">' + esc(t("eventCol")) + "</th>" +
-        '<th scope="col">' + esc(t("sourceCol")) + "</th>" +
-        "</tr></thead><tbody>" + rows + "</tbody></table></div></article>";
-    }).join("");
+    var rec = pageDate ? byDate[pageDate] : null;
+    if (!rec) {
+      feed.innerHTML = '<div class="empty">' + esc(pageDate ? t("missingDay") : t("emptyFeed")) + "</div>";
+      return;
+    }
+    feed.innerHTML = renderArticle(rec);
   }
 
   function renderCalendar() {
@@ -490,8 +523,8 @@
     for (i = 1; i <= days; i++) {
       var date = iso(viewYear, viewMonth, i);
       if (byDate[date]) {
-        html += '<button type="button" class="cal-day has-news" data-date="' + date + '"' +
-          (openDate === date ? ' aria-current="date"' : "") + ">" + i + "</button>";
+        html += '<a class="cal-day has-news" href="' + esc(dayHref(date)) + '" data-date="' + date + '"' +
+          (pageDate === date ? ' aria-current="date"' : "") + ">" + i + "</a>";
       } else {
         html += '<div class="cal-day" aria-disabled="true">' + i + "</div>";
       }
@@ -510,32 +543,12 @@
     el.textContent = msg;
   }
 
-  function openDay(date, updateHash) {
-    if (!byDate[date]) {
-      openDate = null;
-      setStatus(t("noNews"));
-      renderCalendar();
-      renderFeed();
-      return;
-    }
-    openDate = date;
-    viewYear = Number(date.slice(0, 4));
-    viewMonth = Number(date.slice(5, 7));
-    setStatus(t("opened")(date));
-    renderCalendar();
-    renderFeed();
-    var article = document.getElementById("day-" + date);
-    if (article) article.scrollIntoView({ block: "start" });
-    if (updateHash) {
-      try { history.replaceState(null, "", "#" + date); } catch (e) { location.hash = date; }
-    }
-  }
-
   function paint() {
     applyStatic();
     renderCalendar();
     renderFeed();
-    if (openDate && byDate[openDate]) setStatus(t("opened")(openDate));
+    if (pageDate && !byDate[pageDate]) setStatus(t("noNews"));
+    else setStatus("");
   }
 
   function setLang(next) {
@@ -557,14 +570,17 @@
     if (viewMonth > 12) { viewMonth = 1; viewYear += 1; }
     renderCalendar();
   });
-  document.getElementById("cal-grid").addEventListener("click", function (ev) {
-    var btn = ev.target.closest("button.cal-day.has-news");
-    if (btn) openDay(btn.getAttribute("data-date"), true);
-  });
 
   function openHash() {
     var hash = String(location.hash || "").replace(/^#/, "");
-    if (/^\d{4}-\d{2}-\d{2}$/.test(hash)) openDay(hash, false);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(hash)) return;
+    if (!byDate[hash]) {
+      setStatus(t("noNews"));
+      return;
+    }
+    var target = dayHref(hash);
+    var here = pageFile() || "news.html";
+    if (here !== target) location.replace(target);
   }
 
   paint();

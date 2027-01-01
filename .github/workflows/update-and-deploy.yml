@@ -69,11 +69,26 @@ jobs:
           for f in dist-site/index.html dist-site/news.html dist-site/data/dashboard-data.js dist-site/data/culture-news.js dist-site/robots.txt dist-site/.nojekyll; do
             test -f "$f" || { echo "::error::missing $f"; exit 1; }
           done
-          extra="$(find dist-site -type f | sed 's#^dist-site/##' | grep -vxF -e index.html -e news.html -e data/dashboard-data.js -e data/culture-news.js -e robots.txt -e .nojekyll || true)"
+          extra="$(find dist-site -type f | sed 's#^dist-site/##' | grep -vxE 'index\.html|news\.html|news-[0-9]{4}-[0-9]{2}-[0-9]{2}\.html|data/dashboard-data\.js|data/culture-news\.js|robots\.txt|\.nojekyll' || true)"
           if [ -n "$extra" ]; then
             echo "::error::unexpected files in dist-site: $extra"
             exit 1
           fi
+          dates="$(grep -oE 'date: "[0-9]{4}-[0-9]{2}-[0-9]{2}"' dist-site/data/culture-news.js | sed 's/date: "//; s/"$//' | sort -u)"
+          if [ -z "$dates" ]; then
+            echo "::error::no saved news dates"
+            exit 1
+          fi
+          latest="$(printf '%s\n' "$dates" | tail -n 1)"
+          grep -qF "$latest" dist-site/news.html || { echo "::error::news.html is missing the latest news date"; exit 1; }
+          for date in $dates; do
+            test -f "dist-site/news-${date}.html" || { echo "::error::missing day page news-${date}.html"; exit 1; }
+            grep -qF "data-news-date=\"${date}\"" "dist-site/news-${date}.html" || { echo "::error::day page news-${date}.html is missing its date"; exit 1; }
+            if grep -qi 'noindex' "dist-site/news-${date}.html"; then
+              echo "::error::day page news-${date}.html still contains noindex"
+              exit 1
+            fi
+          done
           grep -qF '博物志略 ．curatorcentral' dist-site/index.html || { echo "::error::kicker missing"; exit 1; }
           grep -qF '<h1>香港藝文節目資訊庫</h1>' dist-site/index.html || grep -qF '香港藝文節目資訊庫' dist-site/index.html || { echo "::error::title missing"; exit 1; }
           grep -qF 'href="news.html"' dist-site/index.html || { echo "::error::homepage news link missing"; exit 1; }
@@ -101,7 +116,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- index.html news.html data/dashboard-data.js data/culture-news.js data/last-good data/last-good-page dist-site
+          git add -A -- index.html news.html news-*.html data/dashboard-data.js data/culture-news.js data/last-good data/last-good-page dist-site
           if git diff --cached --quiet; then
             echo "No site data changes to commit."
             exit 0
