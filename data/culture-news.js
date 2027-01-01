@@ -1,7 +1,8 @@
-// Daily culture news records for news.html.
+// Daily culture news records for news.html and each day's own page.
 // Each day is its own record. To keep a later day, add a new object.
 // Do not replace or delete an earlier day's object.
-// The page sorts records by date, newest first.
+// scripts/build_public.py writes news.html for the newest date and
+// news-YYYY-MM-DD.html for every saved date.
 window.CULTURE_NEWS = [
   {
     date: "2027-01-01",
